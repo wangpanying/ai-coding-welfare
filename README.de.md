@@ -22,15 +22,17 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 
 Übersetzter Leitfaden zu den aufgeführten Diensten. Beträge, Modell-IDs, Preise und Empfehlungslinks stammen aus denselben Daten wie die chinesische Ausgabe. Ausführliche Vergleiche, Verlauf, Anbieterdokumentation und manche Benutzeroberflächen bleiben auf Chinesisch.
 
-**Datenstand:** 2026-12-03 09:38 UTC
+**Datenstand:** 2026-12-05 08:42 UTC
 
 ## Anbieterübersicht
 
 | Anbieter | Status | Guthaben am ersten Tag / Tarif | Tägliches Guthaben | Registrierung | Hinweise |
 | --- | --- | --- | --- | --- | --- |
 | **DoCode** | Erreichbar | **300 interne Einheiten (keine USD)** | Kostenlose Verlosung + Rabattgutscheine für Aufladungen | [Dienst öffnen / registrieren](https://docode.cc/register?aff=suPH) | Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten |
+| **Redapi** | Erreichbar | **50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben** | Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe | [Dienst öffnen / registrieren](https://redapi.vip/register) | QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto |
 | **星驰管家** | Erreichbar | **$1000** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
 | **AgentRouter** | Erreichbar | **$175** | $25/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://agentrouter.org/register?aff=NVN4) | Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich |
+| **Mirasim** | Erreichbar | **$5** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://mirasim.ai/) | Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung |
 | **AnyRouter** | Erreichbar | **$150** | $25/Tag · Täglicher Check-in | [Dienst öffnen / registrieren](https://anyrouter.top/register?aff=LEGK) | Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich |
 | **OmniAI** | Erreichbar | **Nicht öffentlich angegeben** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) abholen und unter https://sub.omniai.cc registrieren |
 | **Happy Code** | Erreichbar | **$100** | Nicht öffentlich angegeben | [Dienst öffnen / registrieren](https://happycodeai.com/register) | Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern |
@@ -40,7 +42,7 @@ Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Co
 | **万家灯火** | Erreichbar | **50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben** | Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in | [Dienst öffnen / registrieren](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben |
 | **Claude Agent** | Erreichbar | **Nicht öffentlich angegeben** | Kein Check-in | [Dienst öffnen / registrieren](https://claudeagent.com.cn/sign-up) | Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang. |
 
-**Ungefähres USD-Guthaben am ersten Tag: $1455 bei 6 Diensten, die neue Nutzer aufnehmen.**
+**Ungefähres USD-Guthaben am ersten Tag: $1460 bei 7 Diensten, die neue Nutzer aufnehmen.**
 
 Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
 
@@ -64,7 +66,7 @@ New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten verge
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -93,6 +95,43 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 Nicht öffentlich angegeben
 
 [Vollständige Quellnotizen (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/sites/docode/)
+## Redapi
+
+Einheitliches KI-API-Gateway (auf der Website „红联 API“) für GPT, Claude, Gemini, Grok und chinesische Modelle. Nach der Registrierung der QQ-Gruppe 894796942 beitreten und dort „/绑定“ mit der Anmelde-E-Mail senden: Dafür gibt es 50 interne Einheiten Abo-Guthaben plus 0,5 interne Einheiten allgemeines Guthaben. Kein Einladungscode und keine Aufgaben nötig; Anthropic- und OpenAI-kompatible Endpunkte.
+
+[Dienst öffnen / registrieren](https://redapi.vip/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/redapi/)
+
+
+- **Guthaben am ersten Tag / Tarif**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
+- **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben
+- **Tägliches Guthaben**: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe
+- **Status**: Erreichbar
+- **Datenstand**: 2026-12-05 08:42 UTC
+- **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
+
+
+### Voraussetzungen für die Registrierung
+
+Hier ist kein Einladungscode hinterlegt. Registrierungslinks enthalten keinen Code und Einladungsboni zählen nicht zur Summe; die folgenden Einladungsbedingungen dienen nur zur Information. Den vollständigen Empfehlungslink verwenden und aff= beibehalten. Registrierung mit E-Mail und Passwort; ein E-Mail-Bestätigungscode und eine Cloudflare-Prüfung sind erforderlich, E-Mail-Domains sind laut öffentlicher Konfiguration nicht eingeschränkt. Danach der QQ-Gruppe 894796942 beitreten und „/绑定“ mit der Anmelde-E-Mail senden, um das Neukundenguthaben zu erhalten – einmal pro Website-Konto und QQ-Konto. Die Zahl der Registrierungen pro IP ist durch die Risikokontrolle des Panels begrenzt. Das Zurücksetzen des Passworts ist in der öffentlichen Konfiguration deaktiviert, also das Passwort gut aufbewahren.
+
+### Prämien, Einschränkungen und wichtige Hinweise
+
+Neukundenangebot, 10 % Empfehlungsrabatt und Protokollunterstützung stammen aus Issue #85 des Betreibers. Am 2026-12-04 wurden öffentliche Konfiguration, Startseite, Modellübersicht und der Gruppenhinweis nach der Registrierung geprüft; Gutschrift und tatsächliche Modellaufrufe wurden nicht getestet. Guthaben wird in $ angezeigt, laut Betreiber ist das Startguthaben aber kein Bargeld und nicht gleichwertig mit US-Dollar; Empfehlungsrabatte werden 1:1 von CNY in Guthaben umgebucht. Daher wird es in internen Einheiten geführt und nicht in USD-Summen gezählt. Die 50 Einheiten sind ein Abo unter „我的订阅“ (Meine Abos); gültige Gruppen und Laufzeit richten sich nach der Anzeige auf der Website, die 0,5 Einheiten landen im allgemeinen Guthaben. Der Bindungsbefehl wird im Gruppenchat gesendet, andere Mitglieder sehen also die E-Mail-Adresse. Die Gruppenmultiplikatoren in der öffentlichen Modellübersicht reichen von 0,01 bis 3,2; günstige Gruppen wie „GPT 福利分组“ geben an, keine Qualität zu garantieren. Empfehlungsrabatte und Check-ins in der Gruppe zählen nicht zum Guthaben am ersten Tag.
+
+### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+- Anthropic Base URL: `https://redapi.vip`
+- OpenAI Base URL: `https://redapi.vip/v1`
+
+### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/sites/redapi/)
 ## 星驰管家
 
 Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, einem Multiplikator von 0.25 und Zugang zu GPT6a.
@@ -104,7 +143,7 @@ Registrierung über einen Telegram-Einladungslink mit großzügigem Guthaben, ei
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -174,6 +213,43 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 | gpt-6-astra | $4 | $20 | — | openai |
 
 [Vollständige Quellnotizen (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/sites/agentrouter/)
+## Mirasim
+
+Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sich auf bis zu 300 Credits (1 Credit = 1 US-Dollar); beim zeitlich begrenzten 10-fachen Token-Kontingent für GPT-6.2 entspricht das rund 3.000 US-Dollar GPT-Nutzung. Neue Nutzer, die sich über diesen Link anmelden, erhalten bis zu 15 Credits.
+
+[Dienst öffnen / registrieren](https://mirasim.ai/) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/mirasim/)
+
+
+- **Guthaben am ersten Tag / Tarif**: $5
+- **„Get started“ abschließen**: $5
+- **Tägliches Guthaben**: Nicht öffentlich angegeben
+- **Status**: Erreichbar
+- **Datenstand**: 2026-12-05 08:42 UTC
+- **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
+
+
+### Voraussetzungen für die Registrierung
+
+Hier ist kein Einladungscode hinterlegt. Registrierungslinks enthalten keinen Code und Einladungsboni zählen nicht zur Summe; die folgenden Einladungsbedingungen dienen nur zur Information. Über den vollständigen Empfehlungslink registrieren – mit Apple, GitHub, Google, X, Passkey oder E-Mail-Code. Wer sich ohne Link angemeldet hat, kann innerhalb von 7 Tagen einmalig einen Einladungslink oder -code in der App nachtragen. Innerhalb von 30 Tagen bringt „Get started“ 5 Credits (7 Tage gültig), 2 Chat-Runden mit eigenem Agent-Konto oder API-Schlüssel bringen weitere 10 Credits (30 Tage gültig; nur mit Einladendem). Pro Gerät erhält nur das erste Konto die Get-started-Prämie; Anmeldungen per E-Mail-Code mit ungewöhnlichen Domains erhalten kein Willkommensgeschenk.
+
+### Prämien, Einschränkungen und wichtige Hinweise
+
+Die 300 Credits sind die gestaffelte Prämie für Einladende (1/3/5/10/20/50 erfolgreiche Einladungen ergeben insgesamt 5/15/25/50/110/300 Credits), kein Anmeldebonus. Den eigenen Einladungslink schalten 3 Chat-Runden innerhalb von 3 Tagen frei. Prämien verfallen 90 Tage nach der Gutschrift und sind nicht auszahlbar; auffälliges Wachstum wird manuell geprüft, Prämien gesperrter Eingeladener werden zurückgefordert. Die Schätzung von 3.000 US-Dollar beruht auf dem zeitlich begrenzten 10-fachen GPT-6.2-Token-Vergleich mit Cursor und OpenCode auf der Preisseite; Claude-Modelle liegen bei etwa 1,4- bis 2-fach. Die Empfehlungsregeln v9 gelten seit 2026-11-20 und können sich ändern. Credits werden im Mirasim-Client genutzt, auch für Claude-Code- und Codex-Agenten; eine allgemeine Relay-Base-URL ist nicht veröffentlicht. Laut robots-Regeln wird nur die Preisseite geprüft, nicht der Empfehlungspfad; der Online-Status bestätigt weder Anmeldung noch Gutschrift oder Inferenz.
+
+### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+- [Dashboard](https://mirasim.ai/account)
+- [Anbieterdokumentation (ggf. Chinesisch)](https://mirasim.ai/docs/zh/quickstart)
+
+### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/sites/mirasim/)
 ## AnyRouter
 
 New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins und Anthropic-/OpenAI-kompatiblen Routen.
@@ -186,7 +262,7 @@ New-API-Gateway mit Registrierungs-/Empfehlungsprämien, täglichen Check-ins un
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -222,7 +298,7 @@ Kostenloser, unbegrenzter API-Zugriff auf GPT-6-Modelle. Den Einladungscode gibt
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) abholen und unter https://sub.omniai.cc registrieren
 
 
@@ -258,7 +334,7 @@ Bei Happy Code registrieren und $100 Guthaben erhalten. Der QQ-Gruppe 367746547 
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -294,7 +370,7 @@ Prime Relay bietet am Registrierungstag $20 Guthaben und unterstützt tägliche 
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -330,7 +406,7 @@ Registriere dich bei Codex Relay und erhalte 10 US-Dollar API-Guthaben.
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -364,7 +440,7 @@ OpenAI-kompatibles Gateway und App-Store mit internen Punkten, Empfehlungsprämi
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 
 
 ### Voraussetzungen für die Registrierung
@@ -400,7 +476,7 @@ Der QQ-Gruppe 1064350952 beitreten und das QQ- mit dem Website-Konto verknüpfen
 - **Nach QQ-Beitritt und Kontoverknüpfung erhalten**: 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben
 - **Tägliches Guthaben**: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -436,7 +512,7 @@ Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Kein Check-in
 - **Status**: Erreichbar
-- **Datenstand**: 2026-12-03 09:38 UTC
+- **Datenstand**: 2026-12-05 08:42 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
@@ -475,7 +551,6 @@ Keine Registrierungsempfehlung, keine Einbeziehung in Summen und keine weiteren 
 - [cheapcodex](https://wangpanying.github.io/ai-coding-welfare/sites/cheapcodex/) · 2026-10-28
 - [conduit](https://wangpanying.github.io/ai-coding-welfare/sites/conduit/) · 2026-10-19
 - [omnirush](https://wangpanying.github.io/ai-coding-welfare/sites/omnirush/) · 2026-10-14
-- [mirasim](https://wangpanying.github.io/ai-coding-welfare/sites/mirasim/) · 2026-10-12
 - [artbloom](https://wangpanying.github.io/ai-coding-welfare/sites/artbloom/) · 2026-10-10
 - [gorouter](https://wangpanying.github.io/ai-coding-welfare/sites/gorouter/) · 2026-09-21
 - [tabitoken](https://wangpanying.github.io/ai-coding-welfare/sites/tabitoken/) · 2026-09-21
