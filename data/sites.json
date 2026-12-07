@@ -289,6 +289,100 @@
       "community": []
     },
     {
+      "id": "chatflowsai",
+      "name": "ChatflowsAI",
+      "subtitle": "GPT-6.2 系列公益站 · 每天北京时间 12:00 起可签到领 50 站内刀 · 注册邀请码在 LINUX DO CDK 用 LDC 兑换",
+      "remarks": "注册邀请码要在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里用 LDC 兑换，本页链接的 aff 只绑定推荐人；每天北京时间 12:00 起可签到领 50 站内刀",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": 50,
+        "approx": false,
+        "unit": "site-usd",
+        "note": "控制台「每日签到」每天北京时间 12:00 开放新一轮，每轮签到一次领 50 站内刀（站内称「额度」），直接进余额。站点没有公开新用户注册赠额，被邀请人也没有额外赠额，邀请奖励只发给邀请人。站点未开放充值，额度没有公开的美元换算，所以按站内刀登记、不计入美元合计。"
+      },
+      "signupUrl": "https://ai.chatflowsai.com/register",
+      "homeUrl": "https://ai.chatflowsai.com",
+      "docsUrl": null,
+      "statusApi": "https://ai.chatflowsai.com/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "每日签到 50 站内刀",
+        "邀请码注册",
+        "LINUX DO",
+        "GPT-6.2",
+        "Sub2API"
+      ],
+      "highlights": [
+        "本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。",
+        "每天签到领 50 站内刀：控制台左侧「每日签到」（https://ai.chatflowsai.com/checkin/）每天北京时间 12:00 开放新一轮，每轮可签一次，额度直接进余额",
+        "运营方在 LINUX DO 发帖称提供 gpt-6.2-astra、gpt-6.2-sol 两个 GPT-6.2 系列模型",
+        "有注册邀请码就能直接用邮箱注册：公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀",
+        "运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "控制台内查看",
+        "note": "站点公开配置没有下发 API 接入地址，也没有开放模型广场；登录后在控制台查看接入地址、可用分组和模型。",
+        "steps": [
+          "在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里打开 LINUX DO CDK 链接，用 LDC 兑换注册邀请码",
+          "打开本页完整邀请链接（保留 aff=），填写邮箱、密码和注册邀请码完成注册",
+          "登录后在左侧「每日签到」领 50 站内刀，再到「API 密钥」创建 Key，按控制台显示的接入地址和模型配置客户端"
+        ],
+        "dashboardUrl": "https://ai.chatflowsai.com"
+      },
+      "modelsSummary": "GPT-6.2 系列",
+      "modelsNote": "站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。",
+      "faq": [
+        [
+          "ChatflowsAI 怎么注册？",
+          "站点开启了邀请码注册。先在运营方 LINUX DO 帖子 https://linux.do/t/topic/3249865 里的 LINUX DO CDK 链接用 LDC 兑换注册邀请码（帖子写 5 LDC 一个，库存有限），再打开本页邀请链接 https://ai.chatflowsai.com/register，填写邮箱、密码和注册邀请码。链接里的  是推荐码，只用来绑定推荐人，不能代替注册邀请码。"
+        ],
+        [
+          "ChatflowsAI 每天能领多少额度？",
+          "控制台左侧「每日签到」每天北京时间 12:00 开放新一轮，每轮签到一次领 50 站内刀。站点没有公开新用户注册赠额，所以本页的首日额度只算首次签到的 50 站内刀。"
+        ],
+        [
+          "为什么写「50 站内刀」而不是 $50？",
+          "站点把余额叫「额度」，没有开放充值，也没有公开额度和美元的换算关系。所以本页按站内单位显示，不计入跨站美元合计。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "邮箱 + 密码（需注册邀请码）"
+        ],
+        "requirements": [
+          "需要注册邀请码：运营方在 LINUX DO 帖子 https://linux.do/t/topic/3249865 里通过 LINUX DO CDK 发放，帖子写 5 LDC 一个、库存有限；兑换需要 LINUX DO 账号，并满足 CDK 页面的领取条件",
+          "使用本页完整邀请链接，保留 aff=，再填写邮箱、密码和注册邀请码；aff 推荐码只绑定推荐人，不能当注册邀请码用",
+          "公开配置没有开启邮箱验证码和人机验证，也不限邮箱后缀",
+          "登录页另有 Telegram 与 LINUX DO 登录；帖子回复建议新用户直接用邮箱注册，注册后再绑定 LINUX DO",
+          "公开配置未开启找回密码，注册后请保存好密码"
+        ]
+      },
+      "earnMore": [
+        "每日签到：每天北京时间 12:00 开放新一轮，每轮领 50 站内刀",
+        "邀请奖励：在控制台「邀请奖励」页复制自己的邀请链接，好友通过链接注册或 Telegram 登录即绑定你；好友累计消耗满 30 额度后，你得 66 额度，直接到账余额，每名有效用户只发一次",
+        "运营方不定期在 LINUX DO CDK 上架余额兑换码，领到后在控制台「兑换」页使用"
+      ],
+      "caveats": [
+        "注册邀请码和推荐码是两回事：2026-12-07 用站点的邀请码校验接口核对，推荐码  不是有效的注册邀请码；没有注册邀请码就无法完成邮箱注册",
+        "注册邀请码要在 LINUX DO CDK 用 LDC 兑换，库存有限；帖子回复里也有人反映兑换到的码无效或已被使用",
+        "2026-12-04～12-07 的帖子回复里有人反映注册不了、访问返回 403，也有已注册的账号登录时提示未注册（回帖称账号可能被清理）；公开配置开启了风控",
+        "站点没有开放充值，签到和邀请奖励都是站内额度；本页按站内刀登记，不计入跨站美元合计",
+        "2026-12-07 核对了公开配置、签到页、维护者账号的邀请奖励页和运营方 LINUX DO 帖子；签到到账和模型调用没有实测"
+      ],
+      "community": [
+        "LINUX DO 帖子（注册邀请码、余额兑换码）：https://linux.do/t/topic/3249865"
+      ]
+    },
+    {
       "id": "agentrouter",
       "name": "AgentRouter",
       "remarks": "注册需要满 1 年的 GitHub 账号",
@@ -528,8 +622,8 @@
     {
       "id": "omniai",
       "name": "OmniAI",
-      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码",
-      "remarks": "通过本页 Telegram 机器人邀请链接领取邀请码后前往 https://sub.omniai.cc 注册",
+      "subtitle": "GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取注册邀请码",
+      "remarks": "注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀",
       "recommended": false,
       "panel": "sub2api",
       "credits": {
@@ -537,10 +631,10 @@
         "invite": null,
         "dailyCheckin": null,
         "approx": false,
-        "unit": "tokens",
-        "note": "免费使用 GPT-6 系列 API，不限调用额度与次数。"
+        "unit": "site-usd",
+        "note": "免费使用 GPT-6 系列 API，不限调用额度与次数。通过本页邀请链接注册，首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀；站方称之为站内 API 余额，站点未开放充值，按站内刀登记、不计入美元合计。"
       },
-      "signupUrl": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
+      "signupUrl": "https://sub.omniai.cc/register",
       "homeUrl": "https://sub.omniai.cc",
       "docsUrl": null,
       "statusApi": "https://sub.omniai.cc/api/v1/settings/public",
@@ -557,8 +651,8 @@
         "本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。",
         "OmniAI 公益站 GPT-6 API 不限额度使用，量大管饱！",
         "不必因为 TOKEN 成本而减少尝试，让更多精力回归创意和代码",
-        "通过本页邀请链接启动 Telegram 机器人领取邀请码：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
-        "拿到邀请码后前往控制台 https://sub.omniai.cc 完成注册；官方群：https://t.me/omniai_zh"
+        "通过本页邀请链接注册，推荐人推广码  会自动填入并锁定：首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀受邀奖励",
+        "注册还需要单独的注册邀请码：先在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取，再到本页链接打开的注册表单填写；官方群：https://t.me/omniai_zh"
       ],
       "endpoints": {
         "anthropic": null,
@@ -568,9 +662,9 @@
         "client": "控制台内查看",
         "note": "登录 OmniAI 控制台查看 API 接入地址、可用模型和 API Key 创建说明。",
         "steps": [
-          "打开本页完整邀请链接，在 Telegram 中启动 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按提示领取邀请码",
-          "前往控制台 https://sub.omniai.cc 使用邀请码完成注册并登录，查看 GPT-6 系列模型及可用服务",
-          "按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端"
+          "在 Telegram 中打开 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot），按提示领取注册邀请码",
+          "打开本页完整邀请链接（推荐人推广码  自动填入并锁定），填写邮箱、密码和注册邀请码完成注册并登录，查看 GPT-6 系列模型及可用服务",
+          "按控制台说明获取 API Key、接入地址和模型 ID，再配置客户端；完成首次有效调用后可得 800 站内刀余额奖励"
         ],
         "dashboardUrl": "https://sub.omniai.cc"
       },
@@ -579,11 +673,11 @@
       "faq": [
         [
           "OmniAI 提供多少免费额度？",
-          "GPT-6 系列 API 免费使用，不限调用额度与次数。"
+          "GPT-6 系列 API 免费使用，不限调用额度与次数。通过本页邀请链接注册，首次有效调用另得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀。"
         ],
         [
           "如何获取 OmniAI 邀请码？",
-          "打开 https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723 启动 Telegram 机器人（保留 start=ref_8111640723），按提示获取邀请码后前往 https://sub.omniai.cc 注册；也可加入官方群 https://t.me/omniai_zh 交流。"
+          "注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取，拿到后打开本页邀请链接 https://sub.omniai.cc/register 填写注册。链接里的  是推荐人推广码，只用于关联推荐人和发放邀请奖励，不能代替注册邀请码；也可加入官方群 https://t.me/omniai_zh 交流。"
         ],
         [
           "OmniAI 支持哪些模型和 API 地址？",
@@ -592,17 +686,24 @@
       ],
       "register": {
         "methods": [
-          "Telegram 机器人领邀请码 + 账号密码注册"
+          "Telegram 机器人领注册邀请码 + 本页邀请链接账号密码注册"
         ],
         "requirements": [
-          "通过本页完整邀请链接进入 @OmniAI_cc_Assistant_Bot（保留 start=ref_8111640723），按机器人提示领取邀请码",
-          "前往控制台 https://sub.omniai.cc 填写邀请码完成账号注册"
+          "在 Telegram 机器人 @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）领取注册邀请码",
+          "打开本页完整邀请链接，推荐人推广码  会自动填入并锁定，再填写邮箱、密码和注册邀请码完成注册"
         ]
       },
-      "earnMore": [],
-      "caveats": [],
+      "earnMore": [
+        "通过本页链接注册的账号累计有效消费满 500 站内刀后，再得 1000 站内刀受邀余额奖励",
+        "注册后在控制台「邀请好友」页复制自己的邀请链接：好友首次有效调用得 800 站内刀，累计有效消费满 500 站内刀后好友再得 1000 站内刀，你得 1000 邀请积分"
+      ],
+      "caveats": [
+        "邀请奖励规则以 OmniAI 控制台「邀请好友」页为准（2026-12-06 核对）：800 站内刀在首次有效调用（产生实际扣费）后发放，1000 站内刀要等累计有效消费满 500 站内刀；邀请或消费记录进入站方审核时，奖励可能被冻结或取消",
+        "推荐人推广码和注册邀请码是两回事：推广码  只关联推荐人，没有注册邀请码仍然无法完成注册",
+        "站内余额以 $ 计价，站方称之为站内 API 余额，站点也未开放充值；本页按站内刀登记，不计入跨站美元合计"
+      ],
       "community": [
-        "Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723",
+        "Telegram 机器人（领注册邀请码）：https://t.me/OmniAI_cc_Assistant_Bot",
         "Telegram 群：https://t.me/omniai_zh"
       ]
     },

@@ -22,7 +22,7 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-06 07:38 UTC
+**Dados atualizados em:** 2026-12-07 09:11 UTC
 
 ## Visão geral
 
@@ -31,10 +31,11 @@ Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links 
 | **DoCode** | Acessível | **300 unidades internas (não USD)** | Sorteio grátis + cupons de desconto para recarga | [Abrir serviço / cadastrar](https://docode.cc/register?aff=suPH) | Entre no grupo do QQ para desbloquear muito mais benefícios |
 | **Redapi** | Acessível | **50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral** | Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo | [Abrir serviço / cadastrar](https://redapi.vip/register) | Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ |
 | **星驰管家** | Acessível | **$1000** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/xingchi66bot?start=inv_8111640723) | Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro |
+| **ChatflowsAI** | Acessível | **50 unidades internas (não USD)** | 50 unidades internas (não USD)/dia · Check-in diário | [Abrir serviço / cadastrar](https://ai.chatflowsai.com/register) | Código de convite com LDC no tópico do operador no LINUX DO https://linux.do/t/topic/3249865; o aff desta página só vincula quem indicou. Check-in diário de 50 unidades internas a partir das 12:00 no horário de Pequim |
 | **AgentRouter** | Acessível | **$175** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://agentrouter.org/register?aff=NVN4) | O cadastro exige uma conta GitHub com pelo menos 1 ano |
 | **Mirasim** | Acessível | **$5** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://mirasim.ai/) | Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2 |
 | **AnyRouter** | Acessível | **$150** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://anyrouter.top/register?aff=LEGK) | O cadastro exige uma conta LinuxDO de nível 2 |
-| **OmniAI** | Acessível | **Não divulgado publicamente** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) | Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc |
+| **OmniAI** | Acessível | **Não divulgado publicamente** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://sub.omniai.cc/register) | Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido |
 | **Happy Code** | Acessível | **$100** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://happycodeai.com/register) | Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários |
 | **Prime Relay** | Acessível | **$20** | Check-in diário disponível | [Abrir serviço / cadastrar](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | É necessário entrar no grupo do QQ 239561070 |
 | **Codex Relay** | Acessível | **$10** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://codex-relay.codes/register?aff=UjvP) | — |
@@ -66,7 +67,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -106,7 +107,7 @@ Gateway unificado de APIs de IA (exibido no site como 红联 API) para GPT, Clau
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + 0.5 unidades internas (não USD) saldo geral
 - **Créditos diários**: Check-in com /签到 no grupo do QQ; recompensas e condições conforme o grupo
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -143,7 +144,7 @@ Cadastro por indicação no Telegram com créditos generosos, multiplicador de 0
 - **Cadastre-se por este link de indicação**: $1000
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
 
@@ -167,6 +168,41 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 Não divulgado publicamente
 
 [Notas completas da fonte (chinês)](https://wangpanying.github.io/ai-coding-welfare/sites/xingchi/)
+## ChatflowsAI
+
+Estação comunitária com modelos da série GPT-6.2 e check-in diário de 50 unidades internas. O cadastro exige um código de convite, que o operador distribui no LINUX DO CDK em troca de créditos LINUX DO (LDC).
+
+[Abrir serviço / cadastrar](https://ai.chatflowsai.com/register) · [Detalhes](https://wangpanying.github.io/ai-coding-welfare/pt-BR/sites/chatflowsai/)
+
+
+- **Créditos no primeiro dia / plano**: 50 unidades internas (não USD)
+- **Créditos diários**: 50 unidades internas (não USD)/dia · Check-in diário
+- **Status**: Acessível
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
+- **Observações**: Código de convite com LDC no tópico do operador no LINUX DO https://linux.do/t/topic/3249865; o aff desta página só vincula quem indicou. Check-in diário de 50 unidades internas a partir das 12:00 no horário de Pequim
+
+
+### Requisitos de cadastro
+
+Nenhum código de indicação foi configurado aqui. Os links de cadastro não contêm indicação e os bônus de indicação não entram no total; as condições abaixo são apenas informativas. O cadastro exige um código de convite à parte. O operador distribui os códigos pelo LINUX DO CDK no tópico do LINUX DO https://linux.do/t/topic/3249865 (5 LDC cada, estoque limitado; é preciso uma conta LINUX DO que atenda às condições da página do CDK). Abra o link completo de indicação desta página, mantenha aff= e informe e-mail, senha e o código de convite. O código aff só vincula a conta a quem indicou e não funciona como código de convite. As configurações públicas não exigem código de verificação por e-mail nem verificação humana e não restringem domínios de e-mail. A página de login também oferece entrada por Telegram e LINUX DO, mas respostas no tópico recomendam cadastrar-se primeiro por e-mail e vincular o LINUX DO depois. A redefinição de senha está desativada, então guarde bem a sua senha.
+
+### Recompensas, limites e cuidados importantes
+
+O check-in diário do console (https://ai.chatflowsai.com/checkin/) abre uma nova rodada todos os dias às 12:00 no horário de Pequim; em cada rodada, um check-in rende 50 unidades internas, creditadas direto no saldo. Não há crédito de cadastro divulgado, e quem é convidado não recebe nada extra: a recompensa de indicação (66 unidades quando o convidado consome 30) vai só para quem indicou. O site chama o saldo de “额度”, não oferece recarga nem divulga taxa em dólar, por isso ele é registrado em unidades internas e fica fora dos totais em USD. O tópico do operador (2026-11-26) lista gpt-6.2-astra e gpt-6.2-sol; uma resposta de 2026-12-04 disse que o gpt-6.2-astra saiu, e não há lista pública de modelos. Respostas de 2026-12-04 a 12-07 também relatam cadastros que falham, erros HTTP 403 e contas já cadastradas que não conseguem mais entrar (possivelmente removidas). Em 2026-12-07 foram verificadas as configurações públicas, a página de check-in, a página de indicações da conta do mantenedor e o tópico do operador; os créditos do check-in e as chamadas de modelo não foram testados.
+
+### Configuração do cliente
+
+Crie uma chave de API no painel e use apenas um modelo disponível para sua conta. URLs base Anthropic não incluem /v1; as compatíveis com OpenAI geralmente incluem. Um endpoint de protocolo não garante suporte a todos os modelos ou clientes.
+
+- [Painel](https://ai.chatflowsai.com)
+
+### Dados públicos dos modelos
+
+Somente modelos retornados pelos dados públicos são listados; a ausência de dados não significa ausência de modelos. Confirme preços atuais, grupos da conta e disponibilidade no painel. Preços por requisição não são preços por token.
+
+Não divulgado publicamente
+
+[Notas completas da fonte (chinês)](https://wangpanying.github.io/ai-coding-welfare/sites/chatflowsai/)
 ## AgentRouter
 
 Gateway comunitário com créditos de cadastro, indicação e check-in diário; endpoints Anthropic e compatíveis com OpenAI.
@@ -224,7 +260,7 @@ Ambiente multiagente para programação. As faixas de indicação somam até 300
 - **Concluir o Get started**: $5
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -262,7 +298,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:38 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -290,25 +326,25 @@ Não divulgado publicamente
 [Notas completas da fonte (chinês)](https://wangpanying.github.io/ai-coding-welfare/sites/anyrouter/)
 ## OmniAI
 
-Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite pelo bot de indicação no Telegram.
+Acesso gratuito e ilimitado à API da série GPT-6. Obtenha o código de convite de cadastro pelo bot do Telegram e cadastre-se pelo link de indicação desta página.
 
-[Abrir serviço / cadastrar](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) · [Detalhes](https://wangpanying.github.io/ai-coding-welfare/pt-BR/sites/omniai/)
+[Abrir serviço / cadastrar](https://sub.omniai.cc/register) · [Detalhes](https://wangpanying.github.io/ai-coding-welfare/pt-BR/sites/omniai/)
 
 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
-- **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8111640723) e cadastre-se em https://sub.omniai.cc
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
+- **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
 ### Requisitos de cadastro
 
-Nenhum código de indicação foi configurado aqui. Os links de cadastro não contêm indicação e os bônus de indicação não entram no total; as condições abaixo são apenas informativas. Abra o link completo de indicação no Telegram, mantenha start=ref_8111640723 e inicie @OmniAI_cc_Assistant_Bot para receber um código de convite; depois, conclua o cadastro em https://sub.omniai.cc.
+Nenhum código de indicação foi configurado aqui. Os links de cadastro não contêm indicação e os bônus de indicação não entram no total; as condições abaixo são apenas informativas. Obtenha um código de convite de cadastro em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e abra o link completo de indicação desta página: ele preenche e bloqueia o código de indicação . Informe e-mail, senha e o código de convite para se cadastrar. O código de indicação só vincula a conta a quem indicou e não substitui o código de convite.
 
 ### Recompensas, limites e cuidados importantes
 
-A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.
+A OmniAI oferece APIs GPT-6 gratuitas e ilimitadas. Assim, desenvolvedores podem se concentrar na criatividade e no código sem se preocupar com o custo de tokens. Contas cadastradas pelo link de indicação desta página recebem 800 unidades internas de saldo após a primeira chamada de API válida (que gere cobrança real) e mais 1000 quando o consumo válido chega a 500. Valem as regras da página de indicações do operador (verificadas em 2026-12-06), e as recompensas podem ser congeladas ou canceladas enquanto registros de indicação ou de uso estiverem em análise. O saldo aparece em $, mas a OmniAI o chama de saldo interno de API e não oferece recarga, por isso ele é registrado em unidades internas e fica fora dos totais em USD. Consulte o console em https://sub.omniai.cc para ver os modelos disponíveis e a configuração da API, ou acompanhe novidades em https://t.me/omniai_zh.
 
 ### Configuração do cliente
 
@@ -334,7 +370,7 @@ Cadastre-se no Happy Code para receber $100 em créditos. Entre no grupo QQ 3677
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -370,7 +406,7 @@ O Prime Relay oferece $20 em créditos no primeiro dia de cadastro e permite che
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -406,7 +442,7 @@ Cadastre-se no Codex Relay para receber US$ 10 em créditos de API.
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 
 
 ### Requisitos de cadastro
@@ -440,7 +476,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:38 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 
 
 ### Requisitos de cadastro
@@ -476,7 +512,7 @@ Entre no grupo QQ 1064350952 e vincule suas contas QQ e do site para receber 50 
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -512,7 +548,7 @@ O grupo promocional oferece, por tempo limitado, modelos Flash da DeepSeek, GLM 
 - **Créditos no primeiro dia / plano**: Não divulgado publicamente
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-06 07:37 UTC
+- **Dados atualizados em**: 2026-12-07 09:11 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 
