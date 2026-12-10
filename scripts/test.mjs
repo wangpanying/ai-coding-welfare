@@ -1631,7 +1631,7 @@ const OPENMINDS = CATALOG.find((s) => s.id === 'openminds');
 // 属于每天重置的额度池（dailyQuota），不是越签越多的签到；站点不开放充值，按站内刀登记。
 // 福利码、邀请奖励（朋友注册且 7 天内用过本站，邀请人每位得 $30）和 Astra 余额都是另算的永久额度，只写进文案。
 test('OpenMinds 每日领取补满到 200 站内刀，按每日额度池登记：不累积、不计入美元合计', () => {
-  assert.equal(OPENMINDS.signupUrl, 'https://openminds.one/register?aff=35U385GAKGWL');
+  assert.equal(OPENMINDS.signupUrl, 'https://openminds.one/register?aff=DH5NKGA3YEFR');
   assert.equal(OPENMINDS.homeUrl, 'https://openminds.one');
   assert.equal(OPENMINDS.panel, 'sub2api');
   assert.equal(OPENMINDS.statusApi, 'https://openminds.one/api/v1/settings/public');
@@ -1664,7 +1664,7 @@ test('OpenMinds 在总表第六行，首页、详情和横评都写清每日补�
   const row = rows[5];
   assert.ok(row.includes('**200 站内刀**') && row.includes('200 站内刀/天（重置）'));
   assert.ok(row.includes('每日额度池 200 站内刀（每天重置，不累积）'));
-  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=35U385GAKGWL)'));
+  assert.ok(row.includes('[点此注册 →](https://openminds.one/register?aff=DH5NKGA3YEFR)'));
   assert.ok(row.includes('注册链接中已自带'), 'aff 参数在链接里，推荐人自动绑定');
   assert.ok(row.includes('https://t.me/openminds_one'), '备注列给出发福利码的 TG 频道');
   assert.ok(!row.includes('$200'), '站内刀不能写成美元');
@@ -1684,7 +1684,7 @@ for (const locale of TRANSLATED_LANGUAGES) {
     const copy = catalog.sites.openminds;
     for (const output of [renderLocalizedReadme(args), renderLocalizedHome(args), renderLocalizedSite(args)]) {
       assert.ok(output.includes(`200 ${catalog.ui.siteUnits}`));
-      assert.ok(output.includes('https://openminds.one/register?aff=35U385GAKGWL'));
+      assert.ok(output.includes('https://openminds.one/register?aff=DH5NKGA3YEFR'));
     }
     assert.ok(copy.remarks.includes('https://t.me/openminds_one'));
     assert.ok(renderLocalizedReadme(args).includes(catalog.ui.pool), '每日额度池要标成重置，不能写成签到');
@@ -2249,5 +2249,41 @@ if (HAS_BASH) {
 } else {
   console.log('  · 没有 bash，跳过 quickstart.sh 的实跑用例');
 }
+
+console.log('生态联动：国内镜像、自动签到扩展与 B 站互链');
+test('生态联动信息同时渲染进 README、首页与支持自动签到的站点详情页，缺省配置时安静降级', () => {
+  const ecoMeta = {
+    ...META,
+    mirrorUrl: 'https://ai.6659993.xyz/',
+    bilibili: { name: '做题好恶心', spaceUrl: 'https://space.bilibili.com/430355212', videoUrl: 'https://www.bilibili.com/video/BV152kZzLEPM/' },
+    checkinPlugin: {
+      name: 'AnyRouter & 多站自动签到',
+      version: '2.1.1',
+      repoUrl: 'https://github.com/panxunying/anyrouter-auto-checkin',
+      releaseUrl: 'https://github.com/panxunying/anyrouter-auto-checkin/releases/latest',
+      downloadPath: 'assets/anyrouter-auto-checkin.zip',
+      siteIds: ['demo'],
+    },
+  };
+  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
+  const md = renderReadme({ meta: ecoMeta, sites: [SITE], live, groups: [], history: HIST });
+  assert.ok(md.includes('https://ai.6659993.xyz/'), 'README 应包含国内直连镜像链接');
+  assert.ok(md.includes('https://github.com/panxunying/anyrouter-auto-checkin'), 'README 应包含自动签到插件仓库');
+  assert.ok(md.includes('https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip'), 'README 应包含镜像站免梯子直连 ZIP');
+  assert.ok(md.includes('https://space.bilibili.com/430355212'), 'README 应包含 B 站主页');
+  assert.ok(md.includes('支持自动签到'), 'README 中支持自动签到的站点应展示提示');
+
+  const html = renderHtml({ meta: ecoMeta, sites: [SITE], live, css: '', groups: [], history: HIST });
+  assert.ok(html.includes('id="checkin-plugin"'), '首页应渲染生态联动区块');
+  assert.ok(html.includes('href="assets/anyrouter-auto-checkin.zip"'), '首页应使用相对路径提供免梯子 ZIP 下载');
+  assert.ok(html.includes('https://space.bilibili.com/430355212'), '首页应包含 B 站主页入口');
+  assert.ok(html.includes('🤖 支持自动签到'), '支持自动签到的站点卡片应带徽章');
+
+  const siteHtml = renderSitePage({ meta: ecoMeta, site: SITE, snap: FIXED_SNAP, live, css: '', history: HIST, siblings: [] });
+  assert.ok(siteHtml.includes('href="../../assets/anyrouter-auto-checkin.zip"'), '站点详情页应提供相对路径 ZIP 下载');
+
+  const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
+  assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
+});
 
 console.log(`\n${process.exitCode ? '✘ 有用例失败' : `✔ 全部通过（${passed} 项）`}`);
