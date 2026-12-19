@@ -22,16 +22,18 @@ Community gateways, free API credits and low-cost plans for Claude Code, Codex a
 
 A translated guide to the listed services. Amounts, model IDs, prices and referral URLs are generated from the same data as the Chinese edition. Detailed comparison, history, upstream documentation and some service interfaces remain in Chinese.
 
-**Snapshot updated:** 2026-12-18 05:27 UTC
+**Snapshot updated:** 2026-12-19 05:16 UTC
 
 ## Site overview
 
 | Site | Status | First-day credits / plan | Daily credits | Signup | Remarks |
 | --- | --- | --- | --- | --- | --- |
+| **无限可能 API** | Reachable | **1 site units (not USD)** | 0.5 site units (not USD)/day · Daily check-in | [Open service / register](https://api.wuxiankeneng.top/register) | Use the full referral link (keep aff=); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
 | **DoCode** | Reachable | **300 site units (not USD)** | Free prize draw + top-up discount coupons | [Open service / register](https://docode.cc/register?aff=suPH) | Join the QQ group to unlock many more perks |
 | **Redapi** | Reachable | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | [Open service / register](https://redapi.vip/register) | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
 | **ChatflowsAI** | Reachable | **50 site units (not USD)** | 50 site units (not USD)/day · Daily check-in | [Open service / register](https://ai.chatflowsai.com/register) | Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time |
 | **OmniAI** | Reachable | **Not publicly specified** | Not publicly specified | [Open service / register](https://sub.omniai.cc/register) | Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending |
+| **蚂蚁数科MaaS** | Reachable | **1000 points** | Not publicly specified | [Open service / register](https://maas.antdigital.com/) | Sign up via https://maas.antdigital.com/ and bind within 24 hours for 2,000 points each; use a Token Plan for Agent API key to draw from plan points |
 | **星驰管家** | Reachable | **$1000** | Not publicly specified | [Open service / register](https://t.me/xingchi66bot?start=inv_8111640723) | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
 | **贾维斯** | Reachable | **≈$300** | ≈$300/day · Daily check-in | [Open service / register](https://jarvisai.to/register) | Register through the full referral link, keep aff=, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1 |
 | **Penguin Go** | Reachable | **¥150** | ¥100/day · Daily check-in | [Open service / register](https://go.penguin.ooo/?invite=eZkaA95nqQNU) | Register via this link (keep invite=eZkaA95nqQNU); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval |
@@ -60,6 +62,43 @@ Credit policies are manually recorded from provider notices; public endpoints do
 2. Create a key in the dashboard. Use the verified endpoint below, or obtain the current endpoint from the provider if none is public.
 3. Configure a supported client, try a small request and check actual balance consumption before relying on the service.
 
+## 无限可能 API
+
+Sub2API platform with 0.5 site units on signup and 0.5 site units via daily check-in, 0.12x default text-group multiplier, OpenAI Responses API and image models.
+
+[Open service / register](https://api.wuxiankeneng.top/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/)
+
+
+- **First-day credits / plan**: 1 site units (not USD)
+- **Signup**: 0.5 site units (not USD)
+- **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
+- **Status**: Reachable
+- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Remarks**: Use the full referral link (keep aff=); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
+
+
+### Registration requirements
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Open the full referral link https://api.wuxiankeneng.top/register and keep aff=. Only @qq.com email addresses with email verification are accepted (no invitation code or third-party OAuth required). Choose the matching model group in the console before creating an API key.
+
+### Rewards, limits and important caveats
+
+Balances are tracked in internal site units (¥1 top-up equals 1 balance unit, 0.12x text-group multiplier with cached-input discounts) and excluded from USD totals. The 0.5 signup and 0.5 daily check-in figures come from the operator submission (Issue #219) and were not verified with a signed-in account. Public settings (checked 2026-12-19) show sub2api v0.2.27 with @qq.com whitelist and password reset disabled. Use https://api.wuxiankeneng.top/v1 with OpenAI Responses API; see https://api.wuxiankeneng.top/first-request.html and https://api.wuxiankeneng.top/cost-estimate.html for guides and estimates.
+
+### Client setup
+
+Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
+
+- OpenAI Base URL: `https://api.wuxiankeneng.top/v1`
+- [Provider documentation (may be Chinese)](https://api.wuxiankeneng.top/first-request.html)
+
+### Public model snapshot
+
+Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
+
+Not publicly specified
+
+[Full source notes (Chinese)](https://wangpanying.github.io/ai-coding-welfare/sites/wuxiankeneng/)
 ## DoCode
 
 New API gateway with Claude and GPT services; bonuses use internal site units, not US dollars.
@@ -72,7 +111,7 @@ New API gateway with Claude and GPT services; bonuses use internal site units, n
 - **Referral bonus**: 250 site units (not USD)
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:26 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -112,7 +151,7 @@ Unified AI API gateway (shown on the site as 红联 API) for GPT, Claude, Gemini
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + 0.5 site units (not USD) general balance
 - **Daily credits**: Check in with /签到 in the QQ group; rewards and conditions follow the group's rules
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:26 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -148,7 +187,7 @@ GPT-6.2-series community relay: join the Telegram group and DM the bot for a reg
 - **First-day credits / plan**: 50 site units (not USD)
 - **Daily credits**: 50 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:26 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -183,7 +222,7 @@ Free, unlimited GPT-6-series API access. Get a registration invitation code from
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:26 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -208,6 +247,44 @@ Only models returned by the public snapshot are listed; missing data does not me
 Not publicly specified
 
 [Full source notes (Chinese)](https://wangpanying.github.io/ai-coding-welfare/sites/omniai/)
+## 蚂蚁数科MaaS
+
+Ant Digital MaaS platform offering 1,000 free points on the Token Plan for Agent free tier plus 2,000 referral points for both sides, with Anthropic and OpenAI-compatible APIs.
+
+[Open service / register](https://maas.antdigital.com/) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/antdigital/)
+
+
+- **First-day credits / plan**: 1000 points
+- **Signup**: 1000 points
+- **Daily credits**: Not publicly specified
+- **Status**: Reachable
+- **Snapshot updated**: 2026-12-19 05:16 UTC
+- **Remarks**: Sign up via https://maas.antdigital.com/ and bind within 24 hours for 2,000 points each; use a Token Plan for Agent API key to draw from plan points
+
+
+### Registration requirements
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Open the full referral link https://maas.antdigital.com/ to register (or enter referral code  within 24 hours of signup to bind). Activate the free Token Plan for Agent package (1,000 points) and create a dedicated Token Plan for Agent API key in the console.
+
+### Rewards, limits and important caveats
+
+Balances are counted in platform Credits (points) and excluded from USD totals. Under the official rules (checked 2026-12-19), referral binding must be completed within 24 hours of registration, each referrer is capped at 10 valid referrals per day (excess bindings earn no reward for either party), referral points are valid for 30 days, and the campaign ends on 2026-12-31 23:59:59. Always use a Token Plan for Agent API key: pay-as-you-go keys do not draw from plan credits. Both https://maas-api.antdigital.com (Anthropic) and https://maas-api.antdigital.com/v1 (OpenAI chat) returned HTTP 401 without a key on 2026-12-19; check https://maas.antdigital.com/docs and the console for supported models.
+
+### Client setup
+
+Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
+
+- Anthropic Base URL: `https://maas-api.antdigital.com`
+- OpenAI Base URL: `https://maas-api.antdigital.com/v1`
+- [Provider documentation (may be Chinese)](https://maas.antdigital.com/docs)
+
+### Public model snapshot
+
+Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
+
+Not publicly specified
+
+[Full source notes (Chinese)](https://wangpanying.github.io/ai-coding-welfare/sites/antdigital/)
 ## 星驰管家
 
 Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a access.
@@ -219,7 +296,7 @@ Telegram referral signup with generous credits, a 0.25 multiplier and GPT6a acce
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -253,7 +330,7 @@ Codex-focused public relay. Register through the referral link, then claim about
 - **First-day credits / plan**: ≈$300
 - **Daily credits**: ≈$300/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:26 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Register through the full referral link, keep aff=, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -290,7 +367,7 @@ Official model gateway for PenguinHarness (penguin): signup grants ¥10 general 
 - **Signup**: ¥50
 - **Daily credits**: ¥100/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Register via this link (keep invite=eZkaA95nqQNU); ¥10 general + ¥40 Gemini on signup and ¥100 daily check-in; standard users default to PenguinHarness (MMSP), while direct Anthropic/OpenAI endpoints require VIP or admin approval
 
 
@@ -327,7 +404,7 @@ Sub2API community relay (keyruo): join the “keyruo公益” Telegram group and
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -364,7 +441,7 @@ Meta's personal AI agent (Web, iOS and Android): join via https://muse.ai/join a
 - **Redeem code  in Settings within 48 hours**: 1B tokens
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Meta's personal AI agent; redeem code  in Settings within 48 hours of joining for 1 billion (1B) Muse tokens each
 
 
@@ -399,7 +476,7 @@ Codex (GPT) community relay: claim once a day after 00:00 Beijing time and your 
 - **First-day credits / plan**: 200 site units (not USD)
 - **Daily credits**: 200 site units (not USD)/day · Daily pool (resets; no rollover)
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -481,7 +558,7 @@ Multi-agent coding workspace. Referral tiers add up to 300 credits (1 credit = U
 - **Finish Get started**: $5
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -519,7 +596,7 @@ New API gateway with signup/referral credits, daily check-ins and Anthropic/Open
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -556,7 +633,7 @@ Register with Happy Code to receive $100 in credits. Join QQ group 367746547 and
 - **Signup**: $100
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -592,7 +669,7 @@ Prime Relay offers $20 in credits on the first day of registration and supports 
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -628,7 +705,7 @@ Register with Codex Relay to receive $10 in API credits.
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 
 
 ### Registration requirements
@@ -662,7 +739,7 @@ OpenAI-compatible gateway and app store using internal points, with referral and
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 
 
 ### Registration requirements
@@ -698,7 +775,7 @@ Join QQ group 1064350952 and link your QQ and site accounts to receive 50 intern
 - **Claim after joining QQ and linking your account**: 50 site units (not USD) + ¥2 general trial credit
 - **Daily credits**: After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -734,7 +811,7 @@ The limited-time promo group offers Flash models from DeepSeek, GLM and MiniMax.
 - **First-day credits / plan**: Not publicly specified
 - **Daily credits**: No check-in
 - **Status**: Reachable
-- **Snapshot updated**: 2026-12-18 05:27 UTC
+- **Snapshot updated**: 2026-12-19 05:16 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 

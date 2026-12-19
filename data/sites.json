@@ -64,6 +64,93 @@
   },
   "sites": [
     {
+      "id": "wuxiankeneng",
+      "name": "无限可能 API",
+      "subtitle": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图",
+      "remarks": "使用本页完整邀请链接（保留 aff=）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费",
+      "recommended": false,
+      "panel": "sub2api",
+      "credits": {
+        "signup": 0.5,
+        "invite": null,
+        "dailyCheckin": 0.5,
+        "approx": false,
+        "unit": "site-usd",
+        "note": "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验。站方费用估算页写明常规充值 ¥1 = 1 站内余额（人民币 1:1 到账），文本组默认倍率 0.12 且支持缓存读取优惠计价；因不是按美元汇率折算，按站内刀登记、不计入跨站美元合计。"
+      },
+      "signupUrl": "https://api.wuxiankeneng.top/register",
+      "homeUrl": "https://api.wuxiankeneng.top",
+      "docsUrl": "https://api.wuxiankeneng.top/first-request.html",
+      "statusApi": "https://api.wuxiankeneng.top/api/v1/settings/public",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "Sub2API",
+        "每日签到",
+        "0.12 倍率",
+        "OpenAI Responses",
+        "Codex",
+        "GPT-6.3-Astra",
+        "AI 绘图"
+      ],
+      "highlights": [
+        "本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。",
+        "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验",
+        "文本组默认倍率 0.12，人民币 1:1 充值到账，支持 95% 缓存命中优惠计费并在使用记录中展示缓存命中明细",
+        "公开模型广场已上线 GPT-6.3-Astra、GPT-6.2-Astra / Sol、GPT-6.1-Sol / Terra、GPT-6 / GPT-5.6 及 GPT Image / Gemini 绘图模型",
+        "支持 OpenAI Responses API（Base URL 为 https://api.wuxiankeneng.top/v1）、流式输出（SSE）与多档推理强度，适配 Codex、DeepSeek Harness（DSH）与 OpenAI 兼容客户端",
+        "内置新手接入教程（first-request.html）、同档费用估算工具（cost-estimate.html）与「星芽」AI 客服及工单支持"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": "https://api.wuxiankeneng.top/v1"
+      },
+      "openaiWireApi": "responses",
+      "openaiAuthRequired": true,
+      "defaultModel": "gpt-6.3-astra",
+      "modelsSummary": "GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图",
+      "modelsNote": "2026-12-19 实测公开模型广场 /api/v1/model-plaza 开放 3 个分组：文本组（0.12 倍率）含 gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6.1-terra、gpt-6-astra、gpt-6-luna、gpt-5.6-sol 等；gpt图片分组（0.997 倍率）含 gpt-image-1/1.5/2/2.5/2.6 系列；大香蕉生图（1 倍率）含 gemini-3-pro-image、gemini-3.1-flash-image、gemini-nano-banana-2.1/3 等。具体可用模型与实时扣费请以站内模型广场和使用记录为准。",
+      "faq": [
+        [
+          "无限可能 API 新用户能拿多少免费额度？",
+          "按站长投稿（Issue #219），注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验。站点人民币充值比例为 1:1（¥1 到账 1 站内余额），文本组默认倍率 0.12 且支持缓存读取优惠计价，因不按美元折算，本页按站内刀登记、不计入跨站美元合计。"
+        ],
+        [
+          "注册需要邀请码或海外账号吗？",
+          "不需要注册邀请码，也无需 GitHub 或 LinuxDO 账号。打开本页完整邀请链接 https://api.wuxiankeneng.top/register aff=）即可注册；目前仅支持 QQ 邮箱（@qq.com）并需要接收邮箱验证码。"
+        ],
+        [
+          "如何接入 Codex / OpenAI 兼容客户端？",
+          "登录后在控制台先选好对应分组（如 0.12 倍率文本组）再创建 API Key，客户端配置 Base URL 为 https://api.wuxiankeneng.top/v1，使用 OpenAI Responses 协议（wire_api = responses），详细示例见官方新手接入页 https://api.wuxiankeneng.top/first-request.html。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "QQ 邮箱 + 邮箱验证码 + 密码"
+        ],
+        "requirements": [
+          "打开本页完整邀请链接 https://api.wuxiankeneng.top/register aff=）；站点开启 affiliate，无需单独填写注册邀请码",
+          "目前仅支持 @qq.com 邮箱注册并需完成邮箱验证码验证（2026-12-19 实测公开配置 registration_email_suffix_whitelist 为 [\"@qq.com\"]）",
+          "注册完成后先按目标模型选择对应分组（文本组 / gpt图片分组 / 大香蕉生图）再创建 API Key"
+        ]
+      },
+      "earnMore": [
+        "每日签到：站长投稿说明每日签到可得 0.5 站内刀，可与注册赠送的 0.5 站内刀叠加使用",
+        "邀请好友：站点已开启 affiliate 推广功能，登录后可在控制台查看专属推广链接与规则"
+      ],
+      "caveats": [
+        "仅支持 @qq.com 邮箱注册（需邮箱验证码），未开放第三方 OAuth 登录，且不支持密码找回（password_reset_enabled=false），请妥善保管账号密码",
+        "额度按站内余额计价（常规充值 ¥1 = 1 站内余额，文本组默认倍率 0.12），不计入跨站美元合计；实际扣费以控制台「使用记录」为准",
+        "官方新手接入页与投稿说明面向 OpenAI 兼容 / Responses API（Codex、DSH、OpenAI SDK），未登记 Anthropic 原生兼容协议",
+        "如需后续充值，官方接入页注明流程为支付宝付款后在站内提交付款信息并人工审核入账，并非付款秒到",
+        "实测 2026-12-19：/api/v1/settings/public 返回 200（sub2api v0.2.27、注册开放）、/api/v1/model-plaza 公开可读、/v1/models 未带 Key 返回 401；0.5 注册与 0.5 签到额度为站长投稿（Issue #219）提供，未经登录实测"
+      ],
+      "community": [
+        "新手接入教程：https://api.wuxiankeneng.top/first-request.html",
+        "费用估算工具：https://api.wuxiankeneng.top/cost-estimate.html"
+      ]
+    },
+    {
       "id": "docode",
       "name": "DoCode",
       "subtitle": "New API 中转站 · 注册送 50 站内刀，注册时填邀请码 suPH 再加 250，首日 300 刀，Claude 与 GPT 都在架上",
@@ -416,6 +503,84 @@
         "Telegram 机器人（领注册邀请码）：https://t.me/OmniAI_cc_Assistant_Bot",
         "Telegram 群：https://t.me/omniai_zh"
       ]
+    },
+    {
+      "id": "antdigital",
+      "name": "蚂蚁数科MaaS",
+      "subtitle": "Token Plan for Agent 免费版 1,000 积分 + 邀请绑定双方各得 2,000 积分 · 兼容 Anthropic / OpenAI 双协议",
+      "remarks": "通过本页邀请链接（https://maas.antdigital.com/）注册并在 24 小时内完成绑定，双方各得 2,000 积分；需创建 Token Plan for Agent 专属 API Key 才会抵扣套餐积分",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 1000,
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "point",
+        "note": "官方 /api/v1/agent-credit/specs 公示 Token Plan for Agent 免费版（¥0）含 1,000 积分；通过本页邀请链接注册并在 24 小时内完成绑定，双方各得 2,000 积分（首日合计 3,000 积分）。站内按积分计价，不计入跨站美元合计。"
+      },
+      "signupUrl": "https://maas.antdigital.com/",
+      "homeUrl": "https://maas.antdigital.com",
+      "docsUrl": "https://maas.antdigital.com/docs",
+      "statusApi": "https://maas-api.antdigital.com/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "积分制",
+        "免费额度",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。",
+        "Token Plan for Agent 免费版含 1,000 积分，通过本页邀请链接注册并在 24 小时内绑定再得 2,000 积分，合计 3,000 积分",
+        "同时提供 Anthropic 兼容（https://maas-api.antdigital.com）与 OpenAI 兼容（https://maas-api.antdigital.com/v1）接口，支持 Claude Code、Codex、OpenCode、Qwen Code、OpenClaw 等开发工具",
+        "模型广场已上线 DeepSeek、Qwen、GLM、Kimi、MiniMax、Ling 等多厂商模型（公开目录含 140+ 模型，以控制台套餐可用列表为准）",
+        "使用套餐积分前需在控制台创建 Token Plan for Agent 类型的专属 API Key，按量付费类型的 Key 不会抵扣套餐积分"
+      ],
+      "endpoints": {
+        "anthropic": "https://maas-api.antdigital.com",
+        "openai": "https://maas-api.antdigital.com/v1"
+      },
+      "modelsSummary": "DeepSeek / Qwen / GLM / Kimi / MiniMax / Ling 等",
+      "modelsNote": "2026-12-19 实测公开目录 /api/v1/model-service/public/page-list 收录 141 个模型，含 DeepSeek-V4.1-Flash、Qwen4-Max、GLM 5.4、Kimi K3.1 Pro、MiniMax M4、Ling 3.2 等；不同模型与思考/工具调用的积分消耗不同，Token Plan for Agent 实际可调用模型清单以登录后控制台为准。",
+      "faq": [
+        [
+          "蚂蚁数科MaaS 新用户能领多少免费额度？",
+          "按官方接口 /api/v1/agent-credit/specs 与前端活动规则（2026-12-19 核对），Token Plan for Agent 免费版（¥0）含 1,000 积分；通过本页邀请链接注册并在注册后 24 小时内完成绑定，双方各得 2,000 积分，首日合计 3,000 积分。积分与美元无公开换算关系，不计入跨站美元合计。"
+        ],
+        [
+          "通过本页邀请链接注册，邀请奖励有哪些限制？",
+          "打开本页完整邀请链接 https://maas.antdigital.com/ 注册（或在注册成功后 24 小时内手动补填推荐码  完成绑定）。官网规则写明：每位推荐人每日限 10 名有效邀请，超额绑定不成立、双方均无奖励；绑定成功即发奖，奖励积分有效期 30 天；活动截至 2026 年 12 月 31 日 23:59:59。"
+        ],
+        [
+          "如何在 Claude Code / Codex / OpenCode 中接入？",
+          "先登录蚂蚁数科MaaS 控制台，开通免费版并创建「Token Plan for Agent」类型的专属 API Key（按量付费 Key 不扣套餐积分）。Claude Code 配置 ANTHROPIC_BASE_URL=https://maas-api.antdigital.com，Codex / OpenCode / OpenAI SDK 配置 base_url=https://maas-api.antdigital.com/v1（wire_api = chat），可用模型 ID 在控制台模型广场或接入文档（https://maas.antdigital.com/docs）确认。"
+        ]
+      ],
+      "register": {
+        "methods": [
+          "支付宝 / 蚂蚁数科账号登录注册"
+        ],
+        "requirements": [
+          "请从本页完整邀请链接 https://maas.antdigital.com/ 进入注册，确保在注册成功后 24 小时内完成推荐关系绑定（未自动带入时可在 24 小时内手动填写推荐码 ）",
+          "登录后先开通 Token Plan for Agent 免费版（1,000 积分），并在控制台创建 Token Plan for Agent 类型的专属 API Key",
+          "推荐人每日有效邀请上限为 10 名；若当日名额已满，次日在仍处于注册后 24 小时内时可重新绑定"
+        ]
+      },
+      "earnMore": [
+        "邀请好友：在控制台获取自己的专属邀请链接分享给好友，好友注册并在 24 小时内完成绑定，双方各得 2,000 积分（每位推荐人每日限 10 名，奖励有效期 30 天，活动截至 2026-12-31 23:59:59）",
+        "官方另提供 Token Plan for Agent 付费套餐（探索版 / 构建版 / 进阶版等）与按量付费模式，免费积分用完后按需评估"
+      ],
+      "caveats": [
+        "站内额度按积分（Credits）计价，不计入跨站美元合计；不同模型、上下文长度及工具调用消耗积分不同，具体以控制台账单与定价页为准",
+        "邀请奖励有明确限制（2026-12-19 核对官网规则）：须在注册后 24 小时内绑定；每位推荐人每日上限 10 名有效邀请，超额绑定不成立且双方无奖励；奖励有效期 30 天；活动截至 2026 年 12 月 31 日 23:59:59",
+        "务必创建「Token Plan for Agent」类型的 API Key：官方引导明确提示其他类型（如按量付费）的 Key 不会使用套餐积分额度，误用可能产生后付费账单",
+        "实测 2026-12-19：https://maas.antdigital.com/ 返回 HTTP 200，https://maas-api.antdigital.com/v1/models 与 /v1/messages 未带 Key 返回 HTTP 401（双协议网关在线），/api/v1/agent-credit/specs 返回免费版 1,000 积分；实际发奖与模型调用以登录后台为准"
+      ],
+      "community": []
     },
     {
       "id": "xingchi",
