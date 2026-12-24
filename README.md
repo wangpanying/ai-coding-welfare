@@ -1,6 +1,6 @@
 <h1 align="center">AI Coding 福利站导航</h1>
 
-**简体中文** · [English](README.en.md) · [हिन्दी](README.hi.md) · [Português (Brasil)](README.pt-BR.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
+<p align="center"><b>简体中文</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.id.md">Bahasa Indonesia</a></p>
 
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集</p>
 
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-20%20%E4%B8%AA-blue" alt="收录站点">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-20%2F20-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241000-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--23%2006.25%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--24%2006.09%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
   <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent 注册</b></a>
 </p>
 
-<p align="center"><a href="https://ai.6659993.xyz/">⚡ 国内直连镜像（免梯子）</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
+<p align="center"><a href="https://ai.6659993.xyz/">💬 Tokenhub FREE 社区</a> · <a href="https://github.com/panxunying/anyrouter-auto-checkin">🤖 自动签到插件</a> · <a href="https://space.bilibili.com/430355212">📺 B 站频道</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/compare/">📊 按次 vs 按量折算横评</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/status/">🩺 可用性历史</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/changelog/">🗓 变动日志</a> · <a href="https://wangpanying.github.io/ai-coding-welfare/feed.xml">🔔 Atom 订阅</a></p>
 
 > [!TIP]
 > **💬 AI Coding 项目交流群 · QQ 群号：1121553067**
@@ -46,43 +46,48 @@
 > [!NOTE]
 > **🔗 多端直连与配套开源工具**
 >
-> - ⚡ **国内免梯子直连镜像**：<https://ai.6659993.xyz/>（Cloudflare Pages 每 6 小时随本仓库自动同步，国内 IPv4/IPv6 秒开）
-> - 🤖 **配套自动签到扩展**：[AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin)（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter） — [免梯子下载 v2.1.1 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) · [GitHub Releases](https://github.com/panxunying/anyrouter-auto-checkin/releases/latest)
+> - 💬 **[Tokenhub FREE 社区](https://ai.6659993.xyz/)** · 交流 AI 编程、开源项目和自托管经验，查看[站点评价](https://ai.6659993.xyz/directory)与[中转站避雷榜](https://ai.6659993.xyz/risks)。
+> - ⚡ [打开国内直连导航](https://ai.6659993.xyz/guide/)
+> - 🤖 **配套自动签到扩展**：[AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin)（Chrome / Edge 定时自动签到 + 额度核对，覆盖 AnyRouter / OmniAI / 星驰API / ChatflowsAI / AgentRouter / KEY RUO / 贾维斯等 9 站，界面支持 16 种语言） — [免梯子下载 v2.7.1 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip) · [GitHub Releases](https://github.com/panxunying/anyrouter-auto-checkin/releases/latest)
 > - 📺 **B 站频道与更新动态**：[UP 主主页（做题好恶心）](https://space.bilibili.com/430355212) · [实时榜演示视频](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 欢迎投稿：Issue 区就是你的免费推广位**
+> **📣 欢迎投稿：论坛就是你的免费推广位**
 >
-> 发现好用的福利站，或者自己就在运营一个？直接[提交 Issue](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)，邀请链接可以一并贴上。Issue 对所有访客公开，本身就是推广渠道；其中特别优质、实测靠谱的，我会收录进正文。想发现更多站点，不妨[逛逛 Issue 区](https://github.com/wangpanying/ai-coding-welfare/issues)。
+> 自己在运营福利站？先到[论坛](https://ai.6659993.xyz/t/listing)申请站长认证，在「站长专区」发一篇介绍帖。有 3 位以上会员在帖子下回复实测结果后，把链接填进[收录申请](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml)，我核对后收录进正文。发现了别人的好站，也可以在「免费福利」板块推荐。只贴个人邀请码的不收。
+>
+> **[收录步骤 →](https://ai.6659993.xyz/t/listing)** · [收录申请](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [逛逛 Issue 区](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
 ## 🚀 一分钟上车
 
-| 站点 | 状态 | 首日可得 | 额度构成 | 之后每天 | 兼容协议 | 模型 | 注册 | 邀请码 | 备注 |
-| :-- | :--: | :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
-| **无限可能 API** | 🟢 在线 | **1 站内刀** | 注册 0.5 站内刀 + 首签 0.5 站内刀 | 0.5 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图** | [点此注册 →](https://api.wuxiankeneng.top/register) | — | 使用本页完整邀请链接（保留 aff=）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费 |
-| **OpenDesign Router** | 🟢 在线 | 通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 | — | Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型** | [点此注册 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | 注册链接中已自带 | GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡 |
-| **DoCode** | 🟢 在线 | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=suPH) | `suPH` | 加qq群可以解锁超多福利 |
-| **Redapi** | 🟢 在线 | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register) | — | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
-| **12ZX** | 🟢 在线 | **≈100 站内刀** | 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://www.12zx.net/auth?mode=register&via=main) | 注册链接中已自带 | 使用本页完整主站链接 https://www.12zx.net/auth?mode=register&amp;via=main%EF%BC%88%E4%BF%9D%E7%95%99 ref=）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
-| **ChatflowsAI** | 🟢 在线 | **50 站内刀** | 首签 50 站内刀 | 50 站内刀/天 | 控制台内查看 | **GPT-6.2 系列** | [点此注册 →](https://ai.chatflowsai.com/register) | — | 注册邀请码通过加入 TG 群 https://t.me/+FSgo-MTBEN5hNGY0 后私聊群机器人获取，本页链接的 aff 只绑定推荐人；进群私聊机器人还可「领取额度」（新人一键到账）与「立即签到」（3 额度/小时，一天可签 24 次，群里不刷屏），站内控制台每天北京时间 12:00 起亦可签到领 50 站内刀 |
-| **OmniAI** | 🟢 在线 | 免费使用 GPT-6 系列 API，不限调用额度与次数。通过本页邀请链接注册，首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀；站方称之为站内 API 余额，站点未开放充值，按站内刀登记、不计入美元合计。 | — | — | 控制台内查看 | **GPT-6 系列** | [点此注册 →](https://sub.omniai.cc/register) | — | 注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀 |
-| **星驰管家** | 🟢 在线 | **$1000** | 通过本页邀请链接注册 $1000 | — | 机器人内查看 | **GPT6a** | [点此注册 →](https://t.me/xingchi66bot?start=inv_8111640723) | 注册链接中已自带 | 倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取 |
-| **贾维斯** | 🟢 在线 | **≈$300** | 首签 ≈$300 | ≈$300/天 | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [点此注册 →](https://jarvisai.to/register) | — | 使用本页完整邀请链接（保留 aff=）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到 |
-| **KEY RUO** | 🟢 在线 | **200 积分** | 进群领兑换码 100 积分 + 首签 100 积分 | 100 积分/天 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://t.me/+D78ZY7g6x4MzNDBh) | — | 先从本页链接进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，再到 https://www.keyruo.com 注册（或 LINUX DO 登录）后在「兑换」页兑换 |
-| **OpenMinds** | 🟢 在线 | **200 站内刀** | 每日额度池 200 站内刀（每天重置，不累积） | 200 站内刀/天（重置） | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [点此注册 →](https://openminds.one/register) | — | 每天北京时间 0 点刷新，在左侧「每日领取」把余额补满到当日额度（最低 200 站内刀，不累积）；TG 频道 https://t.me/openminds_one 每天 16:00、20:00 发福利码 |
-| **AgentRouter** | 🟢 在线 | **$175** | 注册 $100 + 本页邀请 $50 + 首签 $25 | $25/天 | Anthropic + OpenAI | 4 个可查 | [点此注册 →](https://agentrouter.org/register?aff=NVN4) | 注册链接中已自带 | 注册需要满 1 年的 GitHub 账号 |
-| **Mirasim** | 🟢 在线 | **$5** | 完成新手引导 $5 | — | Mirasim 客户端 | **Claude / GPT / Gemini / Kimi / DeepSeek 等** | [点此注册 →](https://mirasim.ai/) | — | 邀请好友最高累计 300 额度，按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 |
-| **AnyRouter** | 🟢 在线 | **$150** | 注册 $75 + 本页邀请 $50 + 首签 $25 | $25/天 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://anyrouter.top/register?aff=LEGK) | 注册链接中已自带 | 注册需要 2 级 LinuxDO 账号 |
-| **Happy Code** | 🟢 在线 | **$100** | 注册 $100 | — | 控制台内查看 | 需登录查看 | [点此注册 →](https://happycodeai.com/register) | — | 需要加 QQ 群 367746547 找群主获取新人体验包 |
-| **Prime Relay** | 🟢 在线 | **$20** | 注册 $20 | 支持每日签到 | OpenAI | **Claude / GPT 等** | [点此注册 →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | 注册链接中已自带 | 需要进qq群,239561070 |
-| **Codex Relay** | 🟢 在线 | **$10** | 注册 $10 | — | 控制台内查看 | 需登录查看 | [点此注册 →](https://codex-relay.codes/register?aff=UjvP) | 注册链接中已自带 | — |
-| **Matrix** | 🟢 在线 | 未配置邀请码 | — | — | OpenAI 兼容 | 需登录查看 | [点此注册 →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | 注册链接中已自带 | — |
-| **万家灯火** | 🟢 在线 | **50 站内刀 + ¥2 通用体验额度** | 进群绑定 QQ 后领取 50 站内刀 + ¥2 通用体验额度<br>GPT 订阅可在「我的订阅」中查看 | 充值 ¥10 后可签到，每日随机领 ¥0.1～1 通用余额 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | 注册链接中已自带 | QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额 |
-| **Claude Agent** | 🟢 在线 | 限时福利组开放指定 Flash 模型，活动期限和可用额度以站内公告为准。 | — | 无签到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [点此注册 →](https://claudeagent.com.cn/sign-up) | — | Claude 官转按量计费，有用户反馈回答质量好。 |
+| 站点 | 状态 | 用户评分 | 首日可得 | 额度构成 | 之后每天 | 兼容协议 | 模型 | 注册 | 邀请码 | 备注 |
+| :-- | :--: | :--: | :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
+| **无限可能 API** | 🟢 在线 | [⭐ 5（2 人）](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 站内刀** | 注册 0.5 站内刀 + 首签 0.5 站内刀 | 0.5 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 绘图** | [点此注册 →](https://api.wuxiankeneng.top/register) | — | 使用本页完整邀请链接（保留 aff=）；仅支持 QQ 邮箱验证码注册，人民币 1:1 充值、文本组默认 0.12 倍率并支持缓存命中计费 |
+| **OpenDesign Router** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-opendesign-router) | 通过本页专属链接注册并完成首单付费（Go 套餐首月 $8 起，每月最高 $220 Coding Plan 额度），额外获赠 1 张额度重置卡；独立 API 钱包余额永不过期。 | — | Go 订阅按 5h / 7 天周期自动刷新；按量 DeepSeek V4.1 Flash 低至 2 折 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 等 100+ 模型** | [点此注册 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | 注册链接中已自带 | GitHub 100K+ Star 开源团队出品；本页链接首单送 1 张额度重置卡，支持 CC Switch 一键接入 Claude Code / Codex，支持支付宝与 Visa / Mastercard 信用卡 |
+| **DoCode** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-docode) | **300 站内刀** | 注册 50 站内刀 + 本页邀请 250 站内刀 | 免费抽奖+充值优惠券 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://docode.cc/register?aff=suPH) | `suPH` | 加qq群可以解锁超多福利 |
+| **Redapi** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-redapi) | **50 站内刀 + 0.5 站内刀 通用余额** | 进群绑定 QQ 后领取 50 站内刀 + 0.5 站内刀 通用余额<br>订阅额度在「我的订阅」中查看 | QQ 群内可 /签到，奖励与条件以群内为准 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://redapi.vip/register) | — | QQ 群 894796942，群里发「/绑定 注册邮箱」领取；每个站内账号和 QQ 限领一次 |
+| **12ZX** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-12zx) | **≈100 站内刀** | 首签 ≈100 站内刀 | ≈100 站内刀/天 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [点此注册 →](https://www.12zx.net/auth?mode=register&via=main) | 注册链接中已自带 | 使用本页完整主站链接 https://www.12zx.net/auth?mode=register&amp;via=main%EF%BC%88%E4%BF%9D%E7%95%99 ref=）注册后，前往 https://api.12zx.net 选择 12ZX 主站登录；仅开放 /v1/responses（/v1/messages 与 /v1/chat/completions 已关闭），仅限编程且全站默认收集调用数据，公益站代币兑换后 24 小时过期需续期 |
+| **ChatflowsAI** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-chatflowsai) | **50 站内刀** | 首签 50 站内刀 | 50 站内刀/天 | 控制台内查看 | **GPT-6.2 系列** | [点此注册 →](https://ai.chatflowsai.com/register) | — | 注册邀请码通过加入 TG 群 https://t.me/+FSgo-MTBEN5hNGY0 后私聊群机器人获取，本页链接的 aff 只绑定推荐人；进群私聊机器人还可「领取额度」（新人一键到账）与「立即签到」（3 额度/小时，一天可签 24 次，群里不刷屏），站内控制台每天北京时间 12:00 起亦可签到领 50 站内刀 |
+| **OmniAI** | 🟢 在线 | [⭐ 4（1 人）](https://ai.6659993.xyz/t/site-omniai) | 免费使用 GPT-6 系列 API，不限调用额度与次数。通过本页邀请链接注册，首次有效调用得 800 站内刀余额，累计有效消费满 500 站内刀后再得 1000 站内刀；站方称之为站内 API 余额，站点未开放充值，按站内刀登记、不计入美元合计。 | — | — | 控制台内查看 | **GPT-6 系列** | [点此注册 →](https://sub.omniai.cc/register) | — | 注册邀请码在 Telegram 机器人 https://t.me/OmniAI_cc_Assistant_Bot 领取；用本页链接注册，首次有效调用得 800 站内刀，累计有效消费满 500 站内刀再得 1000 站内刀 |
+| **星驰管家** | 🟢 在线 | [⭐ 5（1 人）](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | 通过本页邀请链接注册 $1000 | — | 机器人内查看 | **GPT6a** | [点此注册 →](https://t.me/xingchi66bot?start=inv_8111640723) | 注册链接中已自带 | 倍率 0.25，可用 GPT6a，额度充足；通过本页邀请链接注册领取 |
+| **贾维斯** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | 首签 ≈$300 | ≈$300/天 | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [点此注册 →](https://jarvisai.to/register) | — | 使用本页完整邀请链接（保留 aff=）；仅支持 Codex Responses，注册后先到「签到 · 战甲补给」签到 |
+| **KEY RUO** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-keyruo) | **200 积分** | 进群领兑换码 100 积分 + 首签 100 积分 | 100 积分/天 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://t.me/+D78ZY7g6x4MzNDBh) | — | 先从本页链接进 TG 群「keyruo公益」，私聊群机器人点按钮领 100 积分兑换码，再到 https://www.keyruo.com 注册（或 LINUX DO 登录）后在「兑换」页兑换 |
+| **OpenMinds** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-openminds) | **200 站内刀** | 每日额度池 200 站内刀（每天重置，不累积） | 200 站内刀/天（重置） | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [点此注册 →](https://openminds.one/register) | — | 每天北京时间 0 点刷新，在左侧「每日领取」把余额补满到当日额度（最低 200 站内刀，不累积）；TG 频道 https://t.me/openminds_one 每天 16:00、20:00 发福利码 |
+| **AgentRouter** | 🟢 在线 | [⭐ 4（1 人）](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | 注册 $100 + 本页邀请 $50 + 首签 $25 | $25/天 | Anthropic + OpenAI | 4 个可查 | [点此注册 →](https://agentrouter.org/register?aff=NVN4) | 注册链接中已自带 | 注册需要满 1 年的 GitHub 账号 |
+| **Mirasim** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-mirasim) | **$5** | 完成新手引导 $5 | — | Mirasim 客户端 | **Claude / GPT / Gemini / Kimi / DeepSeek 等** | [点此注册 →](https://mirasim.ai/) | — | 邀请好友最高累计 300 额度，按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 |
+| **AnyRouter** | 🟢 在线 | [⭐ 5（1 人）](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | 注册 $75 + 本页邀请 $50 + 首签 $25 | $25/天 | Anthropic + OpenAI | 需登录查看 | [点此注册 →](https://anyrouter.top/register?aff=LEGK) | 注册链接中已自带 | 注册需要 2 级 LinuxDO 账号 |
+| **Happy Code** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-happycode) | **$100** | 注册 $100 | — | 控制台内查看 | 需登录查看 | [点此注册 →](https://happycodeai.com/register) | — | 需要加 QQ 群 367746547 找群主获取新人体验包 |
+| **Prime Relay** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-primerelay) | **$20** | 注册 $20 | 支持每日签到 | OpenAI | **Claude / GPT 等** | [点此注册 →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | 注册链接中已自带 | 需要进qq群,239561070 |
+| **Codex Relay** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | 注册 $10 | — | 控制台内查看 | 需登录查看 | [点此注册 →](https://codex-relay.codes/register?aff=UjvP) | 注册链接中已自带 | — |
+| **Matrix** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-matrix) | 未配置邀请码 | — | — | OpenAI 兼容 | 需登录查看 | [点此注册 →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | 注册链接中已自带 | — |
+| **万家灯火** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 站内刀 + ¥2 通用体验额度** | 进群绑定 QQ 后领取 50 站内刀 + ¥2 通用体验额度<br>GPT 订阅可在「我的订阅」中查看 | 充值 ¥10 后可签到，每日随机领 ¥0.1～1 通用余额 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 国产模型** | [点此注册 →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | 注册链接中已自带 | QQ 群 1064350952；50 站内刀仅限 GPT「不降智」分组（1 个月）；体验与签到额度为通用余额 |
+| **Claude Agent** | 🟢 在线 | [来写第一条](https://ai.6659993.xyz/t/site-claudeagent) | 限时福利组开放指定 Flash 模型，活动期限和可用额度以站内公告为准。 | — | 无签到 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [点此注册 →](https://claudeagent.com.cn/sign-up) | — | Claude 官转按量计费，有用户反馈回答质量好。 |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-23 06:25 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-24 06:09 UTC`。
+>
+> 「用户评分」来自 [Tokenhub FREE 论坛](https://ai.6659993.xyz/ratings)，只算已验证会员的打分，随本页一起更新。站长不能给自己的站打分，也不能付费改分。
 >
 > 「邀请码」列写了码的站（DoCode `suPH`），注册表单里有一栏要**自己填**（或在加入后的设置页按时限兑换，详见备注与站点详情），漏填或超时就拿不到邀请额度、事后补不上；其余站写「注册链接中已自带」，请使用本页完整注册链接，邀请奖励与条件请看站点详情。
 >
@@ -117,6 +122,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="注册 无限可能 API"></a>
 
+[⭐ 5（2 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -138,7 +145,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 面板版本：`0.2.27`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：692 ms
+- 接口延迟：683 ms
 
 > 2026-12-19 实测公开模型广场 /api/v1/model-plaza 开放 3 个分组：文本组（0.12 倍率）含 gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6.1-terra、gpt-6-astra、gpt-6-luna、gpt-5.6-sol 等；gpt图片分组（0.997 倍率）含 gpt-image-1/1.5/2/2.5/2.6 系列；大香蕉生图（1 倍率）含 gemini-3-pro-image、gemini-3.1-flash-image、gemini-nano-banana-2.1/3 等。具体可用模型与实时扣费请以站内模型广场和使用记录为准。
 
@@ -217,6 +224,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 <a href="https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenDesign%20Router-brightgreen?style=for-the-badge" alt="注册 OpenDesign Router"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-opendesign-router)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -232,7 +241,7 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：481 ms
+- 接口延迟：446 ms
 
 > 2026-12-22 实测 GET https://amr-link.open-design.ai/v1/models 共在架 82+ 个对话/代码模型，包含 claude-opus-5.5、claude-sonnet-5.5、claude-haiku-5.5、deepseek-v4.1-flash、deepseek-v4.1-flash-eco、gemini-3.8-flash、glm-5.4 等，另有独立多模态（图像/视频/音频/3D）API；具体实时折扣价请以官网模型目录为准。
 
@@ -320,6 +329,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 <a href="https://docode.cc/register?aff=suPH"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-DoCode-brightgreen?style=for-the-badge" alt="注册 DoCode"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-docode)
+
 **为什么值得注册**
 
 - ⚠️ 别漏了邀请码：注册表单里的「邀请码」一栏填 suPH，这 250 站内刀才会到账。从本页链接进去通常会自动带上，但提交前务必肉眼确认那一栏不是空的——没填就只有注册送的 50，事后补不上
@@ -341,7 +352,7 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：607 ms
+- 接口延迟：721 ms
 
 **镜像 / 备用入口**
 
@@ -449,6 +460,8 @@ curl -s https://docode.cc/v1/chat/completions \
 
 <a href="https://redapi.vip/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Redapi-brightgreen?style=for-the-badge" alt="注册 Redapi"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-redapi)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -467,10 +480,10 @@ curl -s https://docode.cc/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**红联 API**
-- 面板版本：`2.31.0`
+- 面板版本：`2.32.1`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：582 ms
+- 接口延迟：689 ms
 
 > 2026-12-04 核对公开模型广场 https://redapi.vip/model-plaza：共 32 个分组，覆盖 GPT、Claude、Gemini、Grok，以及 DeepSeek、GLM、Kimi、Qwen、MiniMax 等国产模型；分组倍率 0.01～3.2 不等，同一模型在不同分组价格不同。新人订阅适用的分组以「我的订阅」显示为准，模型 ID、倍率和单价以模型广场最新公示为准。
 
@@ -569,6 +582,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 <a href="https://www.12zx.net/auth?mode=register&via=main"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-12ZX-brightgreen?style=for-the-badge" alt="注册 12ZX"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-12zx)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -584,7 +599,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：612 ms
+- 接口延迟：735 ms
 
 > robots.txt 限制抓取 /api/ 路径，本页不自动拉取模型表。2026-12-21 人工核对公开模型广场共列出 46 个模型（含 gpt-6.3-astra 倍率 4 / 补全倍率 5、gpt-6.2-astra 倍率 5、gpt-6.2-sol 与 gpt-6.1-sol 倍率 1、gpt-6.1-terra 与 gpt-6-luna 倍率 0.5 等）；但因 /v1/messages 与 /v1/chat/completions 已关闭，实际仅 OpenAI Responses（/v1/responses）路线可用，且部分模型或线路组可能受账号等级与策略限制，请以登录后控制台实测为准。
 
@@ -665,6 +680,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://ai.chatflowsai.com/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-ChatflowsAI-brightgreen?style=for-the-badge" alt="注册 ChatflowsAI"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-chatflowsai)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -684,7 +701,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.18`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：676 ms
+- 接口延迟：850 ms
 
 > 站点没有开放公开模型广场。运营方 2026-11-26 在 LINUX DO 帖子里列出 gpt-6.2-astra、gpt-6.2-sol 两个模型，2026-12-04 有回帖说 gpt-6.2-astra 已经没有了；可用模型、分组和倍率以登录后控制台显示为准。
 
@@ -736,6 +753,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://sub.omniai.cc/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
 
+[⭐ 4（1 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-omniai)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -754,7 +773,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.18-upstreamhdr-keylimit`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：720 ms
+- 接口延迟：848 ms
 
 > 支持 GPT-6 系列模型，登录控制台查看可用模型与接入说明。
 
@@ -799,6 +818,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="注册 星驰管家"></a>
 
+[⭐ 5（1 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-xingchi)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -813,7 +834,7 @@ curl -s https://api.12zx.net/v1/responses \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1071 ms
+- 接口延迟：1233 ms
 
 > 按维护者提供的信息，支持 GPT6a，倍率 0.25。完整模型清单、实际调用名称与当前价格请在机器人内查看。
 
@@ -840,6 +861,8 @@ curl -s https://api.12zx.net/v1/responses \
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="注册 贾维斯"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-jarvis)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -860,7 +883,7 @@ curl -s https://api.12zx.net/v1/responses \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：856 ms
+- 接口延迟：999 ms
 
 > 公开教程列出 gpt-6.1-sol、gpt-6.3-astra、gpt-6-astra；公开 settings 接口不含模型与价格快照，当前可用模型、额度与价格以登录控制台和签到页为准。
 
@@ -914,6 +937,8 @@ curl -s https://jarvisai.to/v1/responses \
 
 </details>
 
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
 **如何继续拿额度**
 
 - 每日签到：连签越久额度越多，具体金额以签到页显示为准
@@ -942,6 +967,8 @@ curl -s https://jarvisai.to/v1/responses \
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-KEY%20RUO-brightgreen?style=for-the-badge" alt="注册 KEY RUO"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-keyruo)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -963,7 +990,7 @@ curl -s https://jarvisai.to/v1/responses \
 - 面板版本：`0.2.30`
 - 开放注册：✅
 - 登录方式：LinuxDO / 账号密码
-- 接口延迟：901 ms
+- 接口延迟：1061 ms
 
 > 站点没有开放模型广场，公开配置也不含模型清单和价格。收录申请勾选了 Anthropic 兼容（Claude Code 可直连）和 OpenAI 兼容（Codex / Cursor / SDK 可直连）；2026-12-09 实测 https://api.keyruo.com 的 /v1/messages、/v1/chat/completions、/v1/responses 都在（不带 Key 返回 401），具体可用模型以登录后控制台为准。
 
@@ -1035,6 +1062,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 </details>
 
+> 🤖 **支持自动签到**：可使用配套开源浏览器扩展 [AnyRouter & 多站自动签到](https://github.com/panxunying/anyrouter-auto-checkin) · [免梯子直连下载 ZIP](https://ai.6659993.xyz/assets/anyrouter-auto-checkin.zip)，每日自动完成签到与到账核对。
+
 **如何继续拿额度**
 
 - 每日签到：每天 +100 积分，连续签到满 3 天起每次 +300 积分
@@ -1060,6 +1089,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 <a href="https://openminds.one/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OpenMinds-brightgreen?style=for-the-badge" alt="注册 OpenMinds"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-openminds)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -1079,7 +1110,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - 面板版本：`0.2.29`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：836 ms
+- 接口延迟：1017 ms
 
 > 站点没有开放公开模型广场。TG 频道简介写「GPT 全系列」，2026-12-07～12-08 的模型状态播报只列出 gpt-6.1-sol 和 gpt-6-astra 两个模型；可用模型以登录后控制台和左侧「渠道状态」为准。
 
@@ -1129,6 +1160,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-AgentRouter-brightgreen?style=for-the-badge" alt="注册 AgentRouter"></a>
 
+[⭐ 4（1 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-agentrouter)
+
 **为什么值得注册**
 
 - 注册即送 $100，从本页邀请链接进入再多 $50，不需要充值、不需要信用卡
@@ -1145,12 +1178,12 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 2176 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
+- ⚠ 接口已连续 2201 小时没抓到新数据，下列信息为 `2026-09-23 14:55 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20260918-cbda758f`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：240 ms
+- 接口延迟：254 ms
 
 **镜像 / 备用入口**
 
@@ -1270,6 +1303,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 <a href="https://mirasim.ai/"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Mirasim-brightgreen?style=for-the-badge" alt="注册 Mirasim"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-mirasim)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -1285,7 +1320,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2504 ms
+- 接口延迟：5040 ms
 
 > 额度通用所有模型（1 额度 = $1），按各模型倍率扣费。官网定价页按同样 $10 可得的 token 量对比 Cursor / OpenCode：GPT-6.2 Astra / Sol 限时 10 倍，Claude Opus / Sonnet / Haiku 5.5 为 2 倍，Claude Fable 5.2 为 1.4 倍。限时价会调整，完整清单与每 1M tokens 扣费见 https://mirasim.ai/models。
 
@@ -1335,6 +1370,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-AnyRouter-brightgreen?style=for-the-badge" alt="注册 AnyRouter"></a>
 
+[⭐ 5（1 位用户评分）· 查看评价和讨论 →](https://ai.6659993.xyz/t/site-anyrouter)
+
 **为什么值得注册**
 
 - 注册送 $75，从本页邀请链接进入再加 $50，每日签到再领 $25，首日合计 $150
@@ -1351,7 +1388,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：159 ms
+- 接口延迟：160 ms
 
 > 整站（含 `/api/status`、`/api/pricing`、robots.txt 与注册页）都挂在 JS 人机挑战后面，返回的是 `var arg1=...` 的挑战页而不是 JSON，公开接口读不到模型清单，本页不列模型表。站内公示的计价口径是输入 $5 / 百万 tokens、输出 $25 / 百万 tokens，并公示支持 GPT-5.6 Sol，注册后在控制台「模型价格」页确认实际清单与倍率。
 
@@ -1445,6 +1482,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 <a href="https://happycodeai.com/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Happy%20Code-brightgreen?style=for-the-badge" alt="注册 Happy Code"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-happycode)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -1460,10 +1499,10 @@ curl -s https://anyrouter.top/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**Happy Code**
-- 面板版本：`0.0.158`
+- 面板版本：`0.0.160`
 - 开放注册：✅
 - 登录方式：OIDC（NodeLoc） / 账号密码
-- 接口延迟：1927 ms
+- 接口延迟：3758 ms
 
 > 可用模型、价格与接入地址请在登录后的控制台查看。
 
@@ -1495,6 +1534,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Prime%20Relay-brightgreen?style=for-the-badge" alt="注册 Prime Relay"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-primerelay)
+
 **为什么值得注册**
 
 - 注册首日可获得 $20 额度，后续支持每日签到
@@ -1508,7 +1549,7 @@ curl -s https://anyrouter.top/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2109 ms
+- 接口延迟：3813 ms
 
 > 官网模型广场公开展示模型与价格；实际调用名称、分组与可用范围请在站内确认。公开配置给出的 API Base URL 为 https://primerelay.online/v1。
 
@@ -1581,6 +1622,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 <a href="https://codex-relay.codes/register?aff=UjvP"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Codex%20Relay-brightgreen?style=for-the-badge" alt="注册 Codex Relay"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-codex-relay)
+
 **为什么值得注册**
 
 - 注册可获得 $10 API 额度
@@ -1593,7 +1636,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2561 ms
+- 接口延迟：4363 ms
 
 > 可用模型、价格和实际调用名称请在控制台查看。
 
@@ -1620,6 +1663,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Matrix-brightgreen?style=for-the-badge" alt="注册 Matrix"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-matrix)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -1634,7 +1679,7 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2852 ms
+- 接口延迟：5064 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1684,6 +1729,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E4%B8%87%E5%AE%B6%E7%81%AF%E7%81%AB-brightgreen?style=for-the-badge" alt="注册 万家灯火"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-wanjiadenghuo)
+
 **为什么值得注册**
 
 - 加入 QQ 群 1064350952 并绑定 QQ 与站内账号，领取 50 站内刀 GPT「不降智」分组订阅额度和 ¥2 通用体验额度；订阅可在「我的订阅」查看，有效期一个月，无每日额度上限，用完即止
@@ -1700,10 +1747,10 @@ curl -s https://primerelay.online/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**万家灯火**
-- 面板版本：`2.29.5`
+- 面板版本：`2.32.1`
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2302 ms
+- 接口延迟：4555 ms
 
 > 运营方在 Issue #46 中列出 GPT、Claude、Gemini、Grok，以及 GLM、DeepSeek、Kimi、MiniMax 等国产模型，并声明支持 Anthropic 与 OpenAI 兼容协议。具体模型 ID、可用分组、倍率和缓存价格请在站内模型广场或控制台核对；公开设置接口不提供模型清单或价格。
 
@@ -1801,6 +1848,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 <a href="https://claudeagent.com.cn/sign-up"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Claude%20Agent-brightgreen?style=for-the-badge" alt="注册 Claude Agent"></a>
 
+[还没有用户评分，来论坛写第一条 →](https://ai.6659993.xyz/t/site-claudeagent)
+
 **为什么值得注册**
 
 - 本页尚未配置该站邀请码，注册链接不含邀请信息，邀请奖励不计入额度合计；下方邀请条件仅供参考。
@@ -1814,11 +1863,11 @@ curl -s https://wjapi.vip/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**Claude Agent**
-- 面板版本：`v1.0.0-rc.21-rentals-v92-20261215`
+- 面板版本：`v1.0.0-rc.21-rentals-v94-20261224`
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2414 ms
+- 接口延迟：4816 ms
 
 > Claude 官转分组可用 claude-fable-5-2、claude-opus-5-5、claude-sonnet-5-5 等型号（2026-12-05 按站方公开定价接口核对），按量计费；福利组提供 DeepSeek、GLM 和 MiniMax 的 Flash 模型。具体型号和对应分组可查阅站方模型表。
 
@@ -1919,7 +1968,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 460 个样本、覆盖约 123.9 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 467 个样本、覆盖约 124.9 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 - 订阅 [Atom feed](https://wangpanying.github.io/ai-coding-welfare/feed.xml)：RSS 阅读器 / Feedly / Telegram 机器人都能读
@@ -2020,12 +2069,13 @@ Claude Code 设置 `ANTHROPIC_BASE_URL`（站点地址，不带 `/v1`）和 `ANT
 
 ## 🤝 收录新的福利站
 
-发现好用的公益站 / 中转站？两种方式：
+1. 站长先在[论坛](https://ai.6659993.xyz/t/listing)完成站长认证，再到「站长专区」发介绍帖；不是站长的，在「免费福利」板块推荐
+2. 请真正用过的人在帖子下回复实测结果：什么时候测的、用的什么模型、扣费准不准。至少要 3 位已验证会员
+3. 把帖子链接填进[收录申请](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml)，核对通过后收录进正文，论坛同时开通它的评价页
 
-- 提 [Issue](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) 填个表单：投稿公开可见，本身就是一次推广；符合下方收录标准、特别优质的，我会收录进正文
-- 或者直接 PR：往 `data/sites.json` 加一条、五份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成
+熟悉代码的也可以在第 3 步直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成
 
-收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测。
+收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测、有 3 位以上会员实测。收录不收费，也不能花钱插队。
 
 已收录的站长，欢迎把这枚徽章挂在站点公告或页脚，让更多人找到这份清单：[![已收录于 AI Coding 福利站导航](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E4%BA%8E-AI%20Coding%20%E7%A6%8F%E5%88%A9%E7%AB%99%E5%AF%BC%E8%88%AA-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/)
 
@@ -2037,7 +2087,7 @@ Claude Code 设置 `ANTHROPIC_BASE_URL`（站点地址，不带 `/v1`）和 `ANT
 
 - 本页包含**邀请链接**，邀请奖励、领取条件与免费范围以各站活动规则为准；不保证注册即有奖励。
 - 本仓库只做信息聚合，**与各站点无隶属关系**，不代收费用、不承诺可用性。公益站随时可能改规则、限速或关站。
-- Issue 区的投稿由网友自行发布，未经本仓库核实，注册前请自行甄别；只有收录进正文的站点才会被定时探测。
+- Issue 区和论坛里的投稿由网友自行发布，未经本仓库核实，注册前请自行甄别；只有收录进正文的站点才会被定时探测。
 - 请勿把生产密钥、隐私数据、企业代码丢给来源不明的中转服务；重要项目请用官方 API。
 - 请遵守各站点与上游模型服务商的使用条款，禁止批量注册、刷量、转售额度等行为，封号自负。
 - 页面上的额度 / 模型 / 价格由脚本自动抓取，仅代表抓取那一刻的状态，**一切以站内实时公示为准**。

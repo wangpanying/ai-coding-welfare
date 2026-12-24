@@ -29,6 +29,7 @@ import { subscriptionPlan, renderSubscription } from './lib/subscription.mjs';
 import { LANGUAGES, TRANSLATED_LANGUAGES, language, languageNav } from './lib/locales.mjs';
 import { validateCatalog, interpolate, renderLocalizedReadme, renderLocalizedHome, renderLocalizedSite } from './lib/render-localized.mjs';
 import { communityReadme, communityBanner } from './lib/community.mjs';
+import { pickRatings, reviewOf } from './lib/ratings.mjs';
 import {
   DUPLICATE_MUSE_COMMENT,
   REDACT_TITLE,
@@ -1269,23 +1270,65 @@ test('有需要手填邀请码的站才出「邀请码」列，并保留手填�
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **PathRef**')).endsWith(' 注册链接中已自带 |'));
   assert.ok(pathMd.split('\n').find((l) => l.startsWith('| **Bare**')).endsWith(' — |'));
 });
-test('投稿公告在首屏：README 的 [!TIP] 排在总表前，首页排在大标题上方，两边都给提交和逛 Issue 两个入口', () => {
+test('投稿公告在首屏：排在总表和大标题之前，给收录步骤、收录申请和 Issue 区三个入口', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
-  const md = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
+  const FORUM = { ...META, forumUrl: 'https://forum.test/' };
+  const form = `${META.repoUrl}/issues/new?template=new-site.yml`;
+  const md = renderReadme({ meta: FORUM, sites: [SITE], live, groups: [], history: HIST });
   const tip = md.indexOf('> [!TIP]');
   assert.ok(tip > 0 && tip < md.indexOf('## 🚀 一分钟上车'), '公告要在首屏，排在总表之前');
-  assert.ok(md.includes(`[提交 Issue](${META.repoUrl}/issues/new/choose)`), '提交入口走模板选择页，推广别的也能开空白 Issue');
-  assert.ok(md.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
-  assert.match(md, /特别优质、实测靠谱的，我会收录进正文/);
-  assert.doesNotMatch(md, /我来收录/, '底部不能再承诺「投了就收录」，和顶部口径打架');
-  assert.match(md, /Issue 区的投稿由网友自行发布，未经本仓库核实/);
+  const top = md.slice(tip, md.indexOf('## 🚀 一分钟上车'));
+  assert.ok(top.includes('(https://forum.test/t/listing)') && top.includes(`(${form})`) && top.includes(`[逛逛 Issue 区](${META.repoUrl}/issues)`));
+  const bottom = md.slice(md.indexOf('## 🤝 收录新的福利站'), md.indexOf('## ⚠️ 免责声明'));
+  for (const part of [top, bottom]) assert.match(part, /3 位/, '顶部公告和底部步骤要讲同一条规则');
+  assert.match(bottom, /不能花钱插队/);
+  assert.doesNotMatch(md, /我来收录|Issue 区就是你的免费推广位/, '旧规则不能还留着');
+  assert.match(md, /Issue 区和论坛里的投稿由网友自行发布，未经本仓库核实/);
 
-  const html = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
+  const html = renderHtml({ meta: FORUM, sites: [SITE], live, css: '', groups: [], history: HIST });
   const hero = html.slice(html.indexOf('<header class="hero">'), html.indexOf('</header>'));
   assert.ok(hero.includes('<p class="announce">'), '首页 hero 里要有投稿公告');
   assert.ok(hero.indexOf('class="announce"') < hero.indexOf('<h1>'), '公告排在大标题上方');
-  assert.ok(hero.includes(`href="${META.repoUrl}/issues/new/choose"`));
-  assert.ok(hero.includes(`href="${META.repoUrl}/issues"`));
+  for (const url of ['https://forum.test/t/listing', form, `${META.repoUrl}/issues`]) assert.ok(hero.includes(`href="${url}"`), url);
+
+  // 没有配置论坛的仓库照样能用，不留下指向空地址的链接
+  const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
+  assert.ok(plain.includes(`(${form})`) && !plain.includes('undefined') && !plain.includes('t/listing'));
+});
+test('用户评分：只收能核对的数字，论坛打不开时沿用上一次', () => {
+  const state = { sites: [
+    { id: 'demo', stars: 4.46, ratings: 12 }, { id: 'none', stars: null, ratings: 0 }, { id: 'high', stars: 9, ratings: 3 },
+    { id: 'half', stars: 4, ratings: 1.5 }, { id: 7, stars: 4, ratings: 2 }, null,
+  ] };
+  assert.deepEqual(pickRatings(state, null, 'T'), { at: 'T', sites: { demo: { stars: 4.5, count: 12 } } });
+  const old = { at: 'S', sites: { demo: { stars: 3, count: 4 } } };
+  for (const bad of [null, undefined, {}, { sites: 'x' }]) assert.equal(pickRatings(bad, old), old);
+  assert.equal(pickRatings(null), null);
+  const meta = { forumUrl: 'https://forum.test/' };
+  assert.deepEqual(reviewOf(meta, { ratings: old }, 'demo'), { url: 'https://forum.test/t/site-demo', stars: 3, count: 4 });
+  assert.deepEqual(reviewOf(meta, {}, 'demo'), { url: 'https://forum.test/t/site-demo', stars: null, count: 0 });
+  assert.equal(reviewOf(meta, { ratings: old }, 'constructor').count, 0);
+  assert.equal(reviewOf({}, { ratings: old }, 'demo'), null);
+});
+test('用户评分出现在主表、卡片和详情页，没人打分时请人来写第一条', () => {
+  const FORUM = { ...META, forumUrl: 'https://forum.test/' };
+  const live = (ratings) => ({ generatedAt: iso(0), sites: [{ id: SITE.id, online: true, registerOpen: true }], ...(ratings ? { ratings } : {}) });
+  const rated = live({ at: iso(0), sites: { [SITE.id]: { stars: 4.5, count: 12 } } });
+  const url = `https://forum.test/t/site-${SITE.id}`;
+  const table = (md) => md.split('\n').filter((l) => l.startsWith('| '));
+  const readme = (l, meta = FORUM) => renderReadme({ meta, sites: [SITE], live: l, groups: [], history: HIST });
+  assert.ok(readme(rated).includes(`| [⭐ 4.5（12 人）](${url}) |`));
+  assert.ok(readme(live()).includes(`| [来写第一条](${url}) |`));
+  assert.ok(!readme(rated, META).includes('用户评分'), '没有论坛就没有这一列');
+  for (const md of [readme(rated), readme(live()), readme(live(), META)]) {
+    const cells = (l) => l.replace(/\\\|/g, '').split('|').length;
+    const head = table(md).findIndex((l) => l.startsWith('| 站点 | 状态 |'));
+    const rows = table(md).slice(head, head + 3);
+    assert.equal(new Set(rows.map(cells)).size, 1, '表头、对齐行和数据行的列数要一致');
+  }
+  const page = (l) => renderHtml({ meta: FORUM, sites: [SITE], live: l, css: '', groups: [], history: HIST });
+  assert.ok(page(rated).includes(`<a href="${url}">⭐ <b>4.5</b>（12 人）</a>`));
+  assert.ok(page(live()).includes('还没有评分，来写第一条'));
 });
 test('停注变动进日志时带上接口口径，别让人以为是我们猜的', () => {
   const [ev] = D({ ...snap(), registerOpen: true }, { ...snap(), registerOpen: false });
@@ -2385,11 +2428,55 @@ const I18N_LIVE = { generatedAt: '2026-09-24T04:00:00Z', sites: activeSites(CATA
   id: s.id, online: true, registerOpen: true, checkinEnabled: true, checkedAt: '2026-09-24T04:00:00Z',
 })) };
 
-test('保留中文并新增五种语种，不把国别推断当成官方语种榜', () => {
-  assert.deepEqual(LANGUAGES.map((l) => l.id), ['zh-CN', 'en', 'hi', 'pt-BR', 'ja', 'de']);
+test('保留简体中文并覆盖全部 16 种语种，不把国别推断当成官方语种榜', () => {
+  assert.deepEqual(LANGUAGES.map((l) => l.id), ['zh-CN', 'zh-TW', 'en', 'es', 'pt-BR', 'de', 'fr', 'ja', 'ko', 'hi', 'ar', 'ru', 'uk', 'tr', 'th', 'id']);
   assert.match(ENGLISH.ui.selectionNote, /does not publish an official ranking/);
   assert.match(ENGLISH.ui.selectionNote, /India is multilingual/);
   assert.throws(() => language('xx'), /Unsupported locale/);
+});
+test('README 语言切换列出全部 16 种语言：主 README 与全部译文统一居中并加粗当前语言', () => {
+  const md = renderReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, groups: [], history: HIST });
+  const nav = md.split('\n').find((l) => l.includes('<b>简体中文</b>'));
+  assert.ok(nav.startsWith('<p align="center">'));
+  for (const l of TRANSLATED_LANGUAGES) assert.ok(nav.includes(`<a href="${l.readme}">${l.label}</a>`), l.id);
+  for (const catalog of TRANSLATIONS) {
+    const own = language(catalog.locale);
+    const line = renderLocalizedReadme({ meta: META, sites: CATALOG, live: I18N_LIVE, catalog }).split('\n').find((l) => l.includes(`<b>${own.label}</b>`));
+    assert.ok(line && line.startsWith('<p align="center">'), own.id);
+    for (const l of LANGUAGES) if (l.id !== own.id) assert.ok(line.includes(`<a href="${l.readme}">${l.label}</a>`), `${own.id} → ${l.id}`);
+  }
+});
+test('阿拉伯语从右往左排：页面与 README 都声明方向，箭头朝左，提示框留在容器外', () => {
+  assert.deepEqual(LANGUAGES.filter((l) => l.dir === 'rtl').map((l) => l.id), ['ar']);
+  const args = { meta: META, sites: CATALOG, live: I18N_LIVE, css: '' };
+  for (const catalog of TRANSLATIONS) {
+    const rtl = catalog.locale === 'ar';
+    const pages = [renderLocalizedHome({ ...args, catalog }), renderLocalizedSite({ ...args, catalog, site: activeSites(CATALOG)[0] })];
+    for (const html of pages) {
+      assert.equal(html.includes(' dir="rtl"'), rtl, catalog.locale);
+      assert.equal(html.includes(`${catalog.ui.visit} ${rtl ? '←' : '→'}`), true, catalog.locale);
+    }
+    const md = renderLocalizedReadme({ ...args, catalog });
+    assert.equal((md.match(/^<div dir="rtl">$/gm) ?? []).length, rtl ? 2 : 0, catalog.locale);
+    assert.equal((md.match(/^<\/div>$/gm) ?? []).length, rtl ? 2 : 0, catalog.locale);
+    // GitHub 只渲染顶层的 > [!TIP]，包进 div 会退化成普通引用
+    let depth = 0;
+    for (const line of md.split('\n')) {
+      if (line === '<div dir="rtl">') depth += 1;
+      if (line === '</div>') depth -= 1;
+      if (line.startsWith('> [!')) assert.equal(depth, 0, catalog.locale);
+    }
+    assert.equal(depth, 0, catalog.locale);
+  }
+});
+test('译文页的导航与页脚不残留英文或中文的插件入口', () => {
+  for (const catalog of TRANSLATIONS) {
+    const meta = { ...META, checkinPlugin: { repoUrl: 'https://github.com/panxunying/anyrouter-auto-checkin' } };
+    const html = renderLocalizedHome({ meta, sites: CATALOG, live: I18N_LIVE, css: '', catalog });
+    assert.equal(html.split(`>${catalog.ui.checkinPlugin}</a>`).length - 1, 2, catalog.locale);
+    if (catalog.locale !== 'en') assert.ok(!html.includes('Auto Check-in Extension'), catalog.locale);
+    assert.ok(!html.includes('自动签到插件'), catalog.locale);
+  }
 });
 test('缺翻译、少占位符和新增站没翻译时失败，不静默回退', () => {
   const missing = structuredClone(ENGLISH);
@@ -2403,7 +2490,7 @@ test('缺翻译、少占位符和新增站没翻译时失败，不静默回退',
 });
 test('语言切换是原生链接，当前语言及目标页明确', () => {
   const nav = languageNav({ locale: 'de', base: '../../../', path: 'sites/flushapi/' });
-  assert.equal((nav.match(/<a /g) ?? []).length, 6);
+  assert.equal((nav.match(/<a /g) ?? []).length, 16);
   assert.equal((nav.match(/aria-current="page"/g) ?? []).length, 1);
   for (const l of LANGUAGES) assert.ok(nav.includes(`href="../../../${l.path}sites/flushapi/"`));
 });
@@ -2415,20 +2502,39 @@ for (const catalog of TRANSLATIONS) {
   const readme = renderLocalizedReadme(args);
   test(`${locale.id}：翻译完整，语言元数据和首页 canonical 独立`, () => {
     validateCatalog(catalog, ENGLISH, CATALOG);
-    assert.ok(homepage.includes(`<html lang="${locale.id}">`));
+    assert.ok(homepage.includes(locale.dir === 'rtl' ? `<html lang="${locale.id}" dir="rtl">` : `<html lang="${locale.id}">`));
     assert.ok(homepage.includes(`<meta property="og:locale" content="${locale.og}">`));
     assert.ok(homepage.includes(`<meta property="og:image" content="${META.pagesUrl}assets/og.png">`));
     assert.ok(homepage.includes(`rel="canonical" href="${META.pagesUrl}${locale.path}"`));
-    assert.equal((homepage.match(/<link rel="alternate" hreflang=/g) ?? []).length, 7);
+    assert.equal((homepage.match(/<link rel="alternate" hreflang=/g) ?? []).length, 17);
     assert.ok(!/\{(?:providers|count|amount|inviteCode|hours|at)\}/.test(readme + homepage));
     assert.ok(readme.includes('README.md') && readme.includes('> [!TIP]'));
     assert.ok(homepage.indexOf(catalog.ui.submitTitle) < homepage.indexOf(`<h1>`));
-    assert.ok(homepage.includes('/issues/new/choose') && homepage.includes(`${META.repoUrl}/issues"`));
+    assert.ok(homepage.includes(`href="${META.repoUrl}/issues/new?template=new-site.yml"`) && homepage.includes(`href="${META.repoUrl}/issues"`));
   });
-  test(`${locale.id}：顺序、邀请链接和免费额度总计共用源数据`, () => {
-    const ld = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-    assert.deepEqual(ld.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
-    assert.equal(ld.numberOfItems, activeSites(CATALOG).length);
+  test(`${locale.id}：用户评分进主表、卡片和详情页，投稿先到论坛`, () => {
+    const meta = { ...META, forumUrl: 'https://forum.test/' };
+    const [first, second] = activeSites(CATALOG);
+    const live = { ...I18N_LIVE, ratings: { at: iso(0), sites: { [first.id]: { stars: 4.5, count: 12 } } } };
+    const md = renderLocalizedReadme({ ...args, meta, live });
+    const home = renderLocalizedHome({ ...args, meta, live });
+    const url = (s) => `https://forum.test/t/site-${s.id}`;
+    assert.ok(md.includes(`| [⭐ 4.5 (12)](${url(first)}) |`) && md.includes(`| [${catalog.ui.rate}](${url(second)}) |`));
+    assert.ok(home.includes(`<dt>${catalog.ui.rating}</dt><dd><a href="${url(first)}">⭐ 4.5 (12)</a></dd>`));
+    assert.ok(home.includes(`<a href="${url(second)}">${catalog.ui.rate}</a>`));
+    assert.match(renderLocalizedSite({ meta, site: first, live, css: '', catalog }), /data-tokenhub="discussion"[^>]*>⭐ 4\.5 \(12\) · /);
+    assert.ok(md.includes('](https://forum.test/t/listing)') && home.includes('href="https://forum.test/t/listing"'));
+    const rows = md.slice(md.indexOf(`| ${catalog.ui.site} |`)).split('\n\n')[0].split('\n');
+    assert.equal(new Set(rows.map((l) => l.replace(/\\\|/g, '').split('|').length)).size, 1, '主表每行列数一致');
+    assert.ok(!readme.includes(`| ${catalog.ui.rating} |`), '没有配置论坛就没有这一列');
+  });
+  test(`${locale.id}：顺序、邀请链接、FAQ 结构化数据和免费额度总计共用源数据`, () => {
+    const rawLd = JSON.parse(homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const listLd = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'ItemList');
+    const faqSchema = (Array.isArray(rawLd) ? rawLd : [rawLd]).find((x) => x['@type'] === 'FAQPage');
+    assert.deepEqual(listLd.itemListElement.map((item) => item.name), activeSites(CATALOG).map((site) => site.name));
+    assert.equal(listLd.numberOfItems, activeSites(CATALOG).length);
+    assert.equal(faqSchema.mainEntity.length, catalog.ui.faq.length);
     assert.ok(readme.includes('$1770') && homepage.includes('$1770'));
     for (const s of activeSites(CATALOG)) {
       assert.ok(readme.includes(s.signupUrl));
@@ -2452,7 +2558,7 @@ for (const catalog of TRANSLATIONS) {
     assert.ok(oauth.includes(interpolate(catalog.ui.oauth, { providers: 'GitHub' })));
     assert.ok(oauth.includes(catalog.ui.checkinUnknown) && !oauth.includes('class="struck"'));
   });
-  test(`${locale.id}：订阅窗口与模型数量动态生成，变化不用改五份译文`, () => {
+  test(`${locale.id}：订阅窗口与模型数量动态生成，变化不用改十五份译文`, () => {
     const edited = structuredClone(GO_SAMPLE);
     edited.subscription.monthlyUsd = 2;
     edited.subscription.windowHours = 7;
@@ -2677,6 +2783,85 @@ test('生态联动信息同时渲染进 README、首页与支持自动签到的�
 
   const plainHtml = renderHtml({ meta: META, sites: [SITE], live, css: '', groups: [], history: HIST });
   assert.ok(!plainHtml.includes('id="checkin-plugin"'), '未配置生态字段时应安静降级不渲染空区块');
+});
+
+test('全部 15 个非简体中文语种与中文版结构全量对齐：生态块、自动签到、代码块、FAQ 与无残留中文', () => {
+  const ecoLive = {
+    generatedAt: iso(0),
+    sites: activeSites(REAL.sites).map((s) => ({
+      id: s.id,
+      online: true,
+      registerOpen: true,
+      checkinEnabled: true,
+      loginMethods: ['账号密码', 'GitHub'],
+      checkedAt: iso(0),
+      models: s.id === 'agentrouter' ? [{ name: 'claude-sonnet-5-5', ratio: 1, inputPerMTok: 2, outputPerMTok: 10, protocols: ['Anthropic'] }] : [],
+    })),
+  };
+  const agentrouter = REAL.sites.find((s) => s.id === 'agentrouter');
+  const docode = REAL.sites.find((s) => s.id === 'docode');
+  const forbiddenZh = ['多端直连与配套开源工具', '自动签到插件', '免梯子下载', '控制台内查看', '机器人内查看'];
+  const placeholderRe = /\{(?:providers|count|amount|inviteCode|hours|at|version|name|reviewsLink|risksLink|links|days|samples|percent|total|up|blocked|site|invite|mode|url|forumLink|formLink|forumReq|changelogLink|statusLink|atomLink|changelogFile|coverage|codes|host)\}/;
+
+  for (const catalog of TRANSLATIONS) {
+    const md = renderLocalizedReadme({ meta: REAL.meta, sites: REAL.sites, live: ecoLive, catalog, history: HIST });
+    const home = renderLocalizedHome({ meta: REAL.meta, sites: REAL.sites, live: ecoLive, css: '', catalog, history: HIST });
+    const supportedSite = renderLocalizedSite({
+      meta: REAL.meta, site: agentrouter, snap: ecoLive.sites.find((s) => s.id === 'agentrouter'),
+      live: ecoLive, css: '', catalog, history: HIST, siblings: [{ id: 'docode', name: 'DoCode', summary: catalog.sites.docode.summary }],
+    });
+    const unsupportedSite = renderLocalizedSite({
+      meta: REAL.meta, site: docode, snap: ecoLive.sites.find((s) => s.id === 'docode'),
+      live: ecoLive, css: '', catalog, history: HIST, siblings: [],
+    });
+
+    // 1. 红框生态提示块（> [!NOTE]）及全部链接
+    assert.ok(md.includes('> [!NOTE]'), `${catalog.locale} README 应包含生态 NOTE 块`);
+    assert.ok(md.includes(catalog.ui.ecoTitle), `${catalog.locale} README 应包含本地化生态标题`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}directory`), `${catalog.locale} README 应含站点评价链接`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}risks`), `${catalog.locale} README 应含避雷榜链接`);
+    assert.ok(md.includes(`${REAL.meta.forumUrl}guide/`), `${catalog.locale} README 应含国内直连导航`);
+    assert.ok(md.includes(`${REAL.meta.mirrorUrl}${REAL.meta.checkinPlugin.downloadPath}`), `${catalog.locale} README 应含扩展 ZIP 直链`);
+    assert.ok(md.includes(REAL.meta.checkinPlugin.releaseUrl), `${catalog.locale} README 应含 Releases 链接`);
+    assert.ok(md.includes(REAL.meta.bilibili.spaceUrl), `${catalog.locale} README 应含 B 站主页`);
+    assert.ok(md.includes(REAL.meta.bilibili.videoUrl), `${catalog.locale} README 应含 B 站演示视频`);
+
+    // 2. 顶部徽章、一键脚本、各站配置代码块、自动签到提示、变动订阅、FAQ、收录徽章
+    assert.ok(md.includes('img.shields.io/badge/'), `${catalog.locale} README 应包含状态徽章`);
+    assert.ok(md.includes('bash scripts/quickstart.sh') && md.includes('scripts/quickstart.ps1'), `${catalog.locale} README 应包含一键脚本`);
+    assert.ok(md.includes('ANTHROPIC_BASE_URL=') && md.includes('~/.codex/config.toml'), `${catalog.locale} README 应包含接入配置代码块`);
+    assert.ok(md.includes(`> 🤖 **${catalog.ui.ecoAutoCheckinBadge}**`), `${catalog.locale} README 支持自动签到站点应含提示`);
+    assert.ok(md.includes(`## 🔔 ${catalog.ui.changesTitle}`), `${catalog.locale} README 应含变动订阅区`);
+    assert.ok(md.includes(`## ❓ ${catalog.ui.faqTitle}`), `${catalog.locale} README 应含 FAQ`);
+    assert.ok(md.includes(`## 🤝 ${catalog.ui.listingTitle}`), `${catalog.locale} README 应含收录指南与徽章`);
+
+    // 3. 阿拉伯语 > [!NOTE] 也在顶层容器外
+    if (catalog.locale === 'ar') {
+      let depth = 0;
+      for (const line of md.split('\n')) {
+        if (line === '<div dir="rtl">') depth += 1;
+        if (line === '</div>') depth -= 1;
+        if (line.startsWith('> [!')) assert.equal(depth, 0, 'ar: NOTE/TIP 必须在 div 外');
+      }
+    }
+
+    // 4. 网页首页与详情页：生态双卡、自动签到标签与横幅、全局模型表、FAQ、可用性、同类站点
+    assert.ok(home.includes('id="checkin-plugin"'), `${catalog.locale} 首页应渲染生态双卡区`);
+    assert.ok(home.includes(`href="../${REAL.meta.checkinPlugin.downloadPath}"`), `${catalog.locale} 首页应提供相对路径 ZIP 下载`);
+    assert.ok(home.includes(`🤖 ${catalog.ui.ecoAutoCheckinBadge}`), `${catalog.locale} 首页卡片应带自动签到标签`);
+    assert.ok(home.includes('id="models"') && home.includes('id="faq"'), `${catalog.locale} 首页应含模型表与 FAQ`);
+    assert.ok(supportedSite.includes('class="checkin-callout"') && supportedSite.includes(`href="../../../${REAL.meta.checkinPlugin.downloadPath}"`), `${catalog.locale} 支持自动签到的详情页应含横幅与 ZIP 下载`);
+    assert.ok(!unsupportedSite.includes('class="checkin-callout"'), `${catalog.locale} 不支持自动签到的详情页不渲染横幅`);
+    assert.ok(supportedSite.includes(catalog.ui.otherSitesTitle) && supportedSite.includes('href="../docode/"'), `${catalog.locale} 详情页应含其它福利站`);
+    assert.ok(supportedSite.includes(catalog.ui.uptimeTitle), `${catalog.locale} 详情页应含 7 天可用性`);
+
+    // 5. 严禁未替换占位符与简体中文 UI 泄漏
+    const combined = md + home + supportedSite;
+    assert.ok(!placeholderRe.test(combined), `${catalog.locale} 不应残留未替换占位符`);
+    for (const zh of forbiddenZh) assert.ok(!combined.includes(zh), `${catalog.locale} 不应泄漏简体中文「${zh}」`);
+    if (catalog.locale !== 'zh-TW') assert.ok(!combined.includes('账号密码'), `${catalog.locale} 不应泄漏「账号密码」`);
+    if (catalog.locale !== 'en') assert.ok(!home.includes('Auto Check-in Extension'), `${catalog.locale} 不应泄漏英文插件名`);
+  }
 });
 
 console.log('社群入口：QQ 群与 Telegram 群组同屏展示');
