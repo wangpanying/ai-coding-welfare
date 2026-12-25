@@ -5,10 +5,10 @@
 <p align="center">Claude Code、Codex などで使えるコミュニティ運営のゲートウェイ、無料 API クレジット、低価格プランを紹介します。</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89%E6%95%B0-20%20%E3%82%B5%E3%82%A4%E3%83%88-blue" alt="掲載数">
-  <img src="https://img.shields.io/badge/%E7%A8%BC%E5%83%8D%E4%B8%AD-20%2F20-brightgreen" alt="稼働中">
+  <img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89%E6%95%B0-21%20%E3%82%B5%E3%82%A4%E3%83%88-blue" alt="掲載数">
+  <img src="https://img.shields.io/badge/%E7%A8%BC%E5%83%8D%E4%B8%AD-21%2F21-brightgreen" alt="稼働中">
   <img src="https://img.shields.io/badge/%E5%88%9D%E6%97%A5%E6%9C%80%E5%A4%A7-%E6%9C%80%E5%A4%A7%20%241000-success" alt="初日最大">
-  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--24%2006.09%20UTC-informational" alt="データ更新日時">
+  <img src="https://img.shields.io/badge/%E3%83%87%E3%83%BC%E3%82%BF%E6%9B%B4%E6%96%B0%E6%97%A5%E6%99%82-2026--12--25%2006.04%20UTC-informational" alt="データ更新日時">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router 登録</b></a> ·
   <a href="https://docode.cc/register?aff=suPH"><b>DoCode 登録</b></a> ·
   <a href="https://redapi.vip/register"><b>Redapi 登録</b></a> ·
+  <a href="https://free.pirten.com/"><b>Pirten 开发者计划 登録</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX 登録</b></a> ·
   <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI 登録</b></a> ·
   <a href="https://sub.omniai.cc/register"><b>OmniAI 登録</b></a> ·
@@ -52,11 +53,11 @@
 > - 📺 **Bilibili チャンネル・更新動画**: [クリエイターページ（做题好恶心）](https://space.bilibili.com/430355212) · [ライブ一覧デモ動画](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 サービスを運営していますか？フォーラムで無料で紹介できます**
+> **📣 サービスを投稿 — Issue とフォーラムは運営者・個人どちらにも開かれています**
 >
-> フォーラムで運営者認証を受け、「運営者コーナー」でサービスを紹介してください。認証済みメンバー 3 人以上が実際に試した結果をそこに投稿したら、トピックのリンクを掲載申請フォームから送ってください。確認のうえ掲載します。ほかの人が運営する良いサービスを見つけたら、「おすすめの無料特典」で紹介できます。個人の紹介コードを貼るだけの投稿は受け付けません。
+> ご自身でサービスを運営している方も、良いサービスを見つけた方も、そのまま Issue から投稿できます。運営者の掲載申請に加え、個人の紹介リンク・招待コード付きのおすすめ投稿も歓迎します。フォーラムへの紹介・実測投稿は推奨ですが必須ではありません。
 >
-> **[掲載までの流れ](https://ai.6659993.xyz/t/listing)** · [掲載申請フォーム](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [Issue を見る](https://github.com/wangpanying/ai-coding-welfare/issues)
+> **[申請・おすすめを投稿](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)** · [フォーラム掲載ガイド](https://ai.6659993.xyz/t/listing) · [Issue を見る](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
@@ -66,20 +67,21 @@
 
 | サービス | 状態 | ユーザー評価 | 初日のクレジット / プラン | クレジット内訳 | 毎日のクレジット | プロトコル | モデル | 登録 | 招待コード | 備考 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 到達可能 | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 サイト内単位（米ドルではありません）** | 登録特典 0.5 サイト内単位（米ドルではありません） + 初回チェックイン 0.5 サイト内単位（米ドルではありません） | 0.5 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 画像生成** | [サービスを開く / 登録 →](https://api.wuxiankeneng.top/register) | — | 完全な紹介リンク（aff= 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応 |
+| **无限可能 API** | 🟢 到達可能 | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 サイト内単位（米ドルではありません）** | 登録特典 0.5 サイト内単位（米ドルではありません） + 初回チェックイン 0.5 サイト内単位（米ドルではありません） | 0.5 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 画像生成** | [サービスを開く / 登録 →](https://api.wuxiankeneng.top/register) | — | 完全な紹介リンク（aff= 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応 |
 | **OpenDesign Router** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-opendesign-router) | **公表されていません** | — | Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。 | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 ほか 100+ モデル** | [サービスを開く / 登録 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | リンクに含まれます | 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。 |
 | **DoCode** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-docode) | **300 サイト内単位（米ドルではありません）** | 登録特典 50 サイト内単位（米ドルではありません） + 紹介特典 250 サイト内単位（米ドルではありません） | 無料抽選＋チャージ割引クーポン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://docode.cc/register?aff=suPH) | `suPH` | QQグループに参加すると、さらに多くの特典を利用できます |
 | **Redapi** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-redapi) | **50 サイト内単位（米ドルではありません） + 0.5 サイト内単位（米ドルではありません） 汎用残高** | QQ 参加・アカウント連携後に受け取り 50 サイト内単位（米ドルではありません） + 0.5 サイト内単位（米ドルではありません） 汎用残高 | QQ グループで /签到 によるチェックインが可能（報酬と条件はグループの案内に従う） | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 中国系モデル** | [サービスを開く / 登録 →](https://redapi.vip/register) | — | QQ グループ 894796942 で「/绑定」と登録メールを送信して受け取り。サイトアカウント・QQ ごとに 1 回のみ |
+| **Pirten 开发者计划** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-pirten) | **公表されていません** | — | デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし） | Anthropic + OpenAI | **gpt-6.3-astra** | [サービスを開く / 登録 →](https://free.pirten.com/) | — | 紹介リンク https://free.pirten.com/ を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32 |
 | **12ZX** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-12zx) | **≈100 サイト内単位（米ドルではありません）** | 初回チェックイン ≈100 サイト内単位（米ドルではありません） | ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [サービスを開く / 登録 →](https://www.12zx.net/auth?mode=register&via=main) | リンクに含まれます | https://www.12zx.net/auth?mode=register&amp;via=main%EF%BC%88ref%3D2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効 |
 | **ChatflowsAI** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-chatflowsai) | **50 サイト内単位（米ドルではありません）** | 初回チェックイン 50 サイト内単位（米ドルではありません） | 50 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン | 管理画面で確認 | **GPT-6.2 シリーズ** | [サービスを開く / 登録 →](https://ai.chatflowsai.com/register) | — | 登録招待コードは Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加してボットへ DM で取得。このページの aff は紹介者の紐付けのみ。ボットへの DM で新規枠と毎時チェックイン（3 単位/時間、1 日 24 回、グループ連投禁止）も利用可。コンソールでも毎日北京時間 12:00 から 50 サイト内単位 |
 | **OmniAI** | 🟢 到達可能 | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **公表されていません** | — | 公表されていません | 管理画面で確認 | **GPT-6 シリーズ** | [サービスを開く / 登録 →](https://sub.omniai.cc/register) | — | @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000 |
-| **星驰管家** | 🟢 到達可能 | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | この招待リンクから登録 $1000 | 公表されていません | Telegram Bot で確認 | **GPT6a** | [サービスを開く / 登録 →](https://t.me/xingchi66bot?start=inv_8111640723) | リンクに含まれます | 倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください |
-| **贾维斯** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | 初回チェックイン ≈$300 | ≈$300/日 · 毎日のチェックイン | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [サービスを開く / 登録 →](https://jarvisai.to/register) | — | 完全な招待リンクで登録し、aff= を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用 |
-| **KEY RUO** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-keyruo) | **200 ポイント** | Telegram グループの引き換えコード 100 ポイント + 初回チェックイン 100 ポイント | 100 ポイント/日 · 毎日のチェックイン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://t.me/+D78ZY7g6x4MzNDBh) | — | このページのリンクから Telegram グループ「keyruo公益」に参加し、ボットに DM して 100 ポイントの引き換えコードを受け取ったら、https://www.keyruo.com で登録（または LINUX DO でログイン）して「兑换」ページで引き換え |
+| **星驰管家** | 🟢 到達可能 | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | この招待リンクから登録 $1000 | 公表されていません | Telegram Bot で確認 | **GPT6a** | [サービスを開く / 登録 →](https://t.me/xingchi66bot?start=inv_8111640723) | リンクに含まれます | 倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください |
+| **贾维斯** | 🟢 到達可能 | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | 初回チェックイン ≈$300 | ≈$300/日 · 毎日のチェックイン | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [サービスを開く / 登録 →](https://jarvisai.to/register) | — | 完全な招待リンクで登録し、aff= を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用 |
+| **KEY RUO** | 🟢 到達可能 | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 ポイント** | Telegram グループの引き換えコード 100 ポイント + 初回チェックイン 100 ポイント | 100 ポイント/日 · 毎日のチェックイン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://t.me/+D78ZY7g6x4MzNDBh) | — | このページのリンクから Telegram グループ「keyruo公益」に参加し、ボットに DM して 100 ポイントの引き換えコードを受け取ったら、https://www.keyruo.com で登録（または LINUX DO でログイン）して「兑换」ページで引き換え |
 | **OpenMinds** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-openminds) | **200 サイト内単位（米ドルではありません）** | 日次枠（毎日リセット・繰り越し不可） 200 サイト内単位（米ドルではありません） | 200 サイト内単位（米ドルではありません）/日 · 日次枠（毎日リセット・繰り越し不可） | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [サービスを開く / 登録 →](https://openminds.one/register) | — | 北京時間 0 時にリセット：「每日领取」で残高がその日の枠まで補充（最低 200 サイト内単位、繰り越しなし）。ボーナスコードは 16:00 と 20:00 に https://t.me/openminds_one で配布 |
-| **AgentRouter** | 🟢 到達可能 | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | 登録特典 $100 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 4 件公開 | [サービスを開く / 登録 →](https://agentrouter.org/register?aff=NVN4) | リンクに含まれます | 登録には作成から 1 年以上の GitHub アカウントが必要 |
+| **AgentRouter** | 🟢 到達可能 | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | 登録特典 $100 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 4 件公開 | [サービスを開く / 登録 →](https://agentrouter.org/register?aff=NVN4) | リンクに含まれます | 登録には作成から 1 年以上の GitHub アカウントが必要 |
 | **Mirasim** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Get started 完了 $5 | 公表されていません | Mirasim クライアント | **Claude / GPT / Gemini / Kimi / DeepSeek など** | [サービスを開く / 登録 →](https://mirasim.ai/) | — | 招待の段階報酬は最大 300 クレジット。GPT-6.2 の期間限定 10 倍トークンで換算すると約 3,000 米ドル分の GPT 利用量 |
-| **AnyRouter** | 🟢 到達可能 | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | 登録特典 $75 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://anyrouter.top/register?aff=LEGK) | リンクに含まれます | 登録にはレベル 2 の LinuxDO アカウントが必要 |
+| **AnyRouter** | 🟢 到達可能 | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | 登録特典 $75 + 紹介特典 $50 + 初回チェックイン $25 | $25/日 · 毎日のチェックイン | Anthropic + OpenAI | 管理画面で確認 | [サービスを開く / 登録 →](https://anyrouter.top/register?aff=LEGK) | リンクに含まれます | 登録にはレベル 2 の LinuxDO アカウントが必要 |
 | **Happy Code** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-happycode) | **$100** | 登録特典 $100 | 公表されていません | 管理画面で確認 | 管理画面で確認 | [サービスを開く / 登録 →](https://happycodeai.com/register) | — | QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください |
 | **Prime Relay** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-primerelay) | **$20** | 登録特典 $20 | 毎日のチェックインに対応 | OpenAI | **Claude / GPT など** | [サービスを開く / 登録 →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | リンクに含まれます | QQグループ 239561070 への参加が必要 |
 | **Codex Relay** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | 登録特典 $10 | 公表されていません | 管理画面で確認 | 管理画面で確認 | [サービスを開く / 登録 →](https://codex-relay.codes/register?aff=UjvP) | リンクに含まれます | — |
@@ -87,7 +89,7 @@
 | **万家灯火** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット** | QQ 参加・アカウント連携後に受け取り 50 サイト内単位（米ドルではありません） + ¥2 汎用体験クレジット | CNY 10 チャージ後、毎日のチェックインで通常残高 CNY 0.1～1 をランダム付与 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 中国系モデル** | [サービスを開く / 登録 →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | リンクに含まれます | QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高 |
 | **Claude Agent** | 🟢 到達可能 | [レビューを書く](https://ai.6659993.xyz/t/site-claudeagent) | **公表されていません** | — | チェックインなし | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [サービスを開く / 登録 →](https://claudeagent.com.cn/sign-up) | — | 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。 |
 
-> **データ更新日時:** `2026-12-24 06:09 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
+> **データ更新日時:** `2026-12-25 06:04 UTC` · 初日のクレジット = 登録 + 紹介 + 初回チェックイン（または 1 日分の日次枠）。各サービスで独立した残高であり、現金ではありません。ポイント、サイト内単位、有料プラン、アーカイブ済みサービス、登録停止中のサービスは米ドル合計から除外します。条件と実際の付与額は異なる場合があります。
 >
 > 「ユーザー評価」は [Tokenhub FREE フォーラム](https://ai.6659993.xyz/ratings) の認証済みメンバーによるスコアのみ集計し、このページと同期更新します。運営者自身による評価や有料改変はできません。
 >
@@ -125,18 +127,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="今すぐ登録 无限可能 API"></a>
 
-[サービスを開く / 登録 →](https://api.wuxiankeneng.top/register) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/wuxiankeneng/) · [⭐ 5 (2) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[サービスを開く / 登録 →](https://api.wuxiankeneng.top/register) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/wuxiankeneng/) · [⭐ 5 (3) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **初日のクレジット / プラン**: 1 サイト内単位（米ドルではありません）
-- **ユーザー評価**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **ユーザー評価**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **登録特典**: 0.5 サイト内単位（米ドルではありません）
 - **毎日のクレジット**: 0.5 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.27
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 683 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 477 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 完全な紹介リンク（aff= 保持）を使用；@qq.com 認証のみ、人民元 1:1・テキスト既定 0.12 倍率およびキャッシュヒット課金対応
 
 
@@ -186,7 +188,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +221,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-opendesign-router)
 - **毎日のクレジット**: Go プランは 5 時間/7 日サイクルで自動更新、従量課金 DeepSeek V4.1 Flash は 80% オフ。
 - **状態**: 到達可能
-- **API レイテンシ**: 446 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 401 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 100K+ Star の OpenDesign チーム製。初回決済でリセットカード 1 枚付与、CC Switch 対応、Alipay・Visa/Mastercard 対応。
 
 
@@ -240,9 +242,9 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +290,7 @@ Base URL = `https://amr-link.open-design.ai/v1`、API Key = 管理画面で作�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +327,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **毎日のクレジット**: 無料抽選＋チャージ割引クーポン
 - **状態**: 到達可能
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 721 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2636 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: QQグループに参加すると、さらに多くの特典を利用できます
 
 
@@ -348,9 +350,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +398,7 @@ Base URL = `https://docode.cc/v1`、API Key = 管理画面で作成したキー�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +435,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 689 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2600 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: QQ グループ 894796942 で「/绑定」と登録メールを送信して受け取り。サイトアカウント・QQ ごとに 1 回のみ
 
 
@@ -454,9 +456,9 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +504,7 @@ Base URL = `https://redapi.vip/v1`、API Key = 管理画面で作成したキー
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -522,6 +524,112 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> 商用コーディング対話データ提供パートナーシップ（公益リレーではありません）として gpt-6.3-astra を無料でデフォルト無制限提供。Anthropic Messages・OpenAI Responses（HTTP / WebSocket）対応、@qq.com 登録専用・データライセンス同意必須。
+
+<a href="https://free.pirten.com/"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="今すぐ登録 Pirten 开发者计划"></a>
+
+[サービスを開く / 登録 →](https://free.pirten.com/) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/pirten/) · [レビューを書く →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **初日のクレジット / プラン**: 公表されていません
+- **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-pirten)
+- **毎日のクレジット**: デフォルト無制限（審査通過率により同時実行数 2〜32 が自動変動；サインイン特典なし）
+- **状態**: 到達可能
+- **ログイン方法**: メール / パスワード
+- **API レイテンシ**: 2962 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
+- **備考**: 紹介リンク https://free.pirten.com/ を保持）を使用；@qq.com 専用・18 歳以上・データライセンス同意文の手入力必須（OVH 仏/米保存）；純テキスト限定・非機密の個人案件専用、同時実行 2〜32
+
+
+#### 登録条件
+
+このページには招待コードが設定されていません。登録リンクに招待情報は含まれず、招待特典は合計に含めません。以下の招待条件は参考情報です。 紹介リンク https://free.pirten.com/ を保持）から登録してください（招待コードの手入力は不要）。@qq.com メールアドレス・メール認証コード・Cloudflare Turnstile のみ対応で、外部 OAuth は無効です。ログイン後に表示される /contribute 同意画面で 18 歳以上確認・4 項目のチェック・同意文の手入力（貼り付け不可）を完了すると、API キーが自動生成されます。
+
+#### 特典・制限・注意事項
+
+公式に「公益サービスではなく商用協力モデル」と明記されています。gpt-6.3-astra の無料・無制限枠（チャージ機能なし）と引き換えに、匿名化されたコーディング対話が AI モデルの学習・評価および第三者への有償ライセンス提供に利用されます（現金報酬・収益分配なし、同意撤回可）。データはフランス OVH および米国バージニア OVH-US に保存されます。業務コード・顧客情報・機密鍵・個人情報は絶対に送信せず、隔離コンテナや専用ディレクトリで公開されても構わない個人用小規模プロジェクトのみに使用してください。OpenAI / Codex Responses（https://free.pirten.com/v1、HTTP / WebSocket、/v1/chat/completions は既定で無効）と Anthropic Messages（https://free.pirten.com）に対応し、Codex CLI、Claude Code、OpenCode、Cline などの正規クライアントが必須です。純テキスト専用で画像・音声・ファイル添付は拒否されます。同時実行数は審査通過率に応じて 2 から最大 32 まで自動増減します（審査済み 5 セッションかつ通過率 80% 以上で 4 へ昇格、1 セッション上限 100 回）。紹介特典は有効招待 1 名（複数ターン 10 セッション達成）ごとに JD ギフトカード交換枠 +¥2（手動審査・換金不可）で、USD 合計には含まれません。2026-12-25 に公開設定と未認証 /v1 エンドポイントを確認済み；無制限枠と審査ルールは公式案内および Issue #267 に基づきます。
+
+#### クライアント設定
+
+管理画面で API キーを作成し、自分のアカウントで利用可能なモデルを選んでください。Anthropic の Base URL には /v1 を付けません。OpenAI 互換 URL には通常 /v1 を付けます。プロトコルの入口があっても、すべてのモデルやクライアントに対応するとは限りません。
+
+<details open><summary><b>Claude Code（Anthropic 互換・Base URL に /v1 は不要）</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "管理画面で発行した_API_KEY"
+$env:ANTHROPIC_MODEL = "<管理画面で利用可能なモデルIDを確認>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI（OpenAI Responses・~/.codex/config.toml に追記）</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex など対応クライアント</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="管理画面で発行した_API_KEY", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+Responses API ではストリーミングを有効にしてください。Base URL に `https://free.pirten.com/v1`、API Key に管理画面で作成したキーを設定します。
+
+</details>
+
+<details><summary><b>接続セルフテスト</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [提供元ドキュメント（中国語の場合あり）](https://free.pirten.com/contribute)
+
+#### 公開モデルデータ
+
+公開データに含まれるモデルのみを表示しています。データがないことはモデルがないことを意味しません。最新の料金、アカウントグループ、利用可否は管理画面で確認してください。リクエスト単価とトークン単価は別物です。
+
+公表されていません
+
+[詳細な原文（中国語）](https://wangpanying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > 開発用途限定の公益リレー（OpenAI Responses 対応・GPT-6.3-Astra / 6.2 / 6.1）：招待リンク登録で約 300 サイト内単位、さらに本体サイトの毎日チェックインで貯めた算力を 1:10 で AI トークンへ交換（1日あたり約 100〜1,000 サイト内単位、初日控えめ計上約 400）。
@@ -535,8 +643,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-12zx)
 - **毎日のクレジット**: ≈100 サイト内単位（米ドルではありません）/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 735 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2765 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: https://www.12zx.net/auth?mode=register&via=main%EF%BC%88ref%3D2RC5XYZJ 保持）で登録後、https://api.12zx.net で本体 OIDC ログイン；OpenAI /v1/responses のみ対応（/v1/messages・/v1/chat/completions 停止）；開発限定・呼び出しデータ収集あり・交換後 24 時間失効
 
 
@@ -586,7 +694,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -621,8 +729,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 850 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2699 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 登録招待コードは Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加してボットへ DM で取得。このページの aff は紹介者の紐付けのみ。ボットへの DM で新規枠と毎時チェックイン（3 単位/時間、1 日 24 回、グループ連投禁止）も利用可。コンソールでも毎日北京時間 12:00 から 50 サイト内単位
 
 
@@ -667,8 +775,8 @@ Telegram グループ https://t.me/+FSgo-MTBEN5hNGY0 に参加後、ボットへ
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.18-upstreamhdr-keylimit
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 848 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2746 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: @OmniAI_cc_Assistant_Bot（https://t.me/OmniAI_cc_Assistant_Bot）で招待コードを受け取り、このページのリンクから登録：初回の有効な呼び出し後に 800 サイト内単位、有効利用額 500 到達でさらに 1000
 
 
@@ -704,16 +812,16 @@ OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コス�
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="今すぐ登録 星驰管家"></a>
 
-[サービスを開く / 登録 →](https://t.me/xingchi66bot?start=inv_8111640723) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/xingchi/) · [⭐ 5 (1) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-xingchi)
+[サービスを開く / 登録 →](https://t.me/xingchi66bot?start=inv_8111640723) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/xingchi/) · [⭐ 3.7 (6) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **初日のクレジット / プラン**: $1000
-- **ユーザー評価**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **ユーザー評価**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **この招待リンクから登録**: $1000
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 1233 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 3174 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 倍率 0.25、GPT6a、豊富なクレジット。登録特典を受け取るには、この招待リンクを使用してください
 
 
@@ -748,17 +856,17 @@ OmniAI は GPT-6 系 API を無料・無制限で提供します。TOKEN コス�
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="今すぐ登録 贾维斯"></a>
 
-[サービスを開く / 登録 →](https://jarvisai.to/register) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/jarvis/) · [レビューを書く →](https://ai.6659993.xyz/t/site-jarvis)
+[サービスを開く / 登録 →](https://jarvisai.to/register) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/jarvis/) · [⭐ 2 (1) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **初日のクレジット / プラン**: ≈$300
-- **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-jarvis)
+- **ユーザー評価**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **毎日のクレジット**: ≈$300/日 · 毎日のチェックイン
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 999 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2870 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 完全な招待リンクで登録し、aff= を保持して先にチェックイン。OpenAI Responses のエンドポイント https://jarvisai.to/v1 を使用
 
 
@@ -808,7 +916,7 @@ Responses API ではストリーミングを有効にしてください。Base U
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -836,18 +944,18 @@ curl -s https://jarvisai.to/v1/responses \
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-KEY%20RUO-brightgreen?style=for-the-badge" alt="今すぐ登録 KEY RUO"></a>
 
-[サービスを開く / 登録 →](https://t.me/+D78ZY7g6x4MzNDBh) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/keyruo/) · [レビューを書く →](https://ai.6659993.xyz/t/site-keyruo)
+[サービスを開く / 登録 →](https://t.me/+D78ZY7g6x4MzNDBh) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/keyruo/) · [⭐ 3 (1) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **初日のクレジット / プラン**: 200 ポイント
-- **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-keyruo)
+- **ユーザー評価**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Telegram グループの引き換えコード**: 100 ポイント
 - **毎日のクレジット**: 100 ポイント/日 · 毎日のチェックイン
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.30
 - **ログイン方法**: LinuxDO / メール / パスワード
-- **API レイテンシ**: 1061 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2881 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: このページのリンクから Telegram グループ「keyruo公益」に参加し、ボットに DM して 100 ポイントの引き換えコードを受け取ったら、https://www.keyruo.com で登録（または LINUX DO でログイン）して「兑换」ページで引き換え
 
 
@@ -867,9 +975,9 @@ curl -s https://jarvisai.to/v1/responses \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -915,7 +1023,7 @@ Base URL = `https://api.keyruo.com/v1`、API Key = 管理画面で作成した�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -952,8 +1060,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.2.29
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 1017 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 2898 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 北京時間 0 時にリセット：「每日领取」で残高がその日の枠まで補充（最低 200 サイト内単位、繰り越しなし）。ボーナスコードは 16:00 と 20:00 に https://t.me/openminds_one で配布
 
 
@@ -987,12 +1095,12 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-AgentRouter-brightgreen?style=for-the-badge" alt="今すぐ登録 AgentRouter"></a>
 
-[サービスを開く / 登録 →](https://agentrouter.org/register?aff=NVN4) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/agentrouter/) · [⭐ 4 (1) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-agentrouter)
+[サービスを開く / 登録 →](https://agentrouter.org/register?aff=NVN4) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/agentrouter/) · [⭐ 4.5 (2) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > キャッシュ済みデータ：直近の確認では新しいデータを取得できませんでした。最後に取得できた日時：2026-09-23 14:55 UTC。
 
 - **初日のクレジット / プラン**: $175
-- **ユーザー評価**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **ユーザー評価**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **登録特典**: $100
 - **紹介特典**: $50
 - **毎日のクレジット**: $25/日 · 毎日のチェックイン
@@ -1000,7 +1108,7 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: init-20260918-cbda758f
 - **ログイン方法**: GitHub / LinuxDO
-- **API レイテンシ**: 254 ms
+- **API レイテンシ**: 237 ms
 - **データ更新日時**: 2026-09-23 14:55 UTC
 - **備考**: 登録には作成から 1 年以上の GitHub アカウントが必要
 
@@ -1021,9 +1129,9 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1069,7 +1177,7 @@ Base URL = `https://agentrouter.org/v1`、API Key = 管理画面で作成した�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1112,8 +1220,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **Get started 完了**: $5
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 5040 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 4922 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 招待の段階報酬は最大 300 クレジット。GPT-6.2 の期間限定 10 倍トークンで換算すると約 3,000 米ドル分の GPT 利用量
 
 
@@ -1148,17 +1256,17 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/%E4%BB%8A%E3%81%99%E3%81%90%E7%99%BB%E9%8C%B2-AnyRouter-brightgreen?style=for-the-badge" alt="今すぐ登録 AnyRouter"></a>
 
-[サービスを開く / 登録 →](https://anyrouter.top/register?aff=LEGK) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/anyrouter/) · [⭐ 5 (1) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-anyrouter)
+[サービスを開く / 登録 →](https://anyrouter.top/register?aff=LEGK) · [詳細](https://wangpanying.github.io/ai-coding-welfare/ja/sites/anyrouter/) · [⭐ 5 (2) · レビュー・掲示板 →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **初日のクレジット / プラン**: $150
-- **ユーザー評価**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **ユーザー評価**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **登録特典**: $75
 - **紹介特典**: $50
 - **毎日のクレジット**: $25/日 · 毎日のチェックイン
 - **状態**: 到達可能
-- **API レイテンシ**: 160 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 143 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 登録にはレベル 2 の LinuxDO アカウントが必要
 
 
@@ -1178,9 +1286,9 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1226,7 +1334,7 @@ Base URL = `https://anyrouter.top/v1`、API Key = 管理画面で作成したキ
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1264,8 +1372,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 0.0.160
 - **ログイン方法**: OIDC (NodeLoc) / メール / パスワード
-- **API レイテンシ**: 3758 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 4411 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: QQ グループ 367746547 に参加し、グループ管理者に新規ユーザー向け体験パックを申請してください
 
 
@@ -1307,8 +1415,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **登録特典**: $20
 - **毎日のクレジット**: 毎日のチェックインに対応
 - **状態**: 到達可能
-- **API レイテンシ**: 3813 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 4485 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: QQグループ 239561070 への参加が必要
 
 
@@ -1356,7 +1464,7 @@ Base URL = `https://primerelay.online/v1`、API Key = 管理画面で作成し�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1389,8 +1497,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **登録特典**: $10
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 4363 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 5004 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 
 
 #### 登録条件
@@ -1430,8 +1538,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **ユーザー評価**: [レビューを書く](https://ai.6659993.xyz/t/site-matrix)
 - **毎日のクレジット**: 公表されていません
 - **状態**: 到達可能
-- **API レイテンシ**: 5064 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 5320 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 
 
 #### 登録条件
@@ -1475,8 +1583,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: 2.32.1
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 4555 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 4803 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: QQ グループ 1064350952 への参加・QQ 連携で受け取り。50 単位は指定 GPT グループ専用で 1 か月有効、体験・チェックイン枠は通常残高
 
 
@@ -1496,9 +1604,9 @@ curl -s https://primerelay.online/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1544,7 +1652,7 @@ Base URL = `https://wjapi.vip/v1`、API Key = 管理画面で作成したキー�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1579,8 +1687,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **状態**: 到達可能
 - **パネルバージョン**: v1.0.0-rc.21-rentals-v94-20261224
 - **ログイン方法**: メール / パスワード
-- **API レイテンシ**: 4816 ms
-- **データ更新日時**: 2026-12-24 06:09 UTC
+- **API レイテンシ**: 4823 ms
+- **データ更新日時**: 2026-12-25 06:04 UTC
 - **備考**: 従量課金の Claude 中継について、回答の質が良いという利用者の声があります。
 
 
@@ -1600,9 +1708,9 @@ curl -s https://wjapi.vip/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=管理画面で発行した_API_KEY
-export ANTHROPIC_MODEL=<管理画面で利用可能なモデルIDを確認>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="管理画面で発行した_API_KEY"
+export ANTHROPIC_MODEL="<管理画面で利用可能なモデルIDを確認>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1648,7 +1756,7 @@ Base URL = `https://claudeagent.com.cn/v1`、API Key = 管理画面で作成し�
 <details><summary><b>接続セルフテスト</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<管理画面で利用可能なモデルIDを確認>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1691,7 +1799,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 クレジット変動の通知を受け取る
 
-CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 467 サンプル・約 124.9 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
+CI が 6 時間ごとに各サイトの公開エンドポイントを取得し、前回スナップショットと全項目を比較します（現在 473 サンプル・約 125.9 日分を蓄積）。クレジット増減、障害・復旧、モデルや価格の変更を自動記録します：
 
 - GitHub 右上の Watch → Custom → Releases を選ぶと重要変更がメール通知されます
 - [Atom フィード（中国語）](https://wangpanying.github.io/ai-coding-welfare/feed.xml) を RSS リーダー・Feedly・Telegram Bot で購読できます
@@ -1767,11 +1875,10 @@ Claude Code は `ANTHROPIC_BASE_URL`（`/v1` なしの URL）と `ANTHROPIC_AUTH
 
 ## 🤝 新しいサービスを申請する
 
-1. 運営者は先に[Tokenhub FREE フォーラム](https://ai.6659993.xyz/t/listing)で運営者認証を済ませ「Operators」に紹介記事を投稿してください。一般ユーザーは「Free perks」で推薦できます。
-2. 実際に試したユーザーからテスト結果（日時・モデル・課金精度）の返信を 3 名以上の認証済みメンバーから集めてください。
-3. トピック URL を[掲載申請フォーム](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml)に入力して送信してください。確認後に本ディレクトリへ掲載され、フォーラムに評価ページが開設されます。
+1. [申請・おすすめを投稿](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose) から直接投稿してください。運営者の方は「運営者向け掲載申請」、良いサービスを見つけた方は「個人おすすめ投稿」（個人の紹介リンク・招待コード添付可）を選べます。確認後、ディレクトリへ掲載されフォーラムに評価ページが開設されます。
+2. 任意（推奨）：あわせて [Tokenhub FREE フォーラム](https://ai.6659993.xyz/t/listing)（「Operators」または「Free perks」）で紹介や実測レビューを共有いただくと確認がスムーズになりますが、申請の必須条件ではありません。
 
-掲載基準：無料クレジットがあること、登録手順が過度でないこと、公開エンドポイントを自動確認できること、および認証済みメンバー 3 名以上の実測レビューがあること。掲載は無料で有料優先枠はありません。
+掲載基準：無料クレジットがあること、登録手順が過度でないこと、公開エンドポイントを自動確認できること（フォーラムでの実測レビュー添付は推奨・任意）。掲載は無料で有料優先枠はありません。
 
 掲載済みサイトの運営者様は、ぜひお知らせ欄やフッターにこのバッジを設置してください： [![掲載先 AI Coding 無料クレジット案内](https://img.shields.io/badge/%E6%8E%B2%E8%BC%89%E5%85%88-AI%20Coding%20%E7%84%A1%E6%96%99%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E6%A1%88%E5%86%85-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/ja/)
 

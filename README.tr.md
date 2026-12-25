@@ -5,10 +5,10 @@
 <p align="center">Claude Code, Codex ve diğer yapay zekâ kodlama araçları için topluluk ağ geçitleri, ücretsiz API kredileri ve düşük maliyetli planlar.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Site-20%20site-blue" alt="Site">
-  <img src="https://img.shields.io/badge/%C3%87evrimi%C3%A7i-20%2F20-brightgreen" alt="Çevrimiçi">
+  <img src="https://img.shields.io/badge/Site-21%20site-blue" alt="Site">
+  <img src="https://img.shields.io/badge/%C3%87evrimi%C3%A7i-21%2F21-brightgreen" alt="Çevrimiçi">
   <img src="https://img.shields.io/badge/1.%20g%C3%BCn%20maks.-%241000%E2%80%99a%20kadar-success" alt="1. gün maks.">
-  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--24%2006.09%20UTC-informational" alt="Anlık görüntü güncellemesi">
+  <img src="https://img.shields.io/badge/Anl%C4%B1k%20g%C3%B6r%C3%BCnt%C3%BC%20g%C3%BCncellemesi-2026--12--25%2006.04%20UTC-informational" alt="Anlık görüntü güncellemesi">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Kayıt</b></a> ·
   <a href="https://docode.cc/register?aff=suPH"><b>DoCode Kayıt</b></a> ·
   <a href="https://redapi.vip/register"><b>Redapi Kayıt</b></a> ·
+  <a href="https://free.pirten.com/"><b>Pirten 开发者计划 Kayıt</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX Kayıt</b></a> ·
   <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI Kayıt</b></a> ·
   <a href="https://sub.omniai.cc/register"><b>OmniAI Kayıt</b></a> ·
@@ -52,11 +53,11 @@
 > - 📺 **Bilibili kanalı ve güncellemeler**: [Yayıncı kanalı (做题好恶心)](https://space.bilibili.com/430355212) · [Canlı dizin tanıtım videosu](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 Bir hizmet mi işletiyorsunuz? Forum ücretsiz tanıtım alanınız**
+> **📣 Bir hizmet paylaşın — Issues ve forum hem işletmecilere hem kullanıcılara açık**
 >
-> Forumda işletmeci doğrulaması yaptırın ve hizmetinizi “İşletmeciler” bölümünde tanıtın. En az 3 doğrulanmış üye orada gerçek test sonuçlarını paylaştıktan sonra konunun bağlantısını listeleme formuyla gönderin; kontrol edip dizine eklerim. Başkasının işlettiği iyi bir hizmet mi buldunuz? “Ücretsiz fırsatlar” bölümünde önerin. Yalnızca kişisel referans kodu paylaşan gönderiler kabul edilmez.
+> Kendi hizmetinizi mi işletiyorsunuz ya da iyi bir hizmet mi buldunuz? Doğrudan Issue açabilirsiniz — hem işletmeci başvuruları hem de kişisel öneriler (kişisel referans bağlantısı veya davet kodu ile) kabul edilir. İncelemeyi hızlandırmak için forumda tanıtım veya test paylaşmak önerilir ancak zorunlu değildir.
 >
-> **[Dizine nasıl girilir](https://ai.6659993.xyz/t/listing)** · [Listeleme formu](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [Issue'lara göz at](https://github.com/wangpanying/ai-coding-welfare/issues)
+> **[Başvur / Öner](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)** · [Forum rehberi](https://ai.6659993.xyz/t/listing) · [Issue'lara göz at](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
@@ -66,20 +67,21 @@ Listelenen servislerin Türkçeye çevrilmiş rehberidir. Tutarlar, model kimlik
 
 | Site | Durum | Puan | İlk gün kredisi / plan | Kredi dağılımı | Günlük kredi | Protokol | Modeller | Kayıt | Davet kodu | Notlar |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Erişilebilir | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site birimi (USD değil)** | Kayıt 0.5 site birimi (USD değil) + İlk check-in 0.5 site birimi (USD değil) | 0.5 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Görsel** | [Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register) | — | Tam referans bağlantısını kullanın (aff= parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı |
+| **无限可能 API** | 🟢 Erişilebilir | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site birimi (USD değil)** | Kayıt 0.5 site birimi (USD değil) + İlk check-in 0.5 site birimi (USD değil) | 0.5 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Görsel** | [Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register) | — | Tam referans bağlantısını kullanın (aff= parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı |
 | **OpenDesign Router** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-opendesign-router) | **Herkese açık belirtilmemiş** | — | Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 ve 100+ model** | [Servisi aç / kayıt ol →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | Bağlantıda dâhil | 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği. |
 | **DoCode** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-docode) | **300 site birimi (USD değil)** | Kayıt 50 site birimi (USD değil) + Referans bonusu 250 site birimi (USD değil) | Ücretsiz çekiliş + bakiye yükleme indirim kuponları | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://docode.cc/register?aff=suPH) | `suPH` | Çok daha fazla avantaj açmak için QQ grubuna katılın |
 | **Redapi** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-redapi) | **50 site birimi (USD değil) + 0.5 site birimi (USD değil) genel bakiye** | QQ grubuna katılıp hesabı bağladıktan sonra alın 50 site birimi (USD değil) + 0.5 site birimi (USD değil) genel bakiye | QQ grubunda /签到 ile check-in yapın; ödüller ve koşullar grup kurallarına tabidir | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Çin modelleri** | [Servisi aç / kayıt ol →](https://redapi.vip/register) | — | QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak |
+| **Pirten 开发者计划** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-pirten) | **Herkese açık belirtilmemiş** | — | Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok). | Anthropic + OpenAI | **gpt-6.3-astra** | [Servisi aç / kayıt ol →](https://free.pirten.com/) | — | https://free.pirten.com/ kullanın (ref= korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık |
 | **12ZX** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-12zx) | **≈100 site birimi (USD değil)** | İlk check-in ≈100 site birimi (USD değil) | ≈100 site birimi (USD değil)/gün · Günlük check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Servisi aç / kayıt ol →](https://www.12zx.net/auth?mode=register&via=main) | Bağlantıda dâhil | https://www.12zx.net/auth?mode=register&amp;via=main üzerinden kayıt olun (ref= parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli |
 | **ChatflowsAI** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-chatflowsai) | **50 site birimi (USD değil)** | İlk check-in 50 site birimi (USD değil) | 50 site birimi (USD değil)/gün · Günlük check-in | Panelden bakın | **GPT-6.2 serisi** | [Servisi aç / kayıt ol →](https://ai.chatflowsai.com/register) | — | Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar |
 | **OmniAI** | 🟢 Erişilebilir | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **Herkese açık belirtilmemiş** | — | Herkese açık belirtilmemiş | Panelden bakın | **GPT-6 serisi** | [Servisi aç / kayıt ol →](https://sub.omniai.cc/register) | — | Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın |
-| **星驰管家** | 🟢 Erişilebilir | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Bu referans bağlantısıyla kayıt olun $1000 | Herkese açık belirtilmemiş | Telegram botundan bakın | **GPT6a** | [Servisi aç / kayıt ol →](https://t.me/xingchi66bot?start=inv_8111640723) | Bağlantıda dâhil | 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın |
-| **贾维斯** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | İlk check-in ≈$300 | ≈$300/gün · Günlük check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Servisi aç / kayıt ol →](https://jarvisai.to/register) | — | Tam referans bağlantısıyla kayıt olun, aff= parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın |
-| **KEY RUO** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-keyruo) | **200 puan** | Telegram grubundan kullanım kodu 100 puan + İlk check-in 100 puan | 100 puan/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın |
+| **星驰管家** | 🟢 Erişilebilir | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Bu referans bağlantısıyla kayıt olun $1000 | Herkese açık belirtilmemiş | Telegram botundan bakın | **GPT6a** | [Servisi aç / kayıt ol →](https://t.me/xingchi66bot?start=inv_8111640723) | Bağlantıda dâhil | 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın |
+| **贾维斯** | 🟢 Erişilebilir | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | İlk check-in ≈$300 | ≈$300/gün · Günlük check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Servisi aç / kayıt ol →](https://jarvisai.to/register) | — | Tam referans bağlantısıyla kayıt olun, aff= parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın |
+| **KEY RUO** | 🟢 Erişilebilir | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 puan** | Telegram grubundan kullanım kodu 100 puan + İlk check-in 100 puan | 100 puan/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın |
 | **OpenMinds** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-openminds) | **200 site birimi (USD değil)** | Günlük havuz (sıfırlanır; devretmez) 200 site birimi (USD değil) | 200 site birimi (USD değil)/gün · Günlük havuz (sıfırlanır; devretmez) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Servisi aç / kayıt ol →](https://openminds.one/register) | — | Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları |
-| **AgentRouter** | 🟢 Erişilebilir | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Kayıt $100 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | 4 açık | [Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=NVN4) | Bağlantıda dâhil | Kayıt için en az 1 yıllık GitHub hesabı gerekir |
+| **AgentRouter** | 🟢 Erişilebilir | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Kayıt $100 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | 4 açık | [Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=NVN4) | Bağlantıda dâhil | Kayıt için en az 1 yıllık GitHub hesabı gerekir |
 | **Mirasim** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Get started adımını tamamlayın $5 | Herkese açık belirtilmemiş | Mirasim istemcisi | **Claude / GPT / Gemini / Kimi / DeepSeek vb.** | [Servisi aç / kayıt ol →](https://mirasim.ai/) | — | Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı |
-| **AnyRouter** | 🟢 Erişilebilir | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Kayıt $75 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=LEGK) | Bağlantıda dâhil | Kayıt için seviye 2 LinuxDO hesabı gerekir |
+| **AnyRouter** | 🟢 Erişilebilir | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Kayıt $75 + Referans bonusu $50 + İlk check-in $25 | $25/gün · Günlük check-in | Anthropic + OpenAI | Panelden bakın | [Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=LEGK) | Bağlantıda dâhil | Kayıt için seviye 2 LinuxDO hesabı gerekir |
 | **Happy Code** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-happycode) | **$100** | Kayıt $100 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://happycodeai.com/register) | — | 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin |
 | **Prime Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Kayıt $20 | Günlük check-in desteklenir | OpenAI | **Claude / GPT vb.** | [Servisi aç / kayıt ol →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | Bağlantıda dâhil | 239561070 numaralı QQ grubuna katılmak zorunludur |
 | **Codex Relay** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Kayıt $10 | Herkese açık belirtilmemiş | Panelden bakın | Panelden bakın | [Servisi aç / kayıt ol →](https://codex-relay.codes/register?aff=UjvP) | Bağlantıda dâhil | — |
@@ -87,7 +89,7 @@ Listelenen servislerin Türkçeye çevrilmiş rehberidir. Tutarlar, model kimlik
 | **万家灯火** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site birimi (USD değil) + ¥2 genel deneme kredisi** | QQ grubuna katılıp hesabı bağladıktan sonra alın 50 site birimi (USD değil) + ¥2 genel deneme kredisi | 10 CNY yüklemeden sonra: günlük check-in başına genel bakiyeye rastgele 0.1–1 CNY | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Çin modelleri** | [Servisi aç / kayıt ol →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Bağlantıda dâhil | Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir |
 | **Claude Agent** | 🟢 Erişilebilir | [Değerlendirme yaz](https://ai.6659993.xyz/t/site-claudeagent) | **Herkese açık belirtilmemiş** | — | Check-in yok | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Servisi aç / kayıt ol →](https://claudeagent.com.cn/sign-up) | — | Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir. |
 
-> **Anlık görüntü güncellemesi:** `2026-12-24 06:09 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
+> **Anlık görüntü güncellemesi:** `2026-12-25 06:04 UTC` · İlk gün kredisi = kayıt + referans + ilk check-in (veya bir günlük havuz). Krediler ayrı servis bakiyeleridir, nakit değildir. Puanlar, site birimleri, ücretli planlar, arşivlenen servisler ve kayıtları kapalı siteler USD toplamına dahil edilmez. Koşullar ve fiilî ödüller değişebilir.
 >
 > “Kullanıcı puanı” [Tokenhub FREE Forumu](https://ai.6659993.xyz/ratings) üzerinden yalnızca doğrulanmış üyelerin oylarından hesaplanır ve bu sayfayla birlikte yenilenir. İşletmeciler kendi servislerini oylayamaz veya ücretle puan değiştiremez.
 >
@@ -125,18 +127,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Kayıt ol 无限可能 API"></a>
 
-[Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/wuxiankeneng/) · [⭐ 5 (2) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[Servisi aç / kayıt ol →](https://api.wuxiankeneng.top/register) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/wuxiankeneng/) · [⭐ 5 (3) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **İlk gün kredisi / plan**: 1 site birimi (USD değil)
-- **Puan**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **Puan**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Kayıt**: 0.5 site birimi (USD değil)
 - **Günlük kredi**: 0.5 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.27
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 683 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 477 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Tam referans bağlantısını kullanın (aff= parametresini koruyun); yalnızca @qq.com e-posta doğrulaması, 1:1 RMB yükleme oranı ve önbellek isabetli faturalandırma ile varsayılan 0.12x metin çarpanı
 
 
@@ -186,7 +188,7 @@ Responses API akış (streaming) gerektirir; Base URL = `https://api.wuxiankenen
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +221,8 @@ Herkese açık belirtilmemiş
 - **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Günlük kredi**: Go planları 5h/7d kayan pencerelerle yenilenir; kullandıkça öde DeepSeek V4.1 Flash %80 indirimlidir.
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 446 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 401 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: 100K+ yıldızlı OpenDesign ekibinden; ilk ücretli siparişte kota sıfırlama kartı hediye, CC Switch ile tek tıkla kurulum, Alipay ve Visa/Mastercard desteği.
 
 
@@ -240,9 +242,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +290,7 @@ Base URL = `https://amr-link.open-design.ai/v1` ve API Key = panelinizde oluştu
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +327,8 @@ Herkese açık belirtilmemiş
 - **Günlük kredi**: Ücretsiz çekiliş + bakiye yükleme indirim kuponları
 - **Durum**: Erişilebilir
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 721 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2636 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Çok daha fazla avantaj açmak için QQ grubuna katılın
 
 
@@ -348,9 +350,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +398,7 @@ Base URL = `https://docode.cc/v1` ve API Key = panelinizde oluşturduğunuz anah
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +435,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 2.32.1
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 689 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2600 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: QQ grubu 894796942: almak için “/绑定” ve kayıt e-postanızı gönderin; site hesabı ve QQ hesabı başına bir hak
 
 
@@ -454,9 +456,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +504,7 @@ Base URL = `https://redapi.vip/v1` ve API Key = panelinizde oluşturduğunuz ana
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -522,6 +524,112 @@ Herkese açık belirtilmemiş
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> Anthropic Messages ve OpenAI Responses (HTTP ve WebSocket) üzerinden ücretsiz ve varsayılan olarak sınırsız gpt-6.3-astra sunan ticari kodlama diyaloğu veri ortaklığı (hayır amaçlı relay değildir); yalnızca @qq.com kaydı ve veri lisanslama onayı gerekir.
+
+<a href="https://free.pirten.com/"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Kayıt ol Pirten 开发者计划"></a>
+
+[Servisi aç / kayıt ol →](https://free.pirten.com/) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/pirten/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **İlk gün kredisi / plan**: Herkese açık belirtilmemiş
+- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-pirten)
+- **Günlük kredi**: Varsayılan sınırsız kota (oturum geçme oranına göre 2–32 dinamik eşzamanlılık; günlük check-in yok).
+- **Durum**: Erişilebilir
+- **Giriş yöntemleri**: E-posta / Şifre
+- **API gecikmesi**: 2962 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
+- **Notlar**: https://free.pirten.com/ kullanın (ref= korunsun); yalnızca @qq.com, 18+ ve elle yazılan veri lisans onayı gerekir (OVH FR/US depolama); yalnızca metin, hassas olmayan kişisel projeler, 2–32 eşzamanlılık
+
+
+#### Kayıt gereksinimleri
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Tam davet bağlantısı https://free.pirten.com/ adresini açın ve ref= parametresini koruyun (elle davet kodu gerekmez). Kayıt yalnızca @qq.com e-posta adresi, e-posta doğrulama kodu ve Cloudflare Turnstile ile yapılır; üçüncü taraf OAuth kapalıdır. Giriş yaptıktan sonra /contribute sözleşmesini (18+ yaş doğrulaması, dört onay kutusu ve onay metnini yapıştırmadan elle yazma) tamamlayarak API anahtarınızı otomatik oluşturun.
+
+#### Ödüller, sınırlar ve önemli uyarılar
+
+İşletmeci bunun ücretsiz bir topluluk hizmeti değil ticari bir iş birliği modeli olduğunu açıkça belirtir: ücretsiz ve sınırsız gpt-6.3-astra erişimi (bakiye yükleme yok) karşılığında anonimleştirilmiş kodlama oturumları yapay zekâ model eğitimi, değerlendirmesi ve üçüncü taraflara ücretli lisanslama için kullanılır (nakit ödeme veya gelir paylaşımı yoktur; onay geri çekilebilir). Veriler OVH Fransa ve OVH-US Virginia sunucularında saklanır. Şirket kodu, müşteri verisi, şifre veya anahtar asla göndermeyin; yalnızca izole bir konteyner veya dizinde hassas olmayan kişisel projeler için kullanın. Codex CLI, Claude Code, OpenCode ve Cline gibi istemcilerle https://free.pirten.com/v1 üzerinden OpenAI/Codex Responses (HTTP ve WebSocket; /v1/chat/completions varsayılan olarak kapalı) ve https://free.pirten.com üzerinden Anthropic Messages desteklenir. Yalnızca düz metin kabul edilir (görsel, ses ve dosya ekleri reddedilir). Eşzamanlılık, oturum geçme oranına göre 2’den 32’ye kadar otomatik ölçeklenir (≥%80 geçme oranıyla 5 değerlendirilen oturumda 4’e çıkar; oturum başına en fazla 100 çağrı). Davet programı, 10 çok turlu oturumu tamamlayan her davetli için +¥2 JD hediye kartı bakiyesi verir (manuel onay, nakde çevrilemez) ve USD toplamlarına dahil edilmez. Genel ayarlar ve /v1 uç noktaları 2026-12-25 tarihinde doğrulandı; sınırsız kota ve değerlendirme kuralları resmî duyuru ve Issue #267 kaynaklıdır.
+
+#### İstemci kurulumu
+
+Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listelenen bir modeli kullanın. Anthropic temel URL'leri /v1 içermez; OpenAI uyumlu URL'ler genellikle içerir. Bir protokol uç noktasının bulunması her modelin veya istemcinin çalışacağını garanti etmez.
+
+<details open><summary><b>Claude Code (Anthropic uyumlu, /v1 olmadan Base URL)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "API_ANAHTARINIZ"
+$env:ANTHROPIC_MODEL = "<panelden geçerli model kimliğine bakın>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI Responses, ~/.codex/config.toml dosyasına ekleyin)</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex ve uyumlu istemciler</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="API_ANAHTARINIZ", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+Responses API akış (streaming) gerektirir; Base URL = `https://free.pirten.com/v1` ve panelinizdeki API anahtarını kullanın.
+
+</details>
+
+<details><summary><b>Bağlantı testi</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [Sağlayıcı belgeleri (Çince olabilir)](https://free.pirten.com/contribute)
+
+#### Herkese açık model görüntüsü
+
+Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelenir; verinin olmaması model olmadığı anlamına gelmez. Güncel fiyatları, hesap gruplarını ve kullanılabilirliği panelden doğrulayın. İstek başına fiyatlar token fiyatı değildir.
+
+Herkese açık belirtilmemiş
+
+[Tam kaynak notları (Çince)](https://wangpanying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) destekli, yalnızca kodlama amaçlı topluluk aktarımı: referanslı kayıtta yaklaşık 300 site birimi ve ana sitedeki günlük check-in puanlarının 1:10 oranında AI token'a dönüştürülmesi (günde yaklaşık 100–1.000 site birimi; 1. gün için temkinli taban 400 site birimi).
@@ -535,8 +643,8 @@ Herkese açık belirtilmemiş
 - **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-12zx)
 - **Günlük kredi**: ≈100 site birimi (USD değil)/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 735 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2765 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: https://www.12zx.net/auth?mode=register&via=main üzerinden kayıt olun (ref= parametresini koruyun) ve https://api.12zx.net üzerinde ana site OIDC ile oturum açın; yalnızca OpenAI /v1/responses (/v1/messages ve /v1/chat/completions kapalı); yalnızca kodlama amaçlı, varsayılan veri toplamalı ve dönüşüm sonrası 24h token süreli
 
 
@@ -586,7 +694,7 @@ Responses API akış (streaming) gerektirir; Base URL = `https://api.12zx.net/v1
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -621,8 +729,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 850 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2699 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Kayıt davet kodu için https://t.me/+FSgo-MTBEN5hNGY0 Telegram grubuna katılıp bota özel mesaj atın; bu sayfadaki aff yalnızca referansı bağlar. Yeni kullanıcı kredisi ve saatlik check-in (3 birim/saat, günde 24 kez; grupta spam yok) için bota yazın; konsol ayrıca Pekin saatiyle 12:00'den itibaren günlük 50 site birimi check-in sunar
 
 
@@ -667,8 +775,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.18-upstreamhdr-keylimit
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 848 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2746 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Davet kodu @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) botundan alınır; bu sayfanın bağlantısıyla kaydolarak ilk geçerli çağrıdan sonra 800 site birimi, 500 geçerli harcama sonrası 1000 birim daha kazanın
 
 
@@ -704,16 +812,16 @@ Herkese açık belirtilmemiş
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Kayıt ol 星驰管家"></a>
 
-[Servisi aç / kayıt ol →](https://t.me/xingchi66bot?start=inv_8111640723) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/xingchi/) · [⭐ 5 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-xingchi)
+[Servisi aç / kayıt ol →](https://t.me/xingchi66bot?start=inv_8111640723) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/xingchi/) · [⭐ 3.7 (6) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **İlk gün kredisi / plan**: $1000
-- **Puan**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **Puan**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **Bu referans bağlantısıyla kayıt olun**: $1000
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 1233 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 3174 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: 0.25 çarpanı, GPT6a ve cömert krediler; kayıt ödülünü almak için bu referans bağlantısını kullanın
 
 
@@ -748,17 +856,17 @@ Herkese açık belirtilmemiş
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Kayıt ol 贾维斯"></a>
 
-[Servisi aç / kayıt ol →](https://jarvisai.to/register) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/jarvis/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-jarvis)
+[Servisi aç / kayıt ol →](https://jarvisai.to/register) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/jarvis/) · [⭐ 2 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **İlk gün kredisi / plan**: ≈$300
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-jarvis)
+- **Puan**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **Günlük kredi**: ≈$300/gün · Günlük check-in
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 999 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2870 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Tam referans bağlantısıyla kayıt olun, aff= parametresini koruyun, önce check-in yapın ve https://jarvisai.to/v1 OpenAI Responses uç noktasını kullanın
 
 
@@ -808,7 +916,7 @@ Responses API akış (streaming) gerektirir; Base URL = `https://jarvisai.to/v1`
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -836,18 +944,18 @@ Herkese açık belirtilmemiş
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-KEY%20RUO-brightgreen?style=for-the-badge" alt="Kayıt ol KEY RUO"></a>
 
-[Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/keyruo/) · [Değerlendirme yaz →](https://ai.6659993.xyz/t/site-keyruo)
+[Servisi aç / kayıt ol →](https://t.me/+D78ZY7g6x4MzNDBh) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/keyruo/) · [⭐ 3 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **İlk gün kredisi / plan**: 200 puan
-- **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-keyruo)
+- **Puan**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Telegram grubundan kullanım kodu**: 100 puan
 - **Günlük kredi**: 100 puan/gün · Günlük check-in
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.30
 - **Giriş yöntemleri**: LinuxDO / E-posta / Şifre
-- **API gecikmesi**: 1061 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2881 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Bu sayfanın bağlantısıyla “keyruo公益” Telegram grubuna katılıp bottan 100 puanlık kod alın, ardından https://www.keyruo.com adresinde kayıt olun (veya LINUX DO ile giriş yapın) ve “兑换” sayfasında kullanın
 
 
@@ -867,9 +975,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -915,7 +1023,7 @@ Base URL = `https://api.keyruo.com/v1` ve API Key = panelinizde oluşturduğunuz
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -952,8 +1060,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.2.29
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 1017 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 2898 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Pekin saatiyle 00:00'da yenilenir: “每日领取” bakiyenizi günün kotasına tamamlar (en az 200 site birimi, devretmez); 16:00 ve 20:00'de https://t.me/openminds_one kanalında bonus kodları
 
 
@@ -987,12 +1095,12 @@ Herkese açık belirtilmemiş
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-AgentRouter-brightgreen?style=for-the-badge" alt="Kayıt ol AgentRouter"></a>
 
-[Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=NVN4) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/agentrouter/) · [⭐ 4 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-agentrouter)
+[Servisi aç / kayıt ol →](https://agentrouter.org/register?aff=NVN4) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/agentrouter/) · [⭐ 4.5 (2) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Önbellekli veri: son yoklama güncel bir görüntü alamadı. Son başarılı görüntü: 2026-09-23 14:55 UTC.
 
 - **İlk gün kredisi / plan**: $175
-- **Puan**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **Puan**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Kayıt**: $100
 - **Referans bonusu**: $50
 - **Günlük kredi**: $25/gün · Günlük check-in
@@ -1000,7 +1108,7 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: init-20260918-cbda758f
 - **Giriş yöntemleri**: GitHub / LinuxDO
-- **API gecikmesi**: 254 ms
+- **API gecikmesi**: 237 ms
 - **Anlık görüntü güncellemesi**: 2026-09-23 14:55 UTC
 - **Notlar**: Kayıt için en az 1 yıllık GitHub hesabı gerekir
 
@@ -1021,9 +1129,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1069,7 +1177,7 @@ Base URL = `https://agentrouter.org/v1` ve API Key = panelinizde oluşturduğunu
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1112,8 +1220,8 @@ Yalnızca herkese açık anlık görüntünün döndürdüğü modeller listelen
 - **Get started adımını tamamlayın**: $5
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 5040 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 4922 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Referans kademeleri 300 krediye ulaşır; sınırlı süreli 10× GPT-6.2 token oranıyla yaklaşık US$3.000 değerinde GPT kullanımı
 
 
@@ -1148,17 +1256,17 @@ Herkese açık belirtilmemiş
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/Kay%C4%B1t%20ol-AnyRouter-brightgreen?style=for-the-badge" alt="Kayıt ol AnyRouter"></a>
 
-[Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=LEGK) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/anyrouter/) · [⭐ 5 (1) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-anyrouter)
+[Servisi aç / kayıt ol →](https://anyrouter.top/register?aff=LEGK) · [Ayrıntılar](https://wangpanying.github.io/ai-coding-welfare/tr/sites/anyrouter/) · [⭐ 5 (2) · Yorumlar ve tartışma →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **İlk gün kredisi / plan**: $150
-- **Puan**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **Puan**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Kayıt**: $75
 - **Referans bonusu**: $50
 - **Günlük kredi**: $25/gün · Günlük check-in
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 160 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 143 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Kayıt için seviye 2 LinuxDO hesabı gerekir
 
 
@@ -1178,9 +1286,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1226,7 +1334,7 @@ Base URL = `https://anyrouter.top/v1` ve API Key = panelinizde oluşturduğunuz 
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1264,8 +1372,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 0.0.160
 - **Giriş yöntemleri**: OIDC (NodeLoc) / E-posta / Şifre
-- **API gecikmesi**: 3758 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 4411 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: 367746547 numaralı QQ grubuna katılın ve grup sahibinden yeni kullanıcı deneme paketini isteyin
 
 
@@ -1307,8 +1415,8 @@ Herkese açık belirtilmemiş
 - **Kayıt**: $20
 - **Günlük kredi**: Günlük check-in desteklenir
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 3813 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 4485 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: 239561070 numaralı QQ grubuna katılmak zorunludur
 
 
@@ -1356,7 +1464,7 @@ Base URL = `https://primerelay.online/v1` ve API Key = panelinizde oluşturduğu
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1389,8 +1497,8 @@ Herkese açık belirtilmemiş
 - **Kayıt**: $10
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 4363 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 5004 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 
 
 #### Kayıt gereksinimleri
@@ -1430,8 +1538,8 @@ Herkese açık belirtilmemiş
 - **Puan**: [Değerlendirme yaz](https://ai.6659993.xyz/t/site-matrix)
 - **Günlük kredi**: Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
-- **API gecikmesi**: 5064 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 5320 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 
 
 #### Kayıt gereksinimleri
@@ -1475,8 +1583,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: 2.32.1
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 4555 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 4803 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Almak için 1064350952 QQ grubuna katılıp QQ'yu bağlayın; 50 birim yalnızca belirlenen GPT grubunu bir ay kapsar, deneme ve check-in kredileri genel bakiyedir
 
 
@@ -1496,9 +1604,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1544,7 +1652,7 @@ Base URL = `https://wjapi.vip/v1` ve API Key = panelinizde oluşturduğunuz anah
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1579,8 +1687,8 @@ Herkese açık belirtilmemiş
 - **Durum**: Erişilebilir
 - **Panel sürümü**: v1.0.0-rc.21-rentals-v94-20261224
 - **Giriş yöntemleri**: E-posta / Şifre
-- **API gecikmesi**: 4816 ms
-- **Anlık görüntü güncellemesi**: 2026-12-24 06:09 UTC
+- **API gecikmesi**: 4823 ms
+- **Anlık görüntü güncellemesi**: 2026-12-25 06:04 UTC
 - **Notlar**: Bir kullanıcı kullandıkça öde Claude aktarımında iyi yanıt kalitesi bildirmiştir.
 
 
@@ -1600,9 +1708,9 @@ Servis panelinde bir API anahtarı oluşturun ve yalnızca hesabınızda listele
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=API_ANAHTARINIZ
-export ANTHROPIC_MODEL=<panelden geçerli model kimliğine bakın>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="API_ANAHTARINIZ"
+export ANTHROPIC_MODEL="<panelden geçerli model kimliğine bakın>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1648,7 +1756,7 @@ Base URL = `https://claudeagent.com.cn/v1` ve API Key = panelinizde oluşturduğ
 <details><summary><b>Bağlantı testi</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<panelden geçerli model kimliğine bakın>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1691,7 +1799,7 @@ Artık kayıt için önerilmez, toplamlara katılmaz ve yoklanmaz. Orijinal gere
 
 ## 🔔 Krediler değiştiğinde bildirim alın
 
-CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈124.9 günde 467 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
+CI her 6 saatte bir genel uç noktaları kontrol eder ve her alanı önceki görüntüyle karşılaştırır (şimdiye dek ≈125.9 günde 473 örnek). Kredi değişiklikleri, kesintiler, geri dönüşler ve fiyat güncellemeleri otomatik kaydedilir:
 
 - Önemli değişikliklerde e-posta almak için GitHub sağ üstten Watch → Custom → Releases seçin
 - Herhangi bir RSS okuyucu, Feedly veya Telegram botunda [Atom akışı (Çince)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) ile abone olun
@@ -1767,11 +1875,10 @@ Evet. Ortam değişkenleri abonelik oturumundan önceliklidir. Resmî aboneliğe
 
 ## 🤝 Yeni servis öner
 
-1. İşletmeciler önce [Tokenhub FREE Forumu](https://ai.6659993.xyz/t/listing) üzerinde doğrulama yapıp “Operators” altında tanıtım konusu açmalıdır; diğer üyeler “Free perks” altında öneri paylaşabilir.
-2. Gerçek kullanıcılardan test sonuçlarını (tarih, kullanılan modeller, ücret doğruluğu) yanıta yazmalarını isteyin. En az 3 doğrulanmış üye gerekir.
-3. Konu bağlantısını [Listeleme formu](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) üzerinden gönderin. İncelemeden sonra servis dizine eklenir ve forumda özel puan sayfası açılır.
+1. Doğrudan [Başvur / Öner](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose) üzerinden gönderin: hizmet işletiyorsanız işletmeci başvuru formunu, iyi bir hizmet bulduysanız kişisel öneri formunu seçin (kişisel referans bağlantısı ve davet kodu eklenebilir). İnceleme sonrası hizmet dizine eklenir ve forumda puan sayfası açılır.
+2. İsteğe bağlı (önerilir): İncelemeyi hızlandırmak için [Tokenhub FREE Forumu](https://ai.6659993.xyz/t/listing) (“Operators” veya “Free perks”) altında tanıtım ya da test sonucu da paylaşabilirsiniz — başvuru için ön koşul değildir.
 
-Listeleme kriterleri: ücretsiz kredi sunulması, sade kayıt akışı ve herkese açık test edilebilir uç nokta ve en az 3 doğrulanmış üyeden gerçek test geri bildirimi. Listeleme ücretsizdir, ücretli öncelik yoktur.
+Listeleme kriterleri: ücretsiz kredi sunulması, sade kayıt akışı ve herkese açık test edilebilir uç nokta (forumda test geri bildirimi önerilir, zorunlu değildir). Listeleme ücretsizdir, ücretli öncelik yoktur.
 
 Zaten listelendiniz mi? Daha fazla geliştiricinin dizini bulması için bu rozeti duyurunuza veya altbilginize ekleyin: [![Listelendi AI Coding Ücretsiz Kredi Dizini](https://img.shields.io/badge/Listelendi-AI%20Coding%20%C3%9Ccretsiz%20Kredi%20Dizini-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/tr/)
 

@@ -5,10 +5,10 @@
 <p align="center">Шлюзы сообщества, бесплатные API-кредиты и доступные тарифы для Claude Code, Codex и других ИИ-инструментов программирования.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-20%20%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-blue" alt="Сайтов">
-  <img src="https://img.shields.io/badge/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-20%2F20-brightgreen" alt="Онлайн">
+  <img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-21%20%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-blue" alt="Сайтов">
+  <img src="https://img.shields.io/badge/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-21%2F21-brightgreen" alt="Онлайн">
   <img src="https://img.shields.io/badge/%D0%94%D0%B5%D0%BD%D1%8C%201%20%D0%BC%D0%B0%D0%BA%D1%81.-%D0%94%D0%BE%20%241000-success" alt="День 1 макс.">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D1%91%D0%BD-2026--12--24%2006.09%20UTC-informational" alt="Снимок обновлён">
+  <img src="https://img.shields.io/badge/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D1%91%D0%BD-2026--12--25%2006.04%20UTC-informational" alt="Снимок обновлён">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Регистрация</b></a> ·
   <a href="https://docode.cc/register?aff=suPH"><b>DoCode Регистрация</b></a> ·
   <a href="https://redapi.vip/register"><b>Redapi Регистрация</b></a> ·
+  <a href="https://free.pirten.com/"><b>Pirten 开发者计划 Регистрация</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX Регистрация</b></a> ·
   <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI Регистрация</b></a> ·
   <a href="https://sub.omniai.cc/register"><b>OmniAI Регистрация</b></a> ·
@@ -52,11 +53,11 @@
 > - 📺 **Канал Bilibili и обновления**: [Канал автора (做题好恶心)](https://space.bilibili.com/430355212) · [Демо-видео живого каталога](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 Ведёте свой сервис? Форум — ваша бесплатная площадка**
+> **📣 Поделитесь сервисом — Issues и форум открыты и владельцам, и пользователям**
 >
-> Пройдите на форуме проверку владельца и представьте сервис в разделе «Владельцам сервисов». Когда там появятся реальные результаты тестов хотя бы от 3 подтверждённых участников, пришлите ссылку на тему через форму заявки: я проверю её и добавлю сервис в каталог. Нашли хороший чужой сервис? Порекомендуйте его в разделе «Бесплатные бонусы». Сообщения, в которых есть только личный реферальный код, не принимаются.
+> Развиваете свой сервис или нашли хороший чужой? Откройте Issue напрямую — принимаются и заявки владельцев, и личные рекомендации (можно указать свою реферальную ссылку или инвайт-код). Публикация обзора или тестов на форуме рекомендуется для ускорения проверки, но не обязательна.
 >
-> **[Как попасть в каталог](https://ai.6659993.xyz/t/listing)** · [Форма заявки](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [Смотреть Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
+> **[Подать заявку / порекомендовать](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)** · [Памятка на форуме](https://ai.6659993.xyz/t/listing) · [Смотреть Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
@@ -66,20 +67,21 @@
 
 | Сервис | Статус | Рейтинг | Кредиты / тариф в 1-й день | Состав кредитов | Ежедневные кредиты | Протокол | Модели | Регистрация | Инвайт-код | Примечания |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Доступен | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 внутр. ед. сайта (не USD)** | Регистрация 0.5 внутр. ед. сайта (не USD) + Первый чек-ин 0.5 внутр. ед. сайта (не USD) | 0.5 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Изображения** | [Открыть сервис / регистрация →](https://api.wuxiankeneng.top/register) | — | Используйте полную реферальную ссылку (сохраните aff=); только почта @qq.com с подтверждением, курс пополнения 1:1 в юанях и базовый текстовый множитель 0.12x с учётом кэша |
+| **无限可能 API** | 🟢 Доступен | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 внутр. ед. сайта (не USD)** | Регистрация 0.5 внутр. ед. сайта (не USD) + Первый чек-ин 0.5 внутр. ед. сайта (не USD) | 0.5 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Изображения** | [Открыть сервис / регистрация →](https://api.wuxiankeneng.top/register) | — | Используйте полную реферальную ссылку (сохраните aff=); только почта @qq.com с подтверждением, курс пополнения 1:1 в юанях и базовый текстовый множитель 0.12x с учётом кэша |
 | **OpenDesign Router** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-opendesign-router) | **Публично не указано** | — | Лимиты Go обновляются в скользящих окнах 5h/7d; на DeepSeek V4.1 Flash с оплатой по факту действует скидка 80 %. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 и ещё 100+ моделей** | [Открыть сервис / регистрация →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | Вшит в ссылку | От команды OpenDesign (более 100K звёзд); карта сброса лимита за первый платный заказ, настройка в один клик через CC Switch, оплата через Alipay и Visa/Mastercard. |
 | **DoCode** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-docode) | **300 внутр. ед. сайта (не USD)** | Регистрация 50 внутр. ед. сайта (не USD) + Реферальный бонус 250 внутр. ед. сайта (не USD) | Бесплатный розыгрыш + купоны на скидку при пополнении | Anthropic + OpenAI | См. в кабинете | [Открыть сервис / регистрация →](https://docode.cc/register?aff=suPH) | `suPH` | Вступите в группу QQ, чтобы получить ещё больше бонусов |
 | **Redapi** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-redapi) | **50 внутр. ед. сайта (не USD) + 0.5 внутр. ед. сайта (не USD) общий баланс** | Получите после входа в QQ и привязки аккаунта 50 внутр. ед. сайта (не USD) + 0.5 внутр. ед. сайта (не USD) общий баланс | Отмечайтесь командой /签到 в группе QQ; награды и условия определяются правилами группы | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / китайские модели** | [Открыть сервис / регистрация →](https://redapi.vip/register) | — | Группа QQ 894796942: отправьте «/绑定» и ваш email регистрации для получения; один раз на аккаунт сайта и аккаунт QQ |
+| **Pirten 开发者计划** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-pirten) | **Публично не указано** | — | Безлимит по умолчанию (параллелизм 2–32 автоматически по качеству сессий; без чек-ина). | Anthropic + OpenAI | **gpt-6.3-astra** | [Открыть сервис / регистрация →](https://free.pirten.com/) | — | Используйте https://free.pirten.com/ (сохраните ref=); только @qq.com, 18+ и ручной ввод согласия на лицензирование данных (OVH FR/US); только текст и некритичные личные проекты, параллелизм 2–32 |
 | **12ZX** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-12zx) | **≈100 внутр. ед. сайта (не USD)** | Первый чек-ин ≈100 внутр. ед. сайта (не USD) | ≈100 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Открыть сервис / регистрация →](https://www.12zx.net/auth?mode=register&via=main) | Вшит в ссылку | Регистрируйтесь по https://www.12zx.net/auth?mode=register&amp;via=main (сохраните ref=), затем входите на https://api.12zx.net через OIDC основного сайта; работает только OpenAI /v1/responses (/v1/messages и /v1/chat/completions отключены); только для кода, сбор данных включён по умолчанию, срок действия обменянных токенов — 24 ч |
 | **ChatflowsAI** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-chatflowsai) | **50 внутр. ед. сайта (не USD)** | Первый чек-ин 50 внутр. ед. сайта (не USD) | 50 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин | См. в кабинете | **GPT-6.2 серия** | [Открыть сервис / регистрация →](https://ai.chatflowsai.com/register) | — | Получите инвайт-код для регистрации, вступив в Telegram-группу https://t.me/+FSgo-MTBEN5hNGY0 и написав боту в ЛС; код aff с этой страницы лишь привязывает пригласившего. Через ЛС бота доступны бонус новичка и почасовые чек-ины (3 ед./час, 24 раза/день; не спамить в группе); в консоли также доступен ежедневный чек-ин на 50 единиц сайта с 12:00 по пекинскому времени |
 | **OmniAI** | 🟢 Доступен | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **Публично не указано** | — | Публично не указано | См. в кабинете | **GPT-6 серия** | [Открыть сервис / регистрация →](https://sub.omniai.cc/register) | — | Инвайт-код у @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); регистрация по ссылке этой страницы даёт 800 единиц сайта после первого валидного вызова и ещё 1000 после валидного расхода 500 |
-| **星驰管家** | 🟢 Доступен | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Регистрация по этой реферальной ссылке $1000 | Публично не указано | См. в Telegram-боте | **GPT6a** | [Открыть сервис / регистрация →](https://t.me/xingchi66bot?start=inv_8111640723) | Вшит в ссылку | Множитель 0.25, GPT6a и щедрые кредиты; используйте эту реферальную ссылку для получения бонуса за регистрацию |
-| **贾维斯** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Первый чек-ин ≈$300 | ≈$300/день · Ежедневный чек-ин | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Открыть сервис / регистрация →](https://jarvisai.to/register) | — | Регистрируйтесь по полной реферальной ссылке, сохраните aff=, сначала выполните чек-ин и используйте эндпоинт OpenAI Responses: https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-keyruo) | **200 баллов** | Код активации из Telegram-группы 100 баллов + Первый чек-ин 100 баллов | 100 баллов/день · Ежедневный чек-ин | Anthropic + OpenAI | См. в кабинете | [Открыть сервис / регистрация →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Вступите в Telegram-группу «keyruo公益» по ссылке этой страницы и напишите боту в ЛС за кодом на 100 баллов, затем зарегистрируйтесь на https://www.keyruo.com (или войдите через LINUX DO) и активируйте код на странице «兑换» |
+| **星驰管家** | 🟢 Доступен | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Регистрация по этой реферальной ссылке $1000 | Публично не указано | См. в Telegram-боте | **GPT6a** | [Открыть сервис / регистрация →](https://t.me/xingchi66bot?start=inv_8111640723) | Вшит в ссылку | Множитель 0.25, GPT6a и щедрые кредиты; используйте эту реферальную ссылку для получения бонуса за регистрацию |
+| **贾维斯** | 🟢 Доступен | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Первый чек-ин ≈$300 | ≈$300/день · Ежедневный чек-ин | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Открыть сервис / регистрация →](https://jarvisai.to/register) | — | Регистрируйтесь по полной реферальной ссылке, сохраните aff=, сначала выполните чек-ин и используйте эндпоинт OpenAI Responses: https://jarvisai.to/v1 |
+| **KEY RUO** | 🟢 Доступен | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 баллов** | Код активации из Telegram-группы 100 баллов + Первый чек-ин 100 баллов | 100 баллов/день · Ежедневный чек-ин | Anthropic + OpenAI | См. в кабинете | [Открыть сервис / регистрация →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Вступите в Telegram-группу «keyruo公益» по ссылке этой страницы и напишите боту в ЛС за кодом на 100 баллов, затем зарегистрируйтесь на https://www.keyruo.com (или войдите через LINUX DO) и активируйте код на странице «兑换» |
 | **OpenMinds** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-openminds) | **200 внутр. ед. сайта (не USD)** | Дневной пул (сбрасывается, без переноса) 200 внутр. ед. сайта (не USD) | 200 внутр. ед. сайта (не USD)/день · Дневной пул (сбрасывается, без переноса) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Открыть сервис / регистрация →](https://openminds.one/register) | — | Обновляется в 00:00 по пекинскому времени: «每日领取» доводит баланс до дневной квоты (минимум 200 единиц сайта, без переноса); раздача промокодов в 16:00 и 20:00 в https://t.me/openminds_one |
-| **AgentRouter** | 🟢 Доступен | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Регистрация $100 + Реферальный бонус $50 + Первый чек-ин $25 | $25/день · Ежедневный чек-ин | Anthropic + OpenAI | 4 открыто | [Открыть сервис / регистрация →](https://agentrouter.org/register?aff=NVN4) | Вшит в ссылку | Для регистрации требуется аккаунт GitHub старше 1 года |
+| **AgentRouter** | 🟢 Доступен | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Регистрация $100 + Реферальный бонус $50 + Первый чек-ин $25 | $25/день · Ежедневный чек-ин | Anthropic + OpenAI | 4 открыто | [Открыть сервис / регистрация →](https://agentrouter.org/register?aff=NVN4) | Вшит в ссылку | Для регистрации требуется аккаунт GitHub старше 1 года |
 | **Mirasim** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Пройдите Get started $5 | Публично не указано | Клиент Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek и др.** | [Открыть сервис / регистрация →](https://mirasim.ai/) | — | Реферальные уровни дают до 300 кредитов — около US$3 000 использования GPT при временной ставке 10× токенов GPT-6.2 |
-| **AnyRouter** | 🟢 Доступен | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Регистрация $75 + Реферальный бонус $50 + Первый чек-ин $25 | $25/день · Ежедневный чек-ин | Anthropic + OpenAI | См. в кабинете | [Открыть сервис / регистрация →](https://anyrouter.top/register?aff=LEGK) | Вшит в ссылку | Для регистрации требуется аккаунт LinuxDO уровня 2 |
+| **AnyRouter** | 🟢 Доступен | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Регистрация $75 + Реферальный бонус $50 + Первый чек-ин $25 | $25/день · Ежедневный чек-ин | Anthropic + OpenAI | См. в кабинете | [Открыть сервис / регистрация →](https://anyrouter.top/register?aff=LEGK) | Вшит в ссылку | Для регистрации требуется аккаунт LinuxDO уровня 2 |
 | **Happy Code** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-happycode) | **$100** | Регистрация $100 | Публично не указано | См. в кабинете | См. в кабинете | [Открыть сервис / регистрация →](https://happycodeai.com/register) | — | Вступите в группу QQ 367746547 и попросите у владельца группы стартовый пакет новичка |
 | **Prime Relay** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Регистрация $20 | Поддерживаются ежедневные чек-ины | OpenAI | **Claude / GPT и др.** | [Открыть сервис / регистрация →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | Вшит в ссылку | Требуется вступить в группу QQ 239561070 |
 | **Codex Relay** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Регистрация $10 | Публично не указано | См. в кабинете | См. в кабинете | [Открыть сервис / регистрация →](https://codex-relay.codes/register?aff=UjvP) | Вшит в ссылку | — |
@@ -87,7 +89,7 @@
 | **万家灯火** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 внутр. ед. сайта (не USD) + ¥2 общий пробный кредит** | Получите после входа в QQ и привязки аккаунта 50 внутр. ед. сайта (не USD) + ¥2 общий пробный кредит | После пополнения на 10 CNY: случайные 0.1–1 CNY на общий баланс за ежедневный чек-ин | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / китайские модели** | [Открыть сервис / регистрация →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Вшит в ссылку | Вступите в группу QQ 1064350952 и привяжите QQ для получения; 50 единиц покрывают только указанную группу GPT на один месяц, а пробный кредит и чек-ины идут на общий баланс |
 | **Claude Agent** | 🟢 Доступен | [Написать отзыв](https://ai.6659993.xyz/t/site-claudeagent) | **Публично не указано** | — | Без чек-ина | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Открыть сервис / регистрация →](https://claudeagent.com.cn/sign-up) | — | Пользователь отмечает хорошее качество ответов у релея Claude с оплатой по факту использования. |
 
-> **Снимок обновлён:** `2026-12-24 06:09 UTC` · Кредит 1-го дня = регистрация + реферал + первый чек-ин (или один дневной пул). Кредиты — это отдельные балансы сервисов, а не денежные средства. Баллы, внутренние единицы сайтов, платные тарифы, архивные сервисы и площадки с закрытой регистрацией исключены из итога в USD. Условия и фактические начисления могут различаться.
+> **Снимок обновлён:** `2026-12-25 06:04 UTC` · Кредит 1-го дня = регистрация + реферал + первый чек-ин (или один дневной пул). Кредиты — это отдельные балансы сервисов, а не денежные средства. Баллы, внутренние единицы сайтов, платные тарифы, архивные сервисы и площадки с закрытой регистрацией исключены из итога в USD. Условия и фактические начисления могут различаться.
 >
 > «Оценка пользователей» берётся с [Форум Tokenhub FREE](https://ai.6659993.xyz/ratings), учитывает только подтверждённых участников и обновляется вместе с этой страницей. Владельцы не могут оценивать свой сервис или покупать изменение оценки.
 >
@@ -125,18 +127,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Регистрация 无限可能 API"></a>
 
-[Открыть сервис / регистрация →](https://api.wuxiankeneng.top/register) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/wuxiankeneng/) · [⭐ 5 (2) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[Открыть сервис / регистрация →](https://api.wuxiankeneng.top/register) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/wuxiankeneng/) · [⭐ 5 (3) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **Кредиты / тариф в 1-й день**: 1 внутр. ед. сайта (не USD)
-- **Рейтинг**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **Рейтинг**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Регистрация**: 0.5 внутр. ед. сайта (не USD)
 - **Ежедневные кредиты**: 0.5 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин
 - **Статус**: Доступен
 - **Версия панели**: 0.2.27
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 683 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 477 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Используйте полную реферальную ссылку (сохраните aff=); только почта @qq.com с подтверждением, курс пополнения 1:1 в юанях и базовый текстовый множитель 0.12x с учётом кэша
 
 
@@ -186,7 +188,7 @@ Responses API требует потоковый вывод (stream); укажи�
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +221,8 @@ curl -s https://api.wuxiankeneng.top/v1/responses \
 - **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Ежедневные кредиты**: Лимиты Go обновляются в скользящих окнах 5h/7d; на DeepSeek V4.1 Flash с оплатой по факту действует скидка 80 %.
 - **Статус**: Доступен
-- **Задержка API**: 446 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 401 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: От команды OpenDesign (более 100K звёзд); карта сброса лимита за первый платный заказ, настройка в один клик через CC Switch, оплата через Alipay и Visa/Mastercard.
 
 
@@ -240,9 +242,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +290,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +327,8 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 - **Ежедневные кредиты**: Бесплатный розыгрыш + купоны на скидку при пополнении
 - **Статус**: Доступен
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 721 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2636 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Вступите в группу QQ, чтобы получить ещё больше бонусов
 
 
@@ -348,9 +350,9 @@ curl -s https://amr-link.open-design.ai/v1/chat/completions \
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +398,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +435,8 @@ curl -s https://docode.cc/v1/chat/completions \
 - **Статус**: Доступен
 - **Версия панели**: 2.32.1
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 689 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2600 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Группа QQ 894796942: отправьте «/绑定» и ваш email регистрации для получения; один раз на аккаунт сайта и аккаунт QQ
 
 
@@ -454,9 +456,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +504,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -522,6 +524,112 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> Коммерческая программа обмена данными кодинговых диалогов (не благотворительный релей), предоставляющая бесплатный безлимитный по умолчанию gpt-6.3-astra через Anthropic Messages и OpenAI Responses (HTTP и WebSocket); регистрация только по @qq.com с подписанием лицензии на данные.
+
+<a href="https://free.pirten.com/"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Регистрация Pirten 开发者计划"></a>
+
+[Открыть сервис / регистрация →](https://free.pirten.com/) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/pirten/) · [Написать отзыв →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **Кредиты / тариф в 1-й день**: Публично не указано
+- **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-pirten)
+- **Ежедневные кредиты**: Безлимит по умолчанию (параллелизм 2–32 автоматически по качеству сессий; без чек-ина).
+- **Статус**: Доступен
+- **Способы входа**: Почта / Пароль
+- **Задержка API**: 2962 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
+- **Примечания**: Используйте https://free.pirten.com/ (сохраните ref=); только @qq.com, 18+ и ручной ввод согласия на лицензирование данных (OVH FR/US); только текст и некритичные личные проекты, параллелизм 2–32
+
+
+#### Требования к регистрации
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Откройте полную реферальную ссылку https://free.pirten.com/ и сохраните параметр ref= (ручной инвайт-код не нужен). Регистрация доступна только по почте @qq.com с кодом подтверждения и Cloudflare Turnstile; сторонний OAuth отключён. После входа завершите соглашение на /contribute (подтверждение возраста 18+, четыре галочки и ручной ввод текста согласия без вставки), чтобы автоматически получить API-ключ.
+
+#### Награды, лимиты и важные оговорки
+
+Оператор прямо указывает, что это коммерческое сотрудничество, а не благотворительный сервис: в обмен на бесплатный безлимитный gpt-6.3-astra (без пополнения) обезличенные кодинговые сессии используются для обучения, оценки моделей и платного лицензирования третьим сторонам (без денежной оплаты и доли от дохода; согласие можно отозвать). Данные хранятся в дата-центрах OVH во Франции и OVH-US в Вирджинии. Никогда не отправляйте рабочий код, данные клиентов, секреты или ключи — используйте только для некритичных личных проектов в изолированном контейнере или каталоге. Поддерживаются OpenAI/Codex Responses по адресу https://free.pirten.com/v1 (HTTP и WebSocket; /v1/chat/completions по умолчанию отключён) и Anthropic Messages по адресу https://free.pirten.com в клиентах Codex CLI, Claude Code, OpenCode, Cline. Принимается только чистый текст (изображения, аудио и файлы отклоняются). Параллелизм динамически меняется от 2 до 32 по проценту одобренных сессий (5 проверенных сессий с ≥80% повышают лимит до 4; до 100 вызовов на сессию). За каждого приглашённого (10 многоходовых сессий) начисляется +¥2 на обмен подарочных карт JD (ручная проверка, вывод наличных недоступен); в итоги в USD не включается. Публичные настройки и эндпоинты /v1 проверены 2026-12-25; условия безлимита и оценки взяты с официальной страницы и из Issue #267.
+
+#### Настройка клиента
+
+Создайте API-ключ в панели сервиса и используйте только модели из списка вашего аккаунта. Базовые URL для Anthropic не содержат /v1; OpenAI-совместимые URL обычно его содержат. Наличие протокольного эндпоинта не гарантирует доступ ко всем моделям или клиентам.
+
+<details open><summary><b>Claude Code (совместим с Anthropic, Base URL без /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "ВАШ_API_KEY"
+$env:ANTHROPIC_MODEL = "<уточните ID модели в личном кабинете>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI Responses, добавить в ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex и совместимые клиенты</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="ВАШ_API_KEY", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+Responses API требует потоковый вывод (stream); укажите Base URL = `https://free.pirten.com/v1` и API-ключ из личного кабинета.
+
+</details>
+
+<details><summary><b>Проверка подключения</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [Документация провайдера (может быть на китайском)](https://free.pirten.com/contribute)
+
+#### Публичный снимок моделей
+
+Указаны только модели из публичного снимка; отсутствие данных не означает отсутствие моделей. Проверяйте актуальные цены, группы аккаунта и доступность в панели управления. Цена за запрос не является ценой за токены.
+
+Публично не указано
+
+[Полные исходные заметки (кит.)](https://wangpanying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > Публичный релей исключительно для программирования с поддержкой OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): около 300 внутренних единиц сайта за регистрацию по реферальной ссылке плюс баллы ежедневного чек-ина на основном сайте с обменом 1:10 в ИИ-токены (примерно 100–1 000 единиц/день; консервативный минимум — 400 единиц в 1-й день).
@@ -535,8 +643,8 @@ curl -s https://redapi.vip/v1/chat/completions \
 - **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-12zx)
 - **Ежедневные кредиты**: ≈100 внутр. ед. сайта (не USD)/день · Ежедневный чек-ин
 - **Статус**: Доступен
-- **Задержка API**: 735 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2765 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Регистрируйтесь по https://www.12zx.net/auth?mode=register&via=main (сохраните ref=), затем входите на https://api.12zx.net через OIDC основного сайта; работает только OpenAI /v1/responses (/v1/messages и /v1/chat/completions отключены); только для кода, сбор данных включён по умолчанию, срок действия обменянных токенов — 24 ч
 
 
@@ -586,7 +694,7 @@ Responses API требует потоковый вывод (stream); укажи�
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -621,8 +729,8 @@ curl -s https://api.12zx.net/v1/responses \
 - **Статус**: Доступен
 - **Версия панели**: 0.2.18
 - **Способы входа**: LinuxDO / Почта / Пароль
-- **Задержка API**: 850 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2699 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Получите инвайт-код для регистрации, вступив в Telegram-группу https://t.me/+FSgo-MTBEN5hNGY0 и написав боту в ЛС; код aff с этой страницы лишь привязывает пригласившего. Через ЛС бота доступны бонус новичка и почасовые чек-ины (3 ед./час, 24 раза/день; не спамить в группе); в консоли также доступен ежедневный чек-ин на 50 единиц сайта с 12:00 по пекинскому времени
 
 
@@ -667,8 +775,8 @@ No referral code is configured here. Registration links contain no referral code
 - **Статус**: Доступен
 - **Версия панели**: 0.2.18-upstreamhdr-keylimit
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 848 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2746 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Инвайт-код у @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); регистрация по ссылке этой страницы даёт 800 единиц сайта после первого валидного вызова и ещё 1000 после валидного расхода 500
 
 
@@ -704,16 +812,16 @@ OmniAI предоставляет бесплатный безлимитный д
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Регистрация 星驰管家"></a>
 
-[Открыть сервис / регистрация →](https://t.me/xingchi66bot?start=inv_8111640723) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/xingchi/) · [⭐ 5 (1) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-xingchi)
+[Открыть сервис / регистрация →](https://t.me/xingchi66bot?start=inv_8111640723) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/xingchi/) · [⭐ 3.7 (6) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Кредиты / тариф в 1-й день**: $1000
-- **Рейтинг**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **Рейтинг**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **Регистрация по этой реферальной ссылке**: $1000
 - **Ежедневные кредиты**: Публично не указано
 - **Статус**: Доступен
-- **Задержка API**: 1233 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 3174 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Множитель 0.25, GPT6a и щедрые кредиты; используйте эту реферальную ссылку для получения бонуса за регистрацию
 
 
@@ -748,17 +856,17 @@ No referral code is configured here. Registration links contain no referral code
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Регистрация 贾维斯"></a>
 
-[Открыть сервис / регистрация →](https://jarvisai.to/register) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/jarvis/) · [Написать отзыв →](https://ai.6659993.xyz/t/site-jarvis)
+[Открыть сервис / регистрация →](https://jarvisai.to/register) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/jarvis/) · [⭐ 2 (1) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **Кредиты / тариф в 1-й день**: ≈$300
-- **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-jarvis)
+- **Рейтинг**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **Ежедневные кредиты**: ≈$300/день · Ежедневный чек-ин
 - **Статус**: Доступен
 - **Версия панели**: 0.2.29
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 999 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2870 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Регистрируйтесь по полной реферальной ссылке, сохраните aff=, сначала выполните чек-ин и используйте эндпоинт OpenAI Responses: https://jarvisai.to/v1
 
 
@@ -808,7 +916,7 @@ Responses API требует потоковый вывод (stream); укажи�
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -836,18 +944,18 @@ curl -s https://jarvisai.to/v1/responses \
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-KEY%20RUO-brightgreen?style=for-the-badge" alt="Регистрация KEY RUO"></a>
 
-[Открыть сервис / регистрация →](https://t.me/+D78ZY7g6x4MzNDBh) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/keyruo/) · [Написать отзыв →](https://ai.6659993.xyz/t/site-keyruo)
+[Открыть сервис / регистрация →](https://t.me/+D78ZY7g6x4MzNDBh) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/keyruo/) · [⭐ 3 (1) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **Кредиты / тариф в 1-й день**: 200 баллов
-- **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-keyruo)
+- **Рейтинг**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Код активации из Telegram-группы**: 100 баллов
 - **Ежедневные кредиты**: 100 баллов/день · Ежедневный чек-ин
 - **Статус**: Доступен
 - **Версия панели**: 0.2.30
 - **Способы входа**: LinuxDO / Почта / Пароль
-- **Задержка API**: 1061 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2881 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Вступите в Telegram-группу «keyruo公益» по ссылке этой страницы и напишите боту в ЛС за кодом на 100 баллов, затем зарегистрируйтесь на https://www.keyruo.com (или войдите через LINUX DO) и активируйте код на странице «兑换»
 
 
@@ -867,9 +975,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -915,7 +1023,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -952,8 +1060,8 @@ curl -s https://api.keyruo.com/v1/chat/completions \
 - **Статус**: Доступен
 - **Версия панели**: 0.2.29
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 1017 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 2898 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Обновляется в 00:00 по пекинскому времени: «每日领取» доводит баланс до дневной квоты (минимум 200 единиц сайта, без переноса); раздача промокодов в 16:00 и 20:00 в https://t.me/openminds_one
 
 
@@ -987,12 +1095,12 @@ No referral code is configured here. Registration links contain no referral code
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-AgentRouter-brightgreen?style=for-the-badge" alt="Регистрация AgentRouter"></a>
 
-[Открыть сервис / регистрация →](https://agentrouter.org/register?aff=NVN4) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/agentrouter/) · [⭐ 4 (1) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-agentrouter)
+[Открыть сервис / регистрация →](https://agentrouter.org/register?aff=NVN4) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/agentrouter/) · [⭐ 4.5 (2) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Кэшированные данные: последняя проверка не получила свежий снимок. Последний успешный снимок: 2026-09-23 14:55 UTC.
 
 - **Кредиты / тариф в 1-й день**: $175
-- **Рейтинг**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **Рейтинг**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Регистрация**: $100
 - **Реферальный бонус**: $50
 - **Ежедневные кредиты**: $25/день · Ежедневный чек-ин
@@ -1000,7 +1108,7 @@ No referral code is configured here. Registration links contain no referral code
 - **Статус**: Доступен
 - **Версия панели**: init-20260918-cbda758f
 - **Способы входа**: GitHub / LinuxDO
-- **Задержка API**: 254 ms
+- **Задержка API**: 237 ms
 - **Снимок обновлён**: 2026-09-23 14:55 UTC
 - **Примечания**: Для регистрации требуется аккаунт GitHub старше 1 года
 
@@ -1021,9 +1129,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1069,7 +1177,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1112,8 +1220,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - **Пройдите Get started**: $5
 - **Ежедневные кредиты**: Публично не указано
 - **Статус**: Доступен
-- **Задержка API**: 5040 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 4922 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Реферальные уровни дают до 300 кредитов — около US$3 000 использования GPT при временной ставке 10× токенов GPT-6.2
 
 
@@ -1148,17 +1256,17 @@ No referral code is configured here. Registration links contain no referral code
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-AnyRouter-brightgreen?style=for-the-badge" alt="Регистрация AnyRouter"></a>
 
-[Открыть сервис / регистрация →](https://anyrouter.top/register?aff=LEGK) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/anyrouter/) · [⭐ 5 (1) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-anyrouter)
+[Открыть сервис / регистрация →](https://anyrouter.top/register?aff=LEGK) · [Подробнее](https://wangpanying.github.io/ai-coding-welfare/ru/sites/anyrouter/) · [⭐ 5 (2) · Отзывы и обсуждение →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **Кредиты / тариф в 1-й день**: $150
-- **Рейтинг**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **Рейтинг**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Регистрация**: $75
 - **Реферальный бонус**: $50
 - **Ежедневные кредиты**: $25/день · Ежедневный чек-ин
 - **Статус**: Доступен
-- **Задержка API**: 160 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 143 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Для регистрации требуется аккаунт LinuxDO уровня 2
 
 
@@ -1178,9 +1286,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1226,7 +1334,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1264,8 +1372,8 @@ curl -s https://anyrouter.top/v1/chat/completions \
 - **Статус**: Доступен
 - **Версия панели**: 0.0.160
 - **Способы входа**: OIDC (NodeLoc) / Почта / Пароль
-- **Задержка API**: 3758 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 4411 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Вступите в группу QQ 367746547 и попросите у владельца группы стартовый пакет новичка
 
 
@@ -1307,8 +1415,8 @@ No referral code is configured here. Registration links contain no referral code
 - **Регистрация**: $20
 - **Ежедневные кредиты**: Поддерживаются ежедневные чек-ины
 - **Статус**: Доступен
-- **Задержка API**: 3813 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 4485 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Требуется вступить в группу QQ 239561070
 
 
@@ -1356,7 +1464,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1389,8 +1497,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **Регистрация**: $10
 - **Ежедневные кредиты**: Публично не указано
 - **Статус**: Доступен
-- **Задержка API**: 4363 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 5004 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 
 
 #### Требования к регистрации
@@ -1430,8 +1538,8 @@ curl -s https://primerelay.online/v1/chat/completions \
 - **Рейтинг**: [Написать отзыв](https://ai.6659993.xyz/t/site-matrix)
 - **Ежедневные кредиты**: Публично не указано
 - **Статус**: Доступен
-- **Задержка API**: 5064 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 5320 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 
 
 #### Требования к регистрации
@@ -1475,8 +1583,8 @@ No referral code is configured here. Registration links contain no referral code
 - **Статус**: Доступен
 - **Версия панели**: 2.32.1
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 4555 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 4803 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Вступите в группу QQ 1064350952 и привяжите QQ для получения; 50 единиц покрывают только указанную группу GPT на один месяц, а пробный кредит и чек-ины идут на общий баланс
 
 
@@ -1496,9 +1604,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1544,7 +1652,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1579,8 +1687,8 @@ curl -s https://wjapi.vip/v1/chat/completions \
 - **Статус**: Доступен
 - **Версия панели**: v1.0.0-rc.21-rentals-v94-20261224
 - **Способы входа**: Почта / Пароль
-- **Задержка API**: 4816 ms
-- **Снимок обновлён**: 2026-12-24 06:09 UTC
+- **Задержка API**: 4823 ms
+- **Снимок обновлён**: 2026-12-25 06:04 UTC
 - **Примечания**: Пользователь отмечает хорошее качество ответов у релея Claude с оплатой по факту использования.
 
 
@@ -1600,9 +1708,9 @@ No referral code is configured here. Registration links contain no referral code
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=ВАШ_API_KEY
-export ANTHROPIC_MODEL=<уточните ID модели в личном кабинете>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="ВАШ_API_KEY"
+export ANTHROPIC_MODEL="<уточните ID модели в личном кабинете>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1648,7 +1756,7 @@ print(resp.choices[0].message.content)
 <details><summary><b>Проверка подключения</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<уточните ID модели в личном кабинете>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1691,7 +1799,7 @@ curl -s https://claudeagent.com.cn/v1/chat/completions \
 
 ## 🔔 Уведомления об изменении кредитов
 
-CI каждые 6 часов опрашивает публичные эндпоинты и сверяет все поля с прошлым снимком (уже собрано 467 замеров примерно за 124.9 дн.). Изменения лимитов, сбои, восстановления и обновление цен записываются автоматически:
+CI каждые 6 часов опрашивает публичные эндпоинты и сверяет все поля с прошлым снимком (уже собрано 473 замеров примерно за 125.9 дн.). Изменения лимитов, сбои, восстановления и обновление цен записываются автоматически:
 
 - Нажмите Watch → Custom → Releases в правом верхнем углу GitHub, чтобы получать письма о важных изменениях
 - Подпишитесь на [Atom-лента (кит.)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) в любом RSS-ридере, Feedly или Telegram-боте
@@ -1767,11 +1875,10 @@ npm run check
 
 ## 🤝 Предложить новый сервис
 
-1. Владельцы сначала проходят верификацию на [Форум Tokenhub FREE](https://ai.6659993.xyz/t/listing) и публикуют презентацию в разделе «Operators»; остальные участники могут порекомендовать сервис в «Free perks».
-2. Попросите реальных пользователей оставить отзывы с результатами тестов (дата, модели, точность списания). Нужно минимум 3 подтверждённых участника.
-3. Отправьте ссылку на тему через [Форма заявки](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml). После проверки сервис попадёт в каталог и получит страницу рейтинга на форуме.
+1. Отправьте заявку напрямую через [Подать заявку / порекомендовать](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose): владельцы выбирают форму заявки на добавление, а пользователи — личную рекомендацию (с личной реферальной ссылкой или инвайт-кодом). После проверки сервис добавят в каталог и откроют для него страницу отзывов на форуме.
+2. По желанию (рекомендуется): также поделитесь описанием или тестами на [Форум Tokenhub FREE](https://ai.6659993.xyz/t/listing) («Operators» или «Free perks»), чтобы ускорить проверку — сейчас это не обязательное условие.
 
-Критерии добавления: бесплатные кредиты, простая регистрация и публично проверяемый эндпоинт, а также реальные тесты не менее чем от 3 подтверждённых участников. Размещение бесплатное и не продаётся.
+Критерии добавления: бесплатные кредиты, простая регистрация и публично проверяемый эндпоинт (отзывы о тестах на форуме рекомендуются, но не обязательны). Размещение бесплатное и не продаётся.
 
 Ваш сервис уже в каталоге? Добавьте этот бейдж в объявление или футер сайта, чтобы больше разработчиков нашли подборку: [![В каталоге Каталог бесплатных кредитов AI Coding](https://img.shields.io/badge/%D0%92%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B5-%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85%20%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D0%B2%20AI%20Coding-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/ru/)
 

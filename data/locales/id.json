@@ -24,10 +24,10 @@
     "communityTelegram": "Gabung grup Telegram",
     "communityQr": "Kode QR grup QQ",
     "communityHint": "Cari nomor grup di QQ, atau pindai untuk bergabung",
-    "submitTitle": "Mengelola layanan? Forum adalah tempat promosi gratis Anda",
-    "submitText": "Lakukan verifikasi pengelola di forum, lalu perkenalkan layanan Anda di “Pengelola”. Setelah minimal 3 anggota terverifikasi menulis hasil uji nyata di sana, kirim tautan topiknya lewat formulir pendaftaran; saya akan memeriksanya sebelum menambahkannya ke direktori. Menemukan layanan bagus milik orang lain? Rekomendasikan di “Gratisan pilihan”. Kiriman yang hanya membagikan kode referral pribadi tidak diterima.",
-    "submit": "Cara masuk direktori",
-    "submitForm": "Formulir pendaftaran",
+    "submitTitle": "Bagikan layanan — Issues dan forum terbuka untuk pengelola maupun pengguna",
+    "submitText": "Mengelola layanan sendiri atau menemukan layanan bagus? Kirim Issue langsung — pengajuan pengelola maupun rekomendasi pribadi (dengan tautan atau kode referral pribadi) sama-sama diterima. Membagikan perkenalan atau hasil uji di forum sangat disarankan agar tinjauan lebih cepat, tetapi tidak wajib.",
+    "submit": "Panduan di forum",
+    "submitForm": "Ajukan / Rekomendasikan",
     "browse": "Lihat Issues",
     "intro": "Panduan terjemahan untuk layanan yang tercantum. Jumlah kredit, ID model, harga, dan URL referral dihasilkan dari data yang sama dengan edisi Mandarin. Perbandingan terperinci, riwayat, dokumentasi hulu, dan sebagian antarmuka layanan tetap berbahasa Mandarin.",
     "updated": "Snapshot diperbarui",
@@ -261,13 +261,12 @@
     },
     "listingTitle": "Ajukan layanan baru",
     "listingStepsForum": [
-      "Operator harap verifikasi dulu di {forumLink} dan buat postingan perkenalan di “Operators”; anggota lain dapat merekomendasikan layanan di “Free perks”.",
-      "Minta pengguna nyata membalas dengan hasil uji coba (tanggal uji, model yang dipakai, akurasi pemotongan saldo). Minimal 3 anggota terverifikasi.",
-      "Kirim tautan topik melalui {formLink}. Setelah diverifikasi, layanan ditambahkan ke direktori dan mendapat halaman rating khusus di forum."
+      "Kirim langsung lewat {formLink}: pilih formulir pengelola jika Anda menjalankan layanan, atau rekomendasi pribadi jika menemukan layanan bagus (tautan dan kode referral pribadi diperbolehkan). Setelah diverifikasi, layanan masuk ke direktori dan mendapat halaman ulasan di forum.",
+      "Opsional (disarankan): bagikan juga perkenalan atau hasil uji di {forumLink} (“Operators” atau “Free perks”) untuk membantu verifikasi lebih cepat — tidak menjadi syarat wajib."
     ],
-    "listingStepPlain": "Isi {formLink}; setelah diverifikasi layanan akan ditambahkan ke direktori.",
+    "listingStepPlain": "Kirim langsung lewat {formLink} (terbuka bagi pengelola maupun rekomendasi pribadi dengan tautan/kode referral); setelah diverifikasi, layanan akan ditambahkan ke direktori.",
     "listingCriteria": "Kriteria masuk: tersedia kredit gratis, pendaftaran tidak berbelit, dan endpoint publik dapat dipantau{forumReq}. Pendaftaran gratis dan tidak dapat dibayar.",
-    "listingForumReq": ", serta ulasan uji nyata dari minimal 3 anggota terverifikasi",
+    "listingForumReq": " (ulasan uji di forum disarankan, tidak wajib)",
     "listedBadgePrompt": "Sudah terdaftar? Pasang lencana ini di pengumuman atau footer situs Anda agar lebih banyak developer menemukan direktori ini:",
     "listedBadgeLabel": "Terdaftar di",
     "otherSitesTitle": "Layanan terdaftar lainnya",
@@ -275,6 +274,13 @@
     "starFooter": "Merasa terbantu? Beri ⭐ Star — direktori ini diperbarui otomatis setiap kali penawaran berubah."
   },
   "sites": {
+    "pirten": {
+      "summary": "Kemitraan komersial data percakapan pemrograman (bukan relay amal) yang menyediakan gpt-6.3-astra gratis tanpa batas kuota secara default melalui Anthropic Messages dan OpenAI Responses (HTTP & WebSocket); pendaftaran khusus @qq.com dan wajib menandatangani izin lisensi data.",
+      "registration": "No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Buka tautan rujukan lengkap https://free.pirten.com/ dan pertahankan ref= (tidak perlu kode undangan manual). Pendaftaran hanya menerima email @qq.com dengan kode verifikasi email dan Cloudflare Turnstile; tidak ada OAuth pihak ketiga. Setelah masuk, selesaikan perjanjian di /contribute (verifikasi usia 18+, empat kotak centang, dan mengetik pernyataan persetujuan secara manual tanpa tempel) agar API Key dibuat otomatis.",
+      "notes": "Secara tegas dinyatakan sebagai program kerja sama komersial, bukan layanan amal komunitas: sebagai imbalan atas akses gpt-6.3-astra gratis tanpa batas (tanpa isi ulang), sesi pemrograman yang telah dianonimkan digunakan untuk pelatihan model AI, evaluasi, dan lisensi berbayar kepada pihak ketiga (tanpa imbalan tunai atau bagi hasil; persetujuan dapat dicabut). Data disimpan di OVH Prancis dan OVH-US Virginia. Jangan pernah mengirim kode perusahaan, data klien, kata sandi, atau kunci rahasia—gunakan hanya untuk proyek pribadi non-sensitif di kontainer atau direktori terisolasi. Mendukung OpenAI/Codex Responses di https://free.pirten.com/v1 (HTTP & WebSocket; /v1/chat/completions nonaktif secara default) dan Anthropic Messages di https://free.pirten.com untuk klien seperti Codex CLI, Claude Code, OpenCode, dan Cline. Hanya menerima teks murni (gambar, audio, dan lampiran berkas ditolak). Konkurensi menyesuaikan otomatis dari 2 hingga 32 berdasarkan tingkat kelulusan sesi (5 sesi dinilai dengan tingkat lulus ≥80% naik ke 4; maks 100 panggilan per sesi). Program rujukan memberi +¥2 saldo penukaran kartu hadiah JD per teman yang memenuhi syarat (10 sesi multi-putaran, tinjauan manual, tidak dapat diuangkan) dan tidak dihitung dalam total USD. Pengaturan publik dan endpoint /v1 diperiksa pada 2026-12-25; aturan kuota tak terbatas dan penilaian bersumber dari pengumuman resmi beranda serta Issue #267.",
+      "dailyNote": "Kuota tak terbatas secara default (konkurensi dinamis 2–32 sesuai tingkat kelulusan sesi; tanpa check-in).",
+      "remarks": "Gunakan https://free.pirten.com/ (pertahankan ref=); khusus @qq.com, usia 18+ dan persetujuan lisensi data yang diketik manual (penyimpanan OVH FR/US); khusus teks, hanya proyek pribadi non-sensitif, konkurensi 2–32"
+    },
     "12zx": {
       "summary": "Relay publik khusus pemrograman yang mendukung OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): sekitar 300 unit situs melalui pendaftaran referral ditambah poin check-in harian di situs utama yang ditukar 1:10 menjadi token AI (sekitar 100–1.000 unit situs/hari; batas bawah konservatif 400 unit situs pada hari pertama).",
       "registration": "No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Buka tautan referral lengkap situs utama https://www.12zx.net/auth?mode=register&via=main dan pertahankan ref=&via=main (formulir otomatis menautkan referral ). Selesaikan pendaftaran dengan verifikasi email dan captcha di www.12zx.net, lalu buka https://api.12zx.net dan masuk melalui 12ZX main-site OIDC SSO (pendaftaran kata sandi lokal di api.12zx.net dinonaktifkan). Kumpulkan poin komputasi lewat check-in harian dan tugas di www.12zx.net lalu tukarkan di https://www.12zx.net/products/exchange (1 poin = 10 token AI).",

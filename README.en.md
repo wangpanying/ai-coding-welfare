@@ -5,10 +5,10 @@
 <p align="center">Community gateways, free API credits and low-cost plans for Claude Code, Codex and other AI coding tools.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sites-20%20sites-blue" alt="Sites">
-  <img src="https://img.shields.io/badge/Online-20%2F20-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Sites-21%20sites-blue" alt="Sites">
+  <img src="https://img.shields.io/badge/Online-21%2F21-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20Day%201-Up%20to%20%241000-success" alt="Best Day 1">
-  <img src="https://img.shields.io/badge/Snapshot%20updated-2026--12--24%2006.09%20UTC-informational" alt="Snapshot updated">
+  <img src="https://img.shields.io/badge/Snapshot%20updated-2026--12--25%2006.04%20UTC-informational" alt="Snapshot updated">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Sign up</b></a> ·
   <a href="https://docode.cc/register?aff=suPH"><b>DoCode Sign up</b></a> ·
   <a href="https://redapi.vip/register"><b>Redapi Sign up</b></a> ·
+  <a href="https://free.pirten.com/"><b>Pirten 开发者计划 Sign up</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX Sign up</b></a> ·
   <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI Sign up</b></a> ·
   <a href="https://sub.omniai.cc/register"><b>OmniAI Sign up</b></a> ·
@@ -52,11 +53,11 @@
 > - 📺 **Bilibili channel & updates**: [Creator channel (做题好恶心)](https://space.bilibili.com/430355212) · [Live directory walkthrough video](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 Running a service? The forum is your free promotion space**
+> **📣 Share a service — Issues and the forum are open to operators and users**
 >
-> Get verified as an operator on the forum and introduce your service under “Operators”. Once at least 3 verified members have posted real test results there, send the topic link through the listing form, and I will check it for the directory. Found a good service run by someone else? Recommend it under “Free perks”. Posts that only share a personal referral code are not accepted.
+> Running a service or found a useful one? Submit an Issue directly—both operator listing requests and personal recommendations (with your referral link or invite code) are welcome. Posting an introduction or test feedback on the forum is recommended for faster review, not required.
 >
-> **[How to get listed](https://ai.6659993.xyz/t/listing)** · [Listing form](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [Browse Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
+> **[Submit / Recommend](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)** · [Forum listing guide](https://ai.6659993.xyz/t/listing) · [Browse Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
@@ -66,20 +67,21 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 
 | Site | Status | User rating | First-day credits / plan | Credit breakdown | Daily credits | Protocol | Models | Sign up | Invite code | Remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Reachable | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site units (not USD)** | Signup 0.5 site units (not USD) + First check-in 0.5 site units (not USD) | 0.5 site units (not USD)/day · Daily check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Image** | [Open service / register →](https://api.wuxiankeneng.top/register) | — | Use the full referral link (keep aff=); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
+| **无限可能 API** | 🟢 Reachable | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 site units (not USD)** | Signup 0.5 site units (not USD) + First check-in 0.5 site units (not USD) | 0.5 site units (not USD)/day · Daily check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Image** | [Open service / register →](https://api.wuxiankeneng.top/register) | — | Use the full referral link (keep aff=); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing |
 | **OpenDesign Router** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-opendesign-router) | **Not publicly specified** | — | Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 and 100+ models** | [Open service / register →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | Included in link | Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay &amp; Visa/Mastercard supported. |
 | **DoCode** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-docode) | **300 site units (not USD)** | Signup 50 site units (not USD) + Referral bonus 250 site units (not USD) | Free prize draw + top-up discount coupons | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://docode.cc/register?aff=suPH) | `suPH` | Join the QQ group to unlock many more perks |
 | **Redapi** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-redapi) | **50 site units (not USD) + 0.5 site units (not USD) general balance** | Claim after joining QQ and linking your account 50 site units (not USD) + 0.5 site units (not USD) general balance | Check in with /签到 in the QQ group; rewards and conditions follow the group's rules | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Chinese models** | [Open service / register →](https://redapi.vip/register) | — | QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account |
+| **Pirten 开发者计划** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-pirten) | **Not publicly specified** | — | Default unlimited quota (concurrency scales automatically from 2 up to 32 by session pass rate; no check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Open service / register →](https://free.pirten.com/) | — | Use https://free.pirten.com/ (keep ref=); @qq.com signup only, 18+ and typed data-licensing consent required (OVH FR/US storage); text-only, disposable personal projects only, 2–32 dynamic concurrency |
 | **12ZX** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-12zx) | **≈100 site units (not USD)** | First check-in ≈100 site units (not USD) | ≈100 site units (not USD)/day · Daily check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Open service / register →](https://www.12zx.net/auth?mode=register&via=main) | Included in link | Register via https://www.12zx.net/auth?mode=register&amp;via=main (keep ref=) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange |
 | **ChatflowsAI** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-chatflowsai) | **50 site units (not USD)** | First check-in 50 site units (not USD) | 50 site units (not USD)/day · Daily check-in | Check dashboard | **GPT-6.2 series** | [Open service / register →](https://ai.chatflowsai.com/register) | — | Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time |
 | **OmniAI** | 🟢 Reachable | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **Not publicly specified** | — | Not publicly specified | Check dashboard | **GPT-6 series** | [Open service / register →](https://sub.omniai.cc/register) | — | Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending |
-| **星驰管家** | 🟢 Reachable | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Register through this referral link $1000 | Not publicly specified | Check Telegram bot | **GPT6a** | [Open service / register →](https://t.me/xingchi66bot?start=inv_8111640723) | Included in link | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
-| **贾维斯** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | First check-in ≈$300 | ≈$300/day · Daily check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Open service / register →](https://jarvisai.to/register) | — | Register through the full referral link, keep aff=, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-keyruo) | **200 points** | Redemption code from the Telegram group 100 points + First check-in 100 points | 100 points/day · Daily check-in | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
+| **星驰管家** | 🟢 Reachable | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Register through this referral link $1000 | Not publicly specified | Check Telegram bot | **GPT6a** | [Open service / register →](https://t.me/xingchi66bot?start=inv_8111640723) | Included in link | 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward |
+| **贾维斯** | 🟢 Reachable | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | First check-in ≈$300 | ≈$300/day · Daily check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Open service / register →](https://jarvisai.to/register) | — | Register through the full referral link, keep aff=, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1 |
+| **KEY RUO** | 🟢 Reachable | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 points** | Redemption code from the Telegram group 100 points + First check-in 100 points | 100 points/day · Daily check-in | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page |
 | **OpenMinds** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-openminds) | **200 site units (not USD)** | Daily pool (resets; no rollover) 200 site units (not USD) | 200 site units (not USD)/day · Daily pool (resets; no rollover) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Open service / register →](https://openminds.one/register) | — | Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one |
-| **AgentRouter** | 🟢 Reachable | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Signup $100 + Referral bonus $50 + First check-in $25 | $25/day · Daily check-in | Anthropic + OpenAI | 4 public | [Open service / register →](https://agentrouter.org/register?aff=NVN4) | Included in link | Registration requires a GitHub account at least 1 year old |
+| **AgentRouter** | 🟢 Reachable | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Signup $100 + Referral bonus $50 + First check-in $25 | $25/day · Daily check-in | Anthropic + OpenAI | 4 public | [Open service / register →](https://agentrouter.org/register?aff=NVN4) | Included in link | Registration requires a GitHub account at least 1 year old |
 | **Mirasim** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Finish Get started $5 | Not publicly specified | Mirasim client | **Claude / GPT / Gemini / Kimi / DeepSeek etc.** | [Open service / register →](https://mirasim.ai/) | — | Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate |
-| **AnyRouter** | 🟢 Reachable | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Signup $75 + Referral bonus $50 + First check-in $25 | $25/day · Daily check-in | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://anyrouter.top/register?aff=LEGK) | Included in link | Registration requires a level 2 LinuxDO account |
+| **AnyRouter** | 🟢 Reachable | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Signup $75 + Referral bonus $50 + First check-in $25 | $25/day · Daily check-in | Anthropic + OpenAI | Check dashboard | [Open service / register →](https://anyrouter.top/register?aff=LEGK) | Included in link | Registration requires a level 2 LinuxDO account |
 | **Happy Code** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-happycode) | **$100** | Signup $100 | Not publicly specified | Check dashboard | Check dashboard | [Open service / register →](https://happycodeai.com/register) | — | Join QQ group 367746547 and ask the group owner for the newcomer trial pack |
 | **Prime Relay** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Signup $20 | Daily check-ins supported | OpenAI | **Claude / GPT etc.** | [Open service / register →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | Included in link | Must join QQ group 239561070 |
 | **Codex Relay** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Signup $10 | Not publicly specified | Check dashboard | Check dashboard | [Open service / register →](https://codex-relay.codes/register?aff=UjvP) | Included in link | — |
@@ -87,7 +89,7 @@ A translated guide to the listed services. Amounts, model IDs, prices and referr
 | **万家灯火** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 site units (not USD) + ¥2 general trial credit** | Claim after joining QQ and linking your account 50 site units (not USD) + ¥2 general trial credit | After a CNY 10 top-up: random CNY 0.1–1 in general balance per daily check-in | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / Chinese models** | [Open service / register →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Included in link | Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance |
 | **Claude Agent** | 🟢 Reachable | [Write a review](https://ai.6659993.xyz/t/site-claudeagent) | **Not publicly specified** | — | No check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Open service / register →](https://claudeagent.com.cn/sign-up) | — | A user reports good response quality on the pay-as-you-go Claude relay. |
 
-> **Snapshot updated:** `2026-12-24 06:09 UTC` · First-day credit = signup + referral + first check-in (or one daily pool). Credits are separate service balances, not cash. Points, site units, paid plans, archived services and closed registrations are excluded from the USD total. Conditions and actual awards may vary.
+> **Snapshot updated:** `2026-12-25 06:04 UTC` · First-day credit = signup + referral + first check-in (or one daily pool). Credits are separate service balances, not cash. Points, site units, paid plans, archived services and closed registrations are excluded from the USD total. Conditions and actual awards may vary.
 >
 > “User rating” comes from [Tokenhub FREE Forum](https://ai.6659993.xyz/ratings), counting verified members only and refreshing with this page. Operators cannot rate their own service or pay to change scores.
 >
@@ -125,18 +127,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/Sign%20up-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Sign up 无限可能 API"></a>
 
-[Open service / register →](https://api.wuxiankeneng.top/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/) · [⭐ 5 (2) · Reviews & discussion →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[Open service / register →](https://api.wuxiankeneng.top/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/wuxiankeneng/) · [⭐ 5 (3) · Reviews & discussion →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **First-day credits / plan**: 1 site units (not USD)
-- **User rating**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **User rating**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Signup**: 0.5 site units (not USD)
 - **Daily credits**: 0.5 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
 - **Panel version**: 0.2.27
 - **Login methods**: Email / Password
-- **API latency**: 683 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 477 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Use the full referral link (keep aff=); @qq.com email verification only, 1:1 RMB top-up ratio and 0.12x default text multiplier with cache-hit billing
 
 
@@ -186,7 +188,7 @@ The Responses API requires streaming enabled; set Base URL to `https://api.wuxia
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +221,8 @@ Not publicly specified
 - **User rating**: [Write a review](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Daily credits**: Go plans refresh on rolling 5h/7d windows; pay-as-you-go DeepSeek V4.1 Flash is 80% off.
 - **Status**: Reachable
-- **API latency**: 446 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 401 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Built by the 100K+ star OpenDesign team; bonus Reset Card on first paid order, CC Switch one-click setup, Alipay & Visa/Mastercard supported.
 
 
@@ -240,9 +242,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +290,7 @@ Set Base URL = `https://amr-link.open-design.ai/v1` and API Key = the key create
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +327,8 @@ Not publicly specified
 - **Daily credits**: Free prize draw + top-up discount coupons
 - **Status**: Reachable
 - **Login methods**: Email / Password
-- **API latency**: 721 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2636 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Join the QQ group to unlock many more perks
 
 
@@ -348,9 +350,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +398,7 @@ Set Base URL = `https://docode.cc/v1` and API Key = the key created in your dash
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +435,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 2.32.1
 - **Login methods**: Email / Password
-- **API latency**: 689 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2600 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: QQ group 894796942: send “/绑定” plus your sign-up email to claim; one claim per site account and QQ account
 
 
@@ -454,9 +456,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +504,7 @@ Set Base URL = `https://redapi.vip/v1` and API Key = the key created in your das
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -522,6 +524,112 @@ Not publicly specified
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> Commercial coding-conversation data partnership (not a charity relay) offering free, default-unlimited gpt-6.3-astra via Anthropic Messages and OpenAI Responses (HTTP & WebSocket); @qq.com signup only and requires signing a data-licensing agreement.
+
+<a href="https://free.pirten.com/"><img src="https://img.shields.io/badge/Sign%20up-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Sign up Pirten 开发者计划"></a>
+
+[Open service / register →](https://free.pirten.com/) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/pirten/) · [Write a review →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **First-day credits / plan**: Not publicly specified
+- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-pirten)
+- **Daily credits**: Default unlimited quota (concurrency scales automatically from 2 up to 32 by session pass rate; no check-in).
+- **Status**: Reachable
+- **Login methods**: Email / Password
+- **API latency**: 2962 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
+- **Remarks**: Use https://free.pirten.com/ (keep ref=); @qq.com signup only, 18+ and typed data-licensing consent required (OVH FR/US storage); text-only, disposable personal projects only, 2–32 dynamic concurrency
+
+
+#### Registration requirements
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Open the full referral link https://free.pirten.com/ and keep ref= (no manual invite code required). Registration accepts @qq.com email addresses only with email verification and Cloudflare Turnstile; no third-party OAuth is enabled. After signing in, complete the /contribute agreement (18+ age check, four checkboxes, and manually typing the consent statement without pasting) to auto-generate your API key.
+
+#### Rewards, limits and important caveats
+
+Explicitly positioned as a commercial data-exchange program rather than a free community charity relay: in exchange for free unlimited gpt-6.3-astra access (no top-up), desensitized coding sessions are used for AI model training, evaluation, and paid third-party licensing (no cash pay or revenue share; consent can be revoked). Data is stored in OVH France and OVH-US Virginia (cross-border transfer for mainland China users). Never send company code, client data, secrets, or private information—use only disposable personal projects in an isolated container or directory. Supports OpenAI/Codex Responses at https://free.pirten.com/v1 (HTTP & WebSocket; /v1/chat/completions disabled by default) and Anthropic Messages at https://free.pirten.com for coding clients such as Codex CLI, Claude Code, OpenCode, and Cline. Requests are text-only (images, audio, and file attachments are rejected). Concurrency scales automatically by session pass rate from 2 up to 32 (5 judged sessions at ≥80% pass rate upgrades to 4; max 100 calls per session). Referral rewards grant +¥2 in JD e-card redemption credit per qualified invitee (10 multi-turn sessions; manual review, non-withdrawable) and are excluded from USD totals. Public settings and unauthenticated /v1 endpoints were checked on 2026-12-25; unlimited quota and judging rules come from the official homepage notice and Issue #267.
+
+#### Client setup
+
+Create an API key in the service dashboard and use only a model listed for your account. Anthropic base URLs do not include /v1; OpenAI-compatible URLs usually do. A protocol endpoint does not guarantee access to every model or client.
+
+<details open><summary><b>Claude Code (Anthropic-compatible, Base URL without /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
+$env:ANTHROPIC_MODEL = "<check dashboard for available model ID>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI Responses, add to ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex &amp; compatible clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+The Responses API requires streaming enabled; set Base URL to `https://free.pirten.com/v1` and use the API key from your dashboard.
+
+</details>
+
+<details><summary><b>Connectivity self-test</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [Provider documentation (may be Chinese)](https://free.pirten.com/contribute)
+
+#### Public model snapshot
+
+Only models returned by the public snapshot are listed; missing data does not mean there are no models. Confirm current prices, account groups and availability in the dashboard. Per-request prices are not token prices.
+
+Not publicly specified
+
+[Full source notes (Chinese)](https://wangpanying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > Coding-only public relay supporting OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): roughly 300 site units via referral signup plus main-site daily check-in points exchanged 1:10 into AI tokens (about 100–1,000 site units/day; conservative floor 400 site units on day 1).
@@ -535,8 +643,8 @@ Not publicly specified
 - **User rating**: [Write a review](https://ai.6659993.xyz/t/site-12zx)
 - **Daily credits**: ≈100 site units (not USD)/day · Daily check-in
 - **Status**: Reachable
-- **API latency**: 735 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2765 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Register via https://www.12zx.net/auth?mode=register&via=main (keep ref=) then sign in at https://api.12zx.net via main-site OIDC; OpenAI /v1/responses only (/v1/messages and /v1/chat/completions disabled); coding-only with default data collection and 24h token expiry after exchange
 
 
@@ -586,7 +694,7 @@ The Responses API requires streaming enabled; set Base URL to `https://api.12zx.
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -621,8 +729,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.18
 - **Login methods**: LinuxDO / Email / Password
-- **API latency**: 850 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2699 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Get the registration invitation code by joining the Telegram group https://t.me/+FSgo-MTBEN5hNGY0 and DMing the bot; this page's aff only links the referrer. DM the bot for newcomer credit and hourly check-ins (3 units/hour, 24 times/day; no group spam); console also offers a daily 50 site-unit check-in from 12:00 Beijing time
 
 
@@ -667,8 +775,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.18-upstreamhdr-keylimit
 - **Login methods**: Email / Password
-- **API latency**: 848 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2746 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Invitation code from @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); sign up via this page's link to get 800 site units after your first valid call, plus 1000 more after 500 in valid spending
 
 
@@ -704,16 +812,16 @@ Not publicly specified
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Sign%20up-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Sign up 星驰管家"></a>
 
-[Open service / register →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/xingchi/) · [⭐ 5 (1) · Reviews & discussion →](https://ai.6659993.xyz/t/site-xingchi)
+[Open service / register →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/xingchi/) · [⭐ 3.7 (6) · Reviews & discussion →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **First-day credits / plan**: $1000
-- **User rating**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **User rating**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **Register through this referral link**: $1000
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 1233 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 3174 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: 0.25 multiplier, GPT6a and generous credits; use this referral link to claim the signup reward
 
 
@@ -748,17 +856,17 @@ Not publicly specified
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/Sign%20up-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Sign up 贾维斯"></a>
 
-[Open service / register →](https://jarvisai.to/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/jarvis/) · [Write a review →](https://ai.6659993.xyz/t/site-jarvis)
+[Open service / register →](https://jarvisai.to/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/jarvis/) · [⭐ 2 (1) · Reviews & discussion →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **First-day credits / plan**: ≈$300
-- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-jarvis)
+- **User rating**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **Daily credits**: ≈$300/day · Daily check-in
 - **Status**: Reachable
 - **Panel version**: 0.2.29
 - **Login methods**: Email / Password
-- **API latency**: 999 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2870 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Register through the full referral link, keep aff=, check in first, and use the OpenAI Responses endpoint at https://jarvisai.to/v1
 
 
@@ -808,7 +916,7 @@ The Responses API requires streaming enabled; set Base URL to `https://jarvisai.
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -836,18 +944,18 @@ Not publicly specified
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/Sign%20up-KEY%20RUO-brightgreen?style=for-the-badge" alt="Sign up KEY RUO"></a>
 
-[Open service / register →](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/keyruo/) · [Write a review →](https://ai.6659993.xyz/t/site-keyruo)
+[Open service / register →](https://t.me/+D78ZY7g6x4MzNDBh) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/keyruo/) · [⭐ 3 (1) · Reviews & discussion →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **First-day credits / plan**: 200 points
-- **User rating**: [Write a review](https://ai.6659993.xyz/t/site-keyruo)
+- **User rating**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Redemption code from the Telegram group**: 100 points
 - **Daily credits**: 100 points/day · Daily check-in
 - **Status**: Reachable
 - **Panel version**: 0.2.30
 - **Login methods**: LinuxDO / Email / Password
-- **API latency**: 1061 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2881 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Join the Telegram group “keyruo公益” through this page's link and DM the bot for a 100-point redemption code, then sign up at https://www.keyruo.com (or log in with LINUX DO) and redeem it on the “兑换” page
 
 
@@ -867,9 +975,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -915,7 +1023,7 @@ Set Base URL = `https://api.keyruo.com/v1` and API Key = the key created in your
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -952,8 +1060,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.2.29
 - **Login methods**: Email / Password
-- **API latency**: 1017 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 2898 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Refreshes at 00:00 Beijing time: “每日领取” tops your balance up to the day's quota (at least 200 site units, no carry-over); bonus codes at 16:00 and 20:00 in https://t.me/openminds_one
 
 
@@ -987,12 +1095,12 @@ Not publicly specified
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/Sign%20up-AgentRouter-brightgreen?style=for-the-badge" alt="Sign up AgentRouter"></a>
 
-[Open service / register →](https://agentrouter.org/register?aff=NVN4) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/agentrouter/) · [⭐ 4 (1) · Reviews & discussion →](https://ai.6659993.xyz/t/site-agentrouter)
+[Open service / register →](https://agentrouter.org/register?aff=NVN4) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/agentrouter/) · [⭐ 4.5 (2) · Reviews & discussion →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Cached data: the latest probe did not obtain a fresh snapshot. Last successful snapshot: 2026-09-23 14:55 UTC.
 
 - **First-day credits / plan**: $175
-- **User rating**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **User rating**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Signup**: $100
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
@@ -1000,7 +1108,7 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: init-20260918-cbda758f
 - **Login methods**: GitHub / LinuxDO
-- **API latency**: 254 ms
+- **API latency**: 237 ms
 - **Snapshot updated**: 2026-09-23 14:55 UTC
 - **Remarks**: Registration requires a GitHub account at least 1 year old
 
@@ -1021,9 +1129,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1069,7 +1177,7 @@ Set Base URL = `https://agentrouter.org/v1` and API Key = the key created in you
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1112,8 +1220,8 @@ Only models returned by the public snapshot are listed; missing data does not me
 - **Finish Get started**: $5
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 5040 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 4922 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Referral tiers add up to 300 credits, about US$3,000 of GPT usage at the limited-time GPT-6.2 10× token rate
 
 
@@ -1148,17 +1256,17 @@ Not publicly specified
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/Sign%20up-AnyRouter-brightgreen?style=for-the-badge" alt="Sign up AnyRouter"></a>
 
-[Open service / register →](https://anyrouter.top/register?aff=LEGK) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/anyrouter/) · [⭐ 5 (1) · Reviews & discussion →](https://ai.6659993.xyz/t/site-anyrouter)
+[Open service / register →](https://anyrouter.top/register?aff=LEGK) · [Details](https://wangpanying.github.io/ai-coding-welfare/en/sites/anyrouter/) · [⭐ 5 (2) · Reviews & discussion →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **First-day credits / plan**: $150
-- **User rating**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **User rating**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Signup**: $75
 - **Referral bonus**: $50
 - **Daily credits**: $25/day · Daily check-in
 - **Status**: Reachable
-- **API latency**: 160 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 143 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Registration requires a level 2 LinuxDO account
 
 
@@ -1178,9 +1286,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1226,7 +1334,7 @@ Set Base URL = `https://anyrouter.top/v1` and API Key = the key created in your 
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1264,8 +1372,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 0.0.160
 - **Login methods**: OIDC (NodeLoc) / Email / Password
-- **API latency**: 3758 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 4411 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Join QQ group 367746547 and ask the group owner for the newcomer trial pack
 
 
@@ -1307,8 +1415,8 @@ Not publicly specified
 - **Signup**: $20
 - **Daily credits**: Daily check-ins supported
 - **Status**: Reachable
-- **API latency**: 3813 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 4485 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Must join QQ group 239561070
 
 
@@ -1356,7 +1464,7 @@ Set Base URL = `https://primerelay.online/v1` and API Key = the key created in y
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1389,8 +1497,8 @@ Not publicly specified
 - **Signup**: $10
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 4363 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 5004 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 
 
 #### Registration requirements
@@ -1430,8 +1538,8 @@ Not publicly specified
 - **User rating**: [Write a review](https://ai.6659993.xyz/t/site-matrix)
 - **Daily credits**: Not publicly specified
 - **Status**: Reachable
-- **API latency**: 5064 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 5320 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 
 
 #### Registration requirements
@@ -1475,8 +1583,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: 2.32.1
 - **Login methods**: Email / Password
-- **API latency**: 4555 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 4803 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: Join QQ group 1064350952 and link QQ to claim; 50 units cover only the designated GPT group for one month, while trial/check-in credits are general balance
 
 
@@ -1496,9 +1604,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1544,7 +1652,7 @@ Set Base URL = `https://wjapi.vip/v1` and API Key = the key created in your dash
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1579,8 +1687,8 @@ Not publicly specified
 - **Status**: Reachable
 - **Panel version**: v1.0.0-rc.21-rentals-v94-20261224
 - **Login methods**: Email / Password
-- **API latency**: 4816 ms
-- **Snapshot updated**: 2026-12-24 06:09 UTC
+- **API latency**: 4823 ms
+- **Snapshot updated**: 2026-12-25 06:04 UTC
 - **Remarks**: A user reports good response quality on the pay-as-you-go Claude relay.
 
 
@@ -1600,9 +1708,9 @@ Create an API key in the service dashboard and use only a model listed for your 
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<check dashboard for available model ID>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"
+export ANTHROPIC_MODEL="<check dashboard for available model ID>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1648,7 +1756,7 @@ Set Base URL = `https://claudeagent.com.cn/v1` and API Key = the key created in 
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<check dashboard for available model ID>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1691,7 +1799,7 @@ No longer recommended for registration, counted in totals or probed. Original re
 
 ## 🔔 Get notified when credits change
 
-CI checks public endpoints every 6 hours and diffs every field against the previous snapshot (467 samples across ≈124.9 days so far). Credit changes, outages, recoveries and model/pricing updates are logged automatically:
+CI checks public endpoints every 6 hours and diffs every field against the previous snapshot (473 samples across ≈125.9 days so far). Credit changes, outages, recoveries and model/pricing updates are logged automatically:
 
 - Click Watch → Custom → Releases in the top-right corner of GitHub for email alerts on major changes
 - Subscribe via [Atom feed (Chinese)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) in any RSS reader, Feedly or Telegram bot
@@ -1767,11 +1875,10 @@ Yes. Environment variables take priority over subscription sign-in. To switch ba
 
 ## 🤝 Submit a new service
 
-1. Operators should first verify on the [Tokenhub FREE Forum](https://ai.6659993.xyz/t/listing) and post an introduction under “Operators”; community members can recommend services under “Free perks”.
-2. Ask real users to reply with test feedback (date tested, models used, billing accuracy). At least 3 verified members are required.
-3. Submit the topic link via the [Listing form](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml). Once verified, the service is added to the directory and gets a dedicated rating page on the forum.
+1. Submit directly via [Submit / Recommend](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose): choose the operator listing form if you run a service, or the personal recommendation form if you found a good one (personal referral links and invite codes are welcome). Once verified, the service is added to the directory and gets a rating page on the forum.
+2. Optional (recommended): share an introduction or test report on [Tokenhub FREE Forum](https://ai.6659993.xyz/t/listing) (under “Operators” or “Free perks”) to gather member feedback and speed up review—not required to submit.
 
-Listing criteria: free credits available, straightforward signup, publicly probeable endpoint, and real test feedback from at least 3 verified members. Listing is free and cannot be paid for.
+Listing criteria: free credits available, straightforward signup, publicly probeable endpoint (forum test feedback recommended, not required). Listing is free and cannot be paid for.
 
 Already listed? Add this badge to your site announcement or footer so more developers can find the directory: [![Listed on AI Coding Free Credits Directory](https://img.shields.io/badge/Listed%20on-AI%20Coding%20Free%20Credits%20Directory-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/en/)
 

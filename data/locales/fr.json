@@ -24,10 +24,10 @@
     "communityTelegram": "Rejoindre le groupe Telegram",
     "communityQr": "Code QR du groupe QQ",
     "communityHint": "Recherchez le numéro du groupe dans QQ ou scannez pour rejoindre",
-    "submitTitle": "Vous gérez un service ? Le forum est votre espace de promotion gratuit",
-    "submitText": "Faites-vous vérifier comme opérateur sur le forum et présentez votre service dans « Opérateurs ». Une fois qu’au moins 3 membres vérifiés y ont publié de vrais résultats de test, envoyez le lien du sujet via le formulaire de référencement, et je le vérifierai pour le répertoire. Vous connaissez un bon service géré par quelqu’un d’autre ? Recommandez-le dans « Bons plans gratuits ». Les messages qui ne font que partager un code de parrainage personnel ne sont pas acceptés.",
-    "submit": "Comment être référencé",
-    "submitForm": "Formulaire de référencement",
+    "submitTitle": "Partagez un service — Issues et forum ouverts aux opérateurs et utilisateurs",
+    "submitText": "Vous gérez un service ou en avez découvert un bon ? Ouvrez directement une Issue : les demandes d’opérateurs et les recommandations personnelles (avec votre lien ou code de parrainage) sont les bienvenues. Présenter le service sur le forum est recommandé pour accélérer la vérification, mais pas obligatoire.",
+    "submit": "Guide sur le forum",
+    "submitForm": "Soumettre / Recommander",
     "browse": "Parcourir les Issues",
     "intro": "Guide traduit des services répertoriés. Les montants, identifiants de modèles, tarifs et liens de parrainage sont générés à partir des mêmes données que l'édition chinoise. Le comparatif détaillé, l'historique, la documentation source et certaines interfaces restent en chinois.",
     "updated": "Instantané mis à jour",
@@ -261,13 +261,12 @@
     },
     "listingTitle": "Soumettre un nouveau service",
     "listingStepsForum": [
-      "Les opérateurs doivent d’abord se faire vérifier sur {forumLink} et publier une présentation dans « Operators » ; les autres membres peuvent recommander un service dans « Free perks ».",
-      "Invitez de vrais utilisateurs à répondre avec leurs retours de test (date, modèles testés, exactitude de facturation). Au moins 3 membres vérifiés sont requis.",
-      "Envoyez le lien du sujet via le {formLink}. Après vérification, le service rejoint le répertoire avec sa propre page d’avis sur le forum."
+      "Soumettez directement via {formLink} : choisissez le formulaire opérateur si vous gérez le service, ou la recommandation personnelle si vous en avez découvert un bon (liens et codes de parrainage personnels acceptés). Après vérification, le service rejoint le répertoire avec sa page d’avis sur le forum.",
+      "Facultatif (recommandé) : partagez aussi une présentation ou un retour de test sur {forumLink} (« Operators » ou « Free perks ») pour faciliter la vérification — sans être un prérequis."
     ],
-    "listingStepPlain": "Remplissez le {formLink} ; après vérification, le service sera ajouté au répertoire.",
+    "listingStepPlain": "Soumettez directement via {formLink} (ouvert aux opérateurs et aux recommandations personnelles avec lien ou code de parrainage) ; après vérification, le service sera ajouté au répertoire.",
     "listingCriteria": "Critères d’inclusion : crédits gratuits disponibles, inscription simple et endpoint public vérifiable{forumReq}. Le référencement est gratuit et aucun passe-droit payant n’existe.",
-    "listingForumReq": ", plus de vrais tests par au moins 3 membres vérifiés",
+    "listingForumReq": " (retours de test sur le forum recommandés, non obligatoires)",
     "listedBadgePrompt": "Déjà référencé ? Ajoutez ce badge dans votre annonce ou pied de page pour aider davantage de développeurs à trouver ce répertoire :",
     "listedBadgeLabel": "Référencé sur",
     "otherSitesTitle": "Autres services référencés",
@@ -275,6 +274,13 @@
     "starFooter": "Utile ? Laissez une ⭐ Star — le répertoire se met à jour automatiquement dès que les offres évoluent."
   },
   "sites": {
+    "pirten": {
+      "summary": "Partenariat commercial de données de programmation (pas un relais associatif) offrant gpt-6.3-astra gratuit et illimité par défaut via Anthropic Messages et OpenAI Responses (HTTP et WebSocket) ; inscription @qq.com uniquement et accord de licence de données requis.",
+      "registration": "No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Ouvrez le lien de parrainage complet https://free.pirten.com/ en conservant ref= (aucun code manuel requis). Seules les adresses @qq.com avec code de vérification et Cloudflare Turnstile sont acceptées ; aucun OAuth tiers n’est activé. Après connexion, complétez l’accord sur /contribute (vérification 18+, quatre cases à cocher et saisie manuelle de la déclaration sans coller) pour générer automatiquement votre clé API.",
+      "notes": "Présenté explicitement comme un partenariat commercial et non comme un service communautaire gratuit : en échange d’un accès gratuit et illimité à gpt-6.3-astra (sans recharge), vos sessions de code anonymisées servent à l’entraînement, à l’évaluation et à la licence payante auprès de tiers (aucune rémunération ni partage de revenus ; retrait du consentement possible). Les données sont hébergées chez OVH France et OVH-US Virginie. N’envoyez jamais de code professionnel, de données clients, de secrets ou d’informations privées — réservez-le à des projets personnels non sensibles dans un conteneur ou dossier isolé. Compatible avec OpenAI/Codex Responses sur https://free.pirten.com/v1 (HTTP et WebSocket ; /v1/chat/completions désactivé par défaut) et Anthropic Messages sur https://free.pirten.com avec Codex CLI, Claude Code, OpenCode ou Cline. Requêtes texte uniquement (images, audio et fichiers joints refusés). La concurrence s’ajuste automatiquement de 2 à 32 selon le taux d’approbation (5 sessions évaluées à ≥80 % passent à 4 ; max 100 appels par session). Le parrainage offre +¥2 de crédit carte cadeau JD par filleul qualifié (10 sessions multi-tours, validation manuelle, non retirable), exclu des totaux USD. Paramètres publics et endpoints /v1 vérifiés le 2026-12-25 ; quota illimité et règles d’évaluation issus de la page d’accueil officielle et de l’Issue #267.",
+      "dailyNote": "Quota illimité par défaut (concurrence dynamique de 2 à 32 selon le taux de réussite ; pas de check-in).",
+      "remarks": "Utilisez https://free.pirten.com/ (gardez ref=) ; @qq.com uniquement, 18+ et consentement saisi manuellement pour la licence de données (OVH FR/US) ; texte seul, projets personnels non sensibles uniquement, concurrence 2–32"
+    },
     "12zx": {
       "summary": "Relais public réservé au codage prenant en charge OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1) : environ 300 unités internes à l'inscription par parrainage plus des points de check-in quotidien sur le site principal échangés à 1:10 en tokens IA (environ 100 à 1 000 unités internes/jour ; plancher prudent de 400 unités internes le premier jour).",
       "registration": "No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Ouvrez le lien de parrainage complet du site principal https://www.12zx.net/auth?mode=register&via=main en conservant ref=&via=main (le formulaire associe automatiquement le parrainage ). Finalisez l'inscription avec vérification par e-mail et captcha sur www.12zx.net, puis rendez-vous sur https://api.12zx.net pour vous connecter via OIDC SSO du site principal 12ZX (l'inscription locale par mot de passe sur api.12zx.net est désactivée). Gagnez des points de calcul par check-in quotidien et tâches sur www.12zx.net, puis échangez-les sur https://www.12zx.net/products/exchange (1 point = 10 tokens IA).",

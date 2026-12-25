@@ -12,6 +12,17 @@ import { communityReadme } from './community.mjs';
 import { ecosystemReadmeLinks, ecosystemReadmeCallout, siteCheckinReadmeNote } from './ecosystem.mjs';
 import { SEARCH_FAQ, faqMarkdown } from './faq.mjs';
 import { reviewOf } from './ratings.mjs';
+import {
+  cleanText,
+  safeModelValue,
+  escapeBashDoubleQuoted,
+  escapeBashSingleQuoted,
+  escapePowerShellDoubleQuoted,
+  escapeTomlString,
+  escapeTomlKey,
+  escapePythonString,
+  escapeMdCode,
+} from './sanitize.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -27,14 +38,14 @@ function fmtDate(iso) {
   return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())} UTC`;
 }
 
-/** 挑一个用于示例配置的 Claude 模型名 */
+/** 挑一个用于示例配置的 Claude 模型名（仅放行合规白名单模型名，否则退回占位符） */
 function claudeModel(snap) {
-  return snap?.defaults?.claude ?? '<登录后台查看可用模型名>';
+  return safeModelValue(snap?.defaults?.claude, '<登录后台查看可用模型名>');
 }
 
-/** 挑一个用于示例配置的 OpenAI 协议模型名 */
+/** 挑一个用于示例配置的 OpenAI 协议模型名（仅放行合规白名单模型名，否则退回占位符） */
 function openaiModel(snap, site) {
-  return snap?.defaults?.openai ?? site?.defaultModel ?? '<登录后台查看可用模型名>';
+  return safeModelValue(snap?.defaults?.openai, safeModelValue(site?.defaultModel, '<登录后台查看可用模型名>'));
 }
 
 function overviewTable(sites, liveById, meta, live) {
@@ -115,7 +126,7 @@ function modelTable(snap) {
     const ratio = fixed ? '按次' : (m.ratio ?? '—');
     const inp = fixed ? `**$${m.fixedPrice} / 次**` : m.inputPerMTok != null ? `$${m.inputPerMTok}` : '—';
     const out = fixed ? '—' : m.outputPerMTok != null ? `$${m.outputPerMTok}` : '—';
-    return `| \`${m.name}\` | ${ratio} | ${inp} | ${out} | ${(m.protocols ?? []).join(' / ') || '—'} |`;
+    return `| \`${escapeMdCode(m.name)}\` | ${ratio} | ${inp} | ${out} | ${tableText((m.protocols ?? []).join(' / ') || '—')} |`;
   });
   return [
     '| 模型 | 倍率 | 输入 / 1M tokens | 输出 / 1M tokens | 协议 |',
@@ -130,13 +141,13 @@ function liveFacts(snap) {
     staleHours(snap) ? `⚠ 接口已连续 ${staleHours(snap)} 小时没抓到新数据，下列信息为 \`${fmtDate(snap.staleFrom)}\` 的快照` : null,
     snap.probeBlocked ? `ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 \`${fmtDate(snap.staleFrom ?? snap.checkedAt)}\` 的成功快照` : null,
     // 站名 / 版本不是每种面板都拿得到（Matrix 只有一个健康检查），拿不到就别摆一行「—」占位
-    snap.systemName ? `站点名称：**${snap.systemName}**` : null,
-    snap.version ? `面板版本：\`${snap.version}\`` : null,
-    snap.services?.length ? `已开放服务：${snap.services.join(' / ')}` : null,
+    snap.systemName ? `站点名称：**${tableText(snap.systemName)}**` : null,
+    snap.version ? `面板版本：\`${escapeMdCode(snap.version)}\`` : null,
+    snap.services?.length ? `已开放服务：${tableText(snap.services.join(' / '))}` : null,
     snap.inviterBonusUsd ? `邀请他人可得：**$${snap.inviterBonusUsd}**` : null,
     snap.checkinEnabled != null ? `每日签到：${yes(snap.checkinEnabled)}` : null,
-    snap.registerOpen != null ? `开放注册：${yes(snap.registerOpen)}${signupRoute(snap).note ? `（${signupRoute(snap).note}）` : ''}` : null,
-    snap.loginMethods?.length ? `登录方式：${snap.loginMethods.join(' / ')}` : null,
+    snap.registerOpen != null ? `开放注册：${yes(snap.registerOpen)}${signupRoute(snap).note ? `（${tableText(signupRoute(snap).note)}）` : ''}` : null,
+    snap.loginMethods?.length ? `登录方式：${tableText(snap.loginMethods.join(' / '))}` : null,
     snap.githubMinAccountAgeDays ? `GitHub 账号需满 **${snap.githubMinAccountAgeDays} 天**` : null,
     snap.latencyMs != null ? `接口延迟：${snap.latencyMs} ms` : null,
   ].filter(Boolean);
@@ -233,7 +244,7 @@ function siteSection(site, snap, meta, live) {
   const ann = (snap?.announcements ?? []).slice(0, 3);
   if (ann.length) {
     parts.push('', '<details><summary><b>站点最新公告</b>（自动同步）</summary>', '');
-    parts.push(ann.map((a) => `- ${a.date ? `\`${a.date}\` ` : ''}${a.text}`).join('\n'));
+    parts.push(ann.map((a) => `- ${a.date ? `\`${escapeMdCode(a.date)}\` ` : ''}${cleanText(a.text, 220)}`).join('\n'));
     parts.push('', '</details>');
   }
   return parts.join('\n');
@@ -269,17 +280,17 @@ function codeBlocks(site, claude, openai) {
       '',
       `${F}bash`,
       '# macOS / Linux',
-      `export ANTHROPIC_BASE_URL=${anth}`,
-      'export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key',
-      `export ANTHROPIC_MODEL=${claude}`,
+      `export ANTHROPIC_BASE_URL="${escapeBashDoubleQuoted(anth)}"`,
+      'export ANTHROPIC_AUTH_TOKEN="你在站点后台创建的 Key"',
+      `export ANTHROPIC_MODEL="${escapeBashDoubleQuoted(claude)}"`,
       'npm install -g @anthropic-ai/claude-code@latest && claude',
       F,
       '',
       `${F}powershell`,
       '# Windows PowerShell',
-      `$env:ANTHROPIC_BASE_URL = "${anth}"`,
+      `$env:ANTHROPIC_BASE_URL = "${escapePowerShellDoubleQuoted(anth)}"`,
       '$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"',
-      `$env:ANTHROPIC_MODEL = "${claude}"`,
+      `$env:ANTHROPIC_MODEL = "${escapePowerShellDoubleQuoted(claude)}"`,
       'claude',
       F,
       '',
@@ -289,17 +300,21 @@ function codeBlocks(site, claude, openai) {
   }
 
   if (oai) {
+    const curlUrl = `${oai}/${responses ? 'responses' : 'chat/completions'}`;
+    const curlBody = responses
+      ? JSON.stringify({ model: openai, input: '只回复 OK', stream: true })
+      : JSON.stringify({ model: openai, messages: [{ role: 'user', content: '只回复 OK' }] });
     out.push(
       `<details><summary><b>Codex CLI</b>（${responses ? 'OpenAI Responses' : 'OpenAI 兼容'}，写入 <code>~/.codex/config.toml</code>）</summary>`,
       '',
       `${F}toml`,
-      `model = "${openai}"`,
-      `model_provider = "${site.id}"`,
+      `model = "${escapeTomlString(openai)}"`,
+      `model_provider = "${escapeTomlString(site.id)}"`,
       '',
-      `[model_providers.${site.id}]`,
-      `name = "${site.name}"`,
-      `base_url = "${oai}"`,
-      `env_key = "${site.id.toUpperCase()}_API_KEY"`,
+      `[model_providers.${escapeTomlKey(site.id)}]`,
+      `name = "${escapeTomlString(site.name)}"`,
+      `base_url = "${escapeTomlString(oai)}"`,
+      `env_key = "${escapeTomlString(`${site.id.toUpperCase()}_API_KEY`)}"`,
       `wire_api = "${responses ? 'responses' : 'chat'}"`,
       ...(site.openaiAuthRequired ? ['requires_openai_auth = true'] : []),
       F,
@@ -311,26 +326,24 @@ function codeBlocks(site, claude, openai) {
       `${F}python`,
       'from openai import OpenAI',
       '',
-      `client = OpenAI(api_key="你的 Key", base_url="${oai}")`,
+      `client = OpenAI(api_key="你的 Key", base_url="${escapePythonString(oai)}")`,
       ...(responses
-        ? [`resp = client.responses.create(model="${openai}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
-        : [`resp = client.chat.completions.create(model="${openai}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
+        ? [`resp = client.responses.create(model="${escapePythonString(openai)}", input="ping", stream=True)`, 'for event in resp:', '    print(event)']
+        : [`resp = client.chat.completions.create(model="${escapePythonString(openai)}", messages=[{"role": "user", "content": "ping"}])`, 'print(resp.choices[0].message.content)']),
       F,
       '',
       responses
-        ? 'Responses 接口必须开启流式输出；Base URL 填 `' + oai + '`，API Key 使用站点后台创建的 Key。'
-        : '通用客户端只需填两项：**Base URL** = `' + oai + '`，**API Key** = 站点后台创建的 Key。',
+        ? 'Responses 接口必须开启流式输出；Base URL 填 `' + escapeMdCode(oai) + '`，API Key 使用站点后台创建的 Key。'
+        : '通用客户端只需填两项：**Base URL** = `' + escapeMdCode(oai) + '`，**API Key** = 站点后台创建的 Key。',
       '',
       '</details>',
       '',
       '<details><summary><b>连通性自测</b></summary>',
       '',
       `${F}bash`,
-      `curl -s ${oai}/${responses ? 'responses' : 'chat/completions'} \\`,
+      `curl -s "${escapeBashDoubleQuoted(curlUrl)}" \\`,
       '  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \\',
-      responses
-        ? `  -d '{"model":"${openai}","input":"只回复 OK","stream":true}'`
-        : `  -d '{"model":"${openai}","messages":[{"role":"user","content":"只回复 OK"}]}'`,
+      `  -d '${escapeBashSingleQuoted(curlBody)}'`,
       F,
       '',
       '</details>',
@@ -340,22 +353,22 @@ function codeBlocks(site, claude, openai) {
 }
 
 /**
- * 首屏投稿公告：站长先在论坛介绍自己的站，有 3 位会员实测过再申请收录，收录时看的是真实反馈。
- * 用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。没有配置论坛时只给收录申请。
+ * 首屏投稿公告：站长和个人都可以直接提交 Issue（站长申请收录 / 个人推荐可附个人邀请码），
+ * 论坛发帖与实测反馈作为推荐项而非前置门槛。用 GitHub 的 [!TIP] 提示块，是 README 里最醒目的写法。
  */
 function submitCallout(meta) {
   const { repoUrl, forumUrl } = meta;
-  const form = `[收录申请](${repoUrl}/issues/new?template=new-site.yml)`;
+  const choose = `[提交投稿 / 推荐好站](${repoUrl}/issues/new/choose)`;
   return [
     '> [!TIP]',
-    `> **📣 欢迎投稿：${forumUrl ? '论坛就是你的免费推广位' : '收录你的福利站'}**`,
+    `> **📣 欢迎投稿：${forumUrl ? 'Issue 区与论坛都是你的免费推广位' : 'Issue 区就是你的免费推广位'}**`,
     '>',
     forumUrl
-      ? `> 自己在运营福利站？先到[论坛](${forumUrl}t/listing)申请站长认证，在「站长专区」发一篇介绍帖。有 3 位以上会员在帖子下回复实测结果后，把链接填进${form}，我核对后收录进正文。` +
-        '发现了别人的好站，也可以在「免费福利」板块推荐。只贴个人邀请码的不收。'
-      : `> 发现好用的福利站，或者自己就在运营一个？填写${form}，我核对后收录进正文。只贴个人邀请码的不收。`,
+      ? `> 自己在运营福利站，或者发现了别人做的好站？直接${choose}——**站长收录申请**和**个人推荐好站点（可附个人邀请链接 / 邀请码）**都支持，Issue 对所有访客公开，核对靠谱后会收录进正文。` +
+        `也**推荐**顺手到[论坛](${forumUrl}t/listing)发介绍帖或收集实测反馈（当前非强制，不作为提交门槛）。`
+      : `> 自己在运营福利站，或者发现了别人做的好站？直接${choose}——**站长收录申请**和**个人推荐好站点（可附个人邀请链接 / 邀请码）**都支持，Issue 对所有访客公开，核对靠谱后会收录进正文。`,
     '>',
-    `> ${forumUrl ? `**[收录步骤 →](${forumUrl}t/listing)** · ` : ''}${form} · [逛逛 Issue 区](${repoUrl}/issues)`,
+    `> **${choose}**${forumUrl ? ` · [论坛收录说明](${forumUrl}t/listing)` : ''} · [逛逛 Issue 区](${repoUrl}/issues)`,
   ];
 }
 
@@ -530,7 +543,7 @@ function changesBlock({ groups, history, pages }) {
       '',
       '最近几条：',
       '',
-      ...events.map((e) => `- \`${String(e.at ?? '').slice(0, 10)}\` ${icon(e.type)} ${e.text}`),
+      ...events.map((e) => `- \`${escapeMdCode(String(e.at ?? '').slice(0, 10))}\` ${icon(e.type)} ${cleanText(e.text, 400)}`),
       '',
       '完整记录见 [CHANGELOG.md](CHANGELOG.md)。',
     );
@@ -620,15 +633,14 @@ function tailFooter(meta, sites) {
     '',
     ...(meta.forumUrl
       ? [
-          `1. 站长先在[论坛](${meta.forumUrl}t/listing)完成站长认证，再到「站长专区」发介绍帖；不是站长的，在「免费福利」板块推荐`,
-          '2. 请真正用过的人在帖子下回复实测结果：什么时候测的、用的什么模型、扣费准不准。至少要 3 位已验证会员',
-          `3. 把帖子链接填进[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文，论坛同时开通它的评价页`,
+          `1. 直接[提交 Issue](${meta.repoUrl}/issues/new/choose)：站长选「**站长收录申请**」，个人发现好站选「**个人推荐好站点**」（支持附带个人邀请链接 / 邀请码）；核对通过后收录进正文，论坛同时开通它的评价页`,
+          `2. **推荐（非强制）**：也欢迎同步到[论坛](${meta.forumUrl}t/listing)发介绍帖（站长可申请认证在「站长专区」介绍，个人可在「免费福利」板块分享）并收集用户实测回复，有助于更快核对，但目前不作为提交门槛`,
         ]
-      : [`填写[收录申请](${meta.repoUrl}/issues/new?template=new-site.yml)，核对通过后收录进正文`]),
+      : [`直接[提交 Issue](${meta.repoUrl}/issues/new/choose)：站长申请收录或个人推荐好站（可附个人邀请链接 / 邀请码）都支持，核对通过后收录进正文`]),
     '',
-    '熟悉代码的也可以在第 3 步直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
+    '熟悉代码的也可以直接提 PR：往 `data/sites.json` 加一条、各份 `data/locales/*.json` 补上译文，`npm test` 通过后提交；README、`docs/`、`data/live.json` 是生成物，别带进 PR（CI 每 6 小时重写一次，带上必冲突），合并后会自动生成',
     '',
-    `收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测${meta.forumUrl ? '、有 3 位以上会员实测' : ''}。收录不收费，也不能花钱插队。`,
+    `收录标准：**能免费拿到额度**、注册流程不套娃、站点公开接口可探测${meta.forumUrl ? '（推荐附带论坛实测反馈，非强制）' : ''}。收录不收费，也不能花钱插队。`,
     '',
     `已收录的站长，欢迎把这枚徽章挂在站点公告或页脚，让更多人找到这份清单：[![已收录于 ${meta.title}](${badge.img})](${badge.pages})`,
     '',

@@ -5,10 +5,10 @@
 <p align="center">Pasarelas comunitarias, créditos de API gratuitos y planes económicos para Claude Code, Codex y otras herramientas de programación con IA.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sitios-20%20sitios-blue" alt="Sitios">
-  <img src="https://img.shields.io/badge/En%20l%C3%ADnea-20%2F20-brightgreen" alt="En línea">
+  <img src="https://img.shields.io/badge/Sitios-21%20sitios-blue" alt="Sitios">
+  <img src="https://img.shields.io/badge/En%20l%C3%ADnea-21%2F21-brightgreen" alt="En línea">
   <img src="https://img.shields.io/badge/M%C3%A1x.%20d%C3%ADa%201-Hasta%20%241000-success" alt="Máx. día 1">
-  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--24%2006.09%20UTC-informational" alt="Instantánea actualizada">
+  <img src="https://img.shields.io/badge/Instant%C3%A1nea%20actualizada-2026--12--25%2006.04%20UTC-informational" alt="Instantánea actualizada">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Registro</b></a> ·
   <a href="https://docode.cc/register?aff=suPH"><b>DoCode Registro</b></a> ·
   <a href="https://redapi.vip/register"><b>Redapi Registro</b></a> ·
+  <a href="https://free.pirten.com/"><b>Pirten 开发者计划 Registro</b></a> ·
   <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX Registro</b></a> ·
   <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI Registro</b></a> ·
   <a href="https://sub.omniai.cc/register"><b>OmniAI Registro</b></a> ·
@@ -52,11 +53,11 @@
 > - 📺 **Canal de Bilibili y novedades**: [Canal del creador (做题好恶心)](https://space.bilibili.com/430355212) · [Video de demostración en vivo](https://www.bilibili.com/video/BV152kZzLEPM/)
 
 > [!TIP]
-> **📣 ¿Tienes un servicio? El foro es tu espacio de promoción gratuito**
+> **📣 Comparte un servicio — Issues y el foro están abiertos a operadores y usuarios**
 >
-> Verifícate como operador en el foro y presenta tu servicio en «Operadores». Cuando al menos 3 miembros verificados hayan publicado allí resultados de pruebas reales, envía el enlace del tema con el formulario de inclusión y lo revisaré para el directorio. ¿Conoces un buen servicio de otra persona? Recomiéndalo en «Ventajas gratis». No se aceptan publicaciones que solo compartan un código de referido personal.
+> ¿Administras un servicio o encontraste uno útil? Abre un Issue directamente: aceptamos tanto solicitudes de operadores como recomendaciones personales (con tu enlace o código de referido). Publicar una presentación o pruebas en el foro es recomendable para agilizar la revisión, pero no obligatorio.
 >
-> **[Cómo aparecer en el directorio](https://ai.6659993.xyz/t/listing)** · [Formulario de inclusión](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml) · [Explorar Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
+> **[Enviar / Recomendar](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose)** · [Guía en el foro](https://ai.6659993.xyz/t/listing) · [Explorar Issues](https://github.com/wangpanying/ai-coding-welfare/issues)
 
 ---
 
@@ -66,20 +67,21 @@ Guía traducida de los servicios listados. Los importes, IDs de modelos, precios
 
 | Sitio | Estado | Valoración | Créditos del primer día / plan | Desglose de créditos | Créditos diarios | Protocolo | Modelos | Registro | Código de invitación | Observaciones |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🟢 Accesible | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unidades internas (no USD)** | Registro 0.5 unidades internas (no USD) + Primer check-in 0.5 unidades internas (no USD) | 0.5 unidades internas (no USD)/día · Check-in diario | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Imagen** | [Abrir servicio / registrarse →](https://api.wuxiankeneng.top/register) | — | Usa el enlace de referido completo (conserva aff=); solo verificación con correo @qq.com, relación de recarga 1:1 en RMB y multiplicador de texto predeterminado de 0,12x con facturación por acierto de caché |
+| **无限可能 API** | 🟢 Accesible | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 unidades internas (no USD)** | Registro 0.5 unidades internas (no USD) + Primer check-in 0.5 unidades internas (no USD) | 0.5 unidades internas (no USD)/día · Check-in diario | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Imagen** | [Abrir servicio / registrarse →](https://api.wuxiankeneng.top/register) | — | Usa el enlace de referido completo (conserva aff=); solo verificación con correo @qq.com, relación de recarga 1:1 en RMB y multiplicador de texto predeterminado de 0,12x con facturación por acierto de caché |
 | **OpenDesign Router** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-opendesign-router) | **No especificado públicamente** | — | Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 y 100+ modelos** | [Abrir servicio / registrarse →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | Incluido en el enlace | Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard. |
 | **DoCode** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-docode) | **300 unidades internas (no USD)** | Registro 50 unidades internas (no USD) + Bono por referido 250 unidades internas (no USD) | Sorteo gratuito + cupones de descuento para recarga | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://docode.cc/register?aff=suPH) | `suPH` | Únete al grupo de QQ para desbloquear muchas más ventajas |
 | **Redapi** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-redapi) | **50 unidades internas (no USD) + 0.5 unidades internas (no USD) saldo general** | Reclamar tras unirte a QQ y vincular tu cuenta 50 unidades internas (no USD) + 0.5 unidades internas (no USD) saldo general | Haz check-in con /签到 en el grupo de QQ; las recompensas y condiciones siguen las reglas del grupo | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modelos chinos** | [Abrir servicio / registrarse →](https://redapi.vip/register) | — | Grupo de QQ 894796942: envía “/绑定” más tu correo de registro para reclamar; un reclamo por cuenta del sitio y por cuenta de QQ |
+| **Pirten 开发者计划** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-pirten) | **No especificado públicamente** | — | Cuota ilimitada por defecto (concurrencia dinámica de 2 a 32 según tasa de aprobación; sin check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Abrir servicio / registrarse →](https://free.pirten.com/) | — | Usa https://free.pirten.com/ (conserva ref=); solo @qq.com, mayores de 18 y consentimiento escrito de licencia de datos (OVH FR/US); solo texto, solo proyectos personales no sensibles, 2–32 de concurrencia |
 | **12ZX** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-12zx) | **≈100 unidades internas (no USD)** | Primer check-in ≈100 unidades internas (no USD) | ≈100 unidades internas (no USD)/día · Check-in diario | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Abrir servicio / registrarse →](https://www.12zx.net/auth?mode=register&via=main) | Incluido en el enlace | Regístrate en https://www.12zx.net/auth?mode=register&amp;via=main (conserva ref=) e inicia sesión en https://api.12zx.net vía OIDC del sitio principal; solo OpenAI /v1/responses (/v1/messages y /v1/chat/completions desactivados); uso exclusivo para programación, recopilación de datos por defecto y caducidad de 24 h tras el canje |
 | **ChatflowsAI** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-chatflowsai) | **50 unidades internas (no USD)** | Primer check-in 50 unidades internas (no USD) | 50 unidades internas (no USD)/día · Check-in diario | Ver en el panel | **GPT-6.2 serie** | [Abrir servicio / registrarse →](https://ai.chatflowsai.com/register) | — | Consigue el código de invitación uniéndote al grupo de Telegram https://t.me/+FSgo-MTBEN5hNGY0 y escribiendo por mensaje directo al bot; el aff de esta página solo vincula al referente. Pide al bot por mensaje directo el crédito de bienvenida y los check-ins por hora (3 unidades/hora, 24 veces/día; sin spam en el grupo); la consola también da 50 unidades internas diarias desde las 12:00 hora de Pekín |
 | **OmniAI** | 🟢 Accesible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **No especificado públicamente** | — | No especificado públicamente | Ver en el panel | **GPT-6 serie** | [Abrir servicio / registrarse →](https://sub.omniai.cc/register) | — | Código de invitación en @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); regístrate desde el enlace de esta página para recibir 800 unidades internas tras la primera llamada válida y 1000 más al llegar a 500 de consumo válido |
-| **星驰管家** | 🟢 Accesible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Regístrate mediante este enlace de referido $1000 | No especificado públicamente | Ver en el bot de Telegram | **GPT6a** | [Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) | Incluido en el enlace | Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro |
-| **贾维斯** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Primer check-in ≈$300 | ≈$300/día · Check-in diario | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Abrir servicio / registrarse →](https://jarvisai.to/register) | — | Regístrate con el enlace de referido completo, conserva aff=, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-keyruo) | **200 puntos** | Código de canje del grupo de Telegram 100 puntos + Primer check-in 100 puntos | 100 puntos/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换” |
+| **星驰管家** | 🟢 Accesible | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Regístrate mediante este enlace de referido $1000 | No especificado públicamente | Ver en el bot de Telegram | **GPT6a** | [Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) | Incluido en el enlace | Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro |
+| **贾维斯** | 🟢 Accesible | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Primer check-in ≈$300 | ≈$300/día · Check-in diario | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Abrir servicio / registrarse →](https://jarvisai.to/register) | — | Regístrate con el enlace de referido completo, conserva aff=, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1 |
+| **KEY RUO** | 🟢 Accesible | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 puntos** | Código de canje del grupo de Telegram 100 puntos + Primer check-in 100 puntos | 100 puntos/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换” |
 | **OpenMinds** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-openminds) | **200 unidades internas (no USD)** | Cupo diario (se reinicia; no acumulable) 200 unidades internas (no USD) | 200 unidades internas (no USD)/día · Cupo diario (se reinicia; no acumulable) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Abrir servicio / registrarse →](https://openminds.one/register) | — | Se reinicia a las 00:00 hora de Pekín: “每日领取” completa tu saldo hasta la cuota del día (al menos 200 unidades internas, no acumulable); códigos de bonificación a las 16:00 y 20:00 en https://t.me/openminds_one |
-| **AgentRouter** | 🟢 Accesible | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registro $100 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | 4 públicos | [Abrir servicio / registrarse →](https://agentrouter.org/register?aff=NVN4) | Incluido en el enlace | El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad |
+| **AgentRouter** | 🟢 Accesible | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registro $100 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | 4 públicos | [Abrir servicio / registrarse →](https://agentrouter.org/register?aff=NVN4) | Incluido en el enlace | El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad |
 | **Mirasim** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Completar Get started $5 | No especificado públicamente | Cliente Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek etc.** | [Abrir servicio / registrarse →](https://mirasim.ai/) | — | Los niveles de referidos suman hasta 300 créditos, unos US$3.000 de uso de GPT con la tarifa temporal de 10× tokens en GPT-6.2 |
-| **AnyRouter** | 🟢 Accesible | [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registro $75 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://anyrouter.top/register?aff=LEGK) | Incluido en el enlace | El registro requiere una cuenta de LinuxDO de nivel 2 |
+| **AnyRouter** | 🟢 Accesible | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registro $75 + Bono por referido $50 + Primer check-in $25 | $25/día · Check-in diario | Anthropic + OpenAI | Ver en el panel | [Abrir servicio / registrarse →](https://anyrouter.top/register?aff=LEGK) | Incluido en el enlace | El registro requiere una cuenta de LinuxDO de nivel 2 |
 | **Happy Code** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-happycode) | **$100** | Registro $100 | No especificado públicamente | Ver en el panel | Ver en el panel | [Abrir servicio / registrarse →](https://happycodeai.com/register) | — | Únete al grupo de QQ 367746547 y pide al administrador del grupo el paquete de prueba para nuevos usuarios |
 | **Prime Relay** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Registro $20 | Check-in diario disponible | OpenAI | **Claude / GPT etc.** | [Abrir servicio / registrarse →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | Incluido en el enlace | Es obligatorio unirse al grupo de QQ 239561070 |
 | **Codex Relay** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Registro $10 | No especificado públicamente | Ver en el panel | Ver en el panel | [Abrir servicio / registrarse →](https://codex-relay.codes/register?aff=UjvP) | Incluido en el enlace | — |
@@ -87,7 +89,7 @@ Guía traducida de los servicios listados. Los importes, IDs de modelos, precios
 | **万家灯火** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 unidades internas (no USD) + ¥2 saldo general de prueba** | Reclamar tras unirte a QQ y vincular tu cuenta 50 unidades internas (no USD) + ¥2 saldo general de prueba | Tras recargar CNY 10: CNY 0,1–1 aleatorios en saldo general por check-in diario | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / modelos chinos** | [Abrir servicio / registrarse →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Incluido en el enlace | Únete al grupo de QQ 1064350952 y vincula QQ para reclamar; 50 unidades cubren solo el grupo GPT designado durante un mes, mientras que los créditos de prueba/check-in son saldo general |
 | **Claude Agent** | 🟢 Accesible | [Escribir reseña](https://ai.6659993.xyz/t/site-claudeagent) | **No especificado públicamente** | — | Sin check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Abrir servicio / registrarse →](https://claudeagent.com.cn/sign-up) | — | Un usuario informa buena calidad de respuesta en el relay de pago por uso de Claude. |
 
-> **Instantánea actualizada:** `2026-12-24 06:09 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
+> **Instantánea actualizada:** `2026-12-25 06:04 UTC` · Crédito del primer día = registro + referido + primer check-in (o un cupo diario). Son saldos independientes en cada servicio, no dinero en efectivo. Los puntos, las unidades internas, los planes de pago, los servicios archivados y los registros cerrados quedan excluidos del total en USD. Las condiciones y los importes reales pueden variar.
 >
 > “Valoración de usuarios” proviene de [Foro Tokenhub FREE](https://ai.6659993.xyz/ratings), cuenta solo miembros verificados y se actualiza con esta página. Los operadores no pueden valorar su propio servicio ni pagar para cambiar la nota.
 >
@@ -125,18 +127,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 <a href="https://api.wuxiankeneng.top/register"><img src="https://img.shields.io/badge/Registrarse-%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%20API-brightgreen?style=for-the-badge" alt="Registrarse 无限可能 API"></a>
 
-[Abrir servicio / registrarse →](https://api.wuxiankeneng.top/register) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/wuxiankeneng/) · [⭐ 5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-wuxiankeneng)
+[Abrir servicio / registrarse →](https://api.wuxiankeneng.top/register) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/wuxiankeneng/) · [⭐ 5 (3) · Reseñas y debate →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
 
 - **Créditos del primer día / plan**: 1 unidades internas (no USD)
-- **Valoración**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-wuxiankeneng)
+- **Valoración**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Registro**: 0.5 unidades internas (no USD)
 - **Créditos diarios**: 0.5 unidades internas (no USD)/día · Check-in diario
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.27
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 683 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 477 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Usa el enlace de referido completo (conserva aff=); solo verificación con correo @qq.com, relación de recarga 1:1 en RMB y multiplicador de texto predeterminado de 0,12x con facturación por acierto de caché
 
 
@@ -186,7 +188,7 @@ La API Responses requiere streaming activado; configura Base URL = `https://api.
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://api.wuxiankeneng.top/v1/responses \
+curl -s "https://api.wuxiankeneng.top/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -219,8 +221,8 @@ No especificado públicamente
 - **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Créditos diarios**: Los planes Go se renuevan en ventanas móviles de 5h/7d; DeepSeek V4.1 Flash de pago por uso tiene un 80 % de descuento.
 - **Estado**: Accesible
-- **Latencia API**: 446 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 401 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Creado por el equipo de OpenDesign (más de 100K estrellas); tarjeta de reinicio de regalo en el primer pedido de pago, configuración en un clic con CC Switch y pago con Alipay o Visa/Mastercard.
 
 
@@ -240,9 +242,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://amr-link.open-design.ai
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://amr-link.open-design.ai"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -288,7 +290,7 @@ Configura Base URL = `https://amr-link.open-design.ai/v1` y API Key = la clave c
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://amr-link.open-design.ai/v1/chat/completions \
+curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"deepseek-v4.1-flash","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -325,8 +327,8 @@ No especificado públicamente
 - **Créditos diarios**: Sorteo gratuito + cupones de descuento para recarga
 - **Estado**: Accesible
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 721 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2636 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Únete al grupo de QQ para desbloquear muchas más ventajas
 
 
@@ -348,9 +350,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://docode.cc
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://docode.cc"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -396,7 +398,7 @@ Configura Base URL = `https://docode.cc/v1` y API Key = la clave creada en tu pa
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://docode.cc/v1/chat/completions \
+curl -s "https://docode.cc/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -433,8 +435,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.1
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 689 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2600 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Grupo de QQ 894796942: envía “/绑定” más tu correo de registro para reclamar; un reclamo por cuenta del sitio y por cuenta de QQ
 
 
@@ -454,9 +456,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://redapi.vip
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://redapi.vip"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -502,7 +504,7 @@ Configura Base URL = `https://redapi.vip/v1` y API Key = la clave creada en tu p
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://redapi.vip/v1/chat/completions \
+curl -s "https://redapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -522,6 +524,112 @@ No especificado públicamente
 
 ---
 
+### 🟢 Pirten 开发者计划
+
+> Programa comercial de colaboración de datos de programación (no es un relay benéfico) que ofrece gpt-6.3-astra gratis e ilimitado por defecto vía Anthropic Messages y OpenAI Responses (HTTP y WebSocket); solo registro con @qq.com y requiere firmar acuerdo de licencia de datos.
+
+<a href="https://free.pirten.com/"><img src="https://img.shields.io/badge/Registrarse-Pirten%20%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E5%88%92-brightgreen?style=for-the-badge" alt="Registrarse Pirten 开发者计划"></a>
+
+[Abrir servicio / registrarse →](https://free.pirten.com/) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/pirten/) · [Escribir reseña →](https://ai.6659993.xyz/t/site-pirten)
+
+
+- **Créditos del primer día / plan**: No especificado públicamente
+- **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-pirten)
+- **Créditos diarios**: Cuota ilimitada por defecto (concurrencia dinámica de 2 a 32 según tasa de aprobación; sin check-in).
+- **Estado**: Accesible
+- **Métodos de acceso**: Correo / Contraseña
+- **Latencia API**: 2962 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
+- **Observaciones**: Usa https://free.pirten.com/ (conserva ref=); solo @qq.com, mayores de 18 y consentimiento escrito de licencia de datos (OVH FR/US); solo texto, solo proyectos personales no sensibles, 2–32 de concurrencia
+
+
+#### Requisitos de registro
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. Abre el enlace completo de invitación https://free.pirten.com/ y conserva ref= (no requiere código manual). Solo se aceptan correos @qq.com con verificación por correo y Cloudflare Turnstile; no hay OAuth de terceros. Tras iniciar sesión, completa el acuerdo en /contribute (verificación de 18+ años, cuatro casillas y escribir manualmente la declaración de consentimiento sin pegar) para generar automáticamente tu API Key.
+
+#### Recompensas, límites y avisos importantes
+
+Definido explícitamente como un acuerdo comercial y no como un servicio benéfico: a cambio de acceso gratuito e ilimitado a gpt-6.3-astra (sin recargas), las conversaciones de programación anonimizadas se usan para entrenamiento, evaluación y licenciamiento de pago a terceros (sin compensación monetaria ni reparto de ingresos; el consentimiento puede revocarse). Los datos se almacenan en OVH Francia y OVH-US Virginia. Nunca envíes código de empresa, datos de clientes, secretos ni información privada; úsalo solo para proyectos personales no sensibles en un contenedor o directorio aislado. Compatible con OpenAI/Codex Responses en https://free.pirten.com/v1 (HTTP y WebSocket; /v1/chat/completions desactivado por defecto) y Anthropic Messages en https://free.pirten.com con clientes como Codex CLI, Claude Code, OpenCode y Cline. Solo acepta texto plano (rechaza imágenes, audio y archivos adjuntos). La concurrencia escala automáticamente de 2 hasta 32 según la tasa de aprobación (5 sesiones evaluadas con ≥80% suben a 4; límite de 100 llamadas por sesión). Las invitaciones otorgan +¥2 en saldo canjeable por tarjetas JD (requiere 10 sesiones multiturno por invitado, revisión manual, no retirable) y no se cuentan en totales USD. Verificado el 2026-12-25 en los ajustes públicos y endpoints /v1; las reglas de cuota ilimitada y evaluación provienen del aviso oficial e Issue #267.
+
+#### Configuración del cliente
+
+Crea una clave API en el panel del servicio y usa únicamente un modelo disponible para tu cuenta. Las URL base de Anthropic no incluyen /v1; las compatibles con OpenAI normalmente sí. Disponer de un endpoint de protocolo no garantiza acceso a todos los modelos ni clientes.
+
+<details open><summary><b>Claude Code (compatible con Anthropic, Base URL sin /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://free.pirten.com"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://free.pirten.com"
+$env:ANTHROPIC_AUTH_TOKEN = "TU_API_KEY"
+$env:ANTHROPIC_MODEL = "<consulta el ID del modelo en tu panel>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI Responses, añadir a ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "gpt-6.3-astra"
+model_provider = "pirten"
+
+[model_providers.pirten]
+name = "Pirten 开发者计划"
+base_url = "https://free.pirten.com/v1"
+env_key = "PIRTEN_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+```
+
+</details>
+
+<details><summary><b>OpenAI Responses SDK / Codex y clientes compatibles</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="TU_API_KEY", base_url="https://free.pirten.com/v1")
+resp = client.responses.create(model="gpt-6.3-astra", input="ping", stream=True)
+for event in resp:
+    print(event)
+```
+
+La API Responses requiere streaming activado; configura Base URL = `https://free.pirten.com/v1` y usa la API key de tu panel.
+
+</details>
+
+<details><summary><b>Prueba de conectividad</b></summary>
+
+```bash
+curl -s "https://free.pirten.com/v1/responses" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://free.pirten.com`
+- OpenAI Base URL: `https://free.pirten.com/v1`
+- [Documentación del proveedor (puede estar en chino)](https://free.pirten.com/contribute)
+
+#### Instantánea pública de modelos
+
+Solo se muestran los modelos devueltos por la instantánea pública; la falta de datos no implica que no haya modelos. Confirma los precios actuales, los grupos de tu cuenta y la disponibilidad en el panel. Los precios por solicitud no son precios por token.
+
+No especificado públicamente
+
+[Notas completas de la fuente (chino)](https://wangpanying.github.io/ai-coding-welfare/sites/pirten/)
+
+---
+
 ### 🟢 12ZX
 
 > Relay comunitario exclusivo para programación compatible con OpenAI Responses (GPT-6.3-Astra / 6.2 / 6.1): unas 300 unidades internas por registro con referido más puntos de check-in diario en el sitio principal canjeados 1:10 por tokens de IA (unas 100–1.000 unidades internas/día; mínimo conservador de 400 unidades internas el primer día).
@@ -535,8 +643,8 @@ No especificado públicamente
 - **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-12zx)
 - **Créditos diarios**: ≈100 unidades internas (no USD)/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 735 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2765 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Regístrate en https://www.12zx.net/auth?mode=register&via=main (conserva ref=) e inicia sesión en https://api.12zx.net vía OIDC del sitio principal; solo OpenAI /v1/responses (/v1/messages y /v1/chat/completions desactivados); uso exclusivo para programación, recopilación de datos por defecto y caducidad de 24 h tras el canje
 
 
@@ -586,7 +694,7 @@ La API Responses requiere streaming activado; configura Base URL = `https://api.
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://api.12zx.net/v1/responses \
+curl -s "https://api.12zx.net/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.3-astra","input":"ping","stream":true}'
 ```
@@ -621,8 +729,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 850 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2699 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Consigue el código de invitación uniéndote al grupo de Telegram https://t.me/+FSgo-MTBEN5hNGY0 y escribiendo por mensaje directo al bot; el aff de esta página solo vincula al referente. Pide al bot por mensaje directo el crédito de bienvenida y los check-ins por hora (3 unidades/hora, 24 veces/día; sin spam en el grupo); la consola también da 50 unidades internas diarias desde las 12:00 hora de Pekín
 
 
@@ -667,8 +775,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.18-upstreamhdr-keylimit
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 848 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2746 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Código de invitación en @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); regístrate desde el enlace de esta página para recibir 800 unidades internas tras la primera llamada válida y 1000 más al llegar a 500 de consumo válido
 
 
@@ -704,16 +812,16 @@ No especificado públicamente
 
 <a href="https://t.me/xingchi66bot?start=inv_8111640723"><img src="https://img.shields.io/badge/Registrarse-%E6%98%9F%E9%A9%B0%E7%AE%A1%E5%AE%B6-brightgreen?style=for-the-badge" alt="Registrarse 星驰管家"></a>
 
-[Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 5 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
+[Abrir servicio / registrarse →](https://t.me/xingchi66bot?start=inv_8111640723) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/xingchi/) · [⭐ 3.7 (6) · Reseñas y debate →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Créditos del primer día / plan**: $1000
-- **Valoración**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-xingchi)
+- **Valoración**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
 - **Regístrate mediante este enlace de referido**: $1000
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 1233 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 3174 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Multiplicador 0.25, GPT6a y créditos generosos; usa este enlace de referido para obtener la recompensa de registro
 
 
@@ -748,17 +856,17 @@ No especificado públicamente
 
 <a href="https://jarvisai.to/register"><img src="https://img.shields.io/badge/Registrarse-%E8%B4%BE%E7%BB%B4%E6%96%AF-brightgreen?style=for-the-badge" alt="Registrarse 贾维斯"></a>
 
-[Abrir servicio / registrarse →](https://jarvisai.to/register) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/jarvis/) · [Escribir reseña →](https://ai.6659993.xyz/t/site-jarvis)
+[Abrir servicio / registrarse →](https://jarvisai.to/register) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/jarvis/) · [⭐ 2 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-jarvis)
 
 
 - **Créditos del primer día / plan**: ≈$300
-- **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-jarvis)
+- **Valoración**: [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis)
 - **Créditos diarios**: ≈$300/día · Check-in diario
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 999 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2870 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Regístrate con el enlace de referido completo, conserva aff=, haz check-in primero y usa el endpoint OpenAI Responses en https://jarvisai.to/v1
 
 
@@ -808,7 +916,7 @@ La API Responses requiere streaming activado; configura Base URL = `https://jarv
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://jarvisai.to/v1/responses \
+curl -s "https://jarvisai.to/v1/responses" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6.1-sol","input":"ping","stream":true}'
 ```
@@ -836,18 +944,18 @@ No especificado públicamente
 
 <a href="https://t.me/+D78ZY7g6x4MzNDBh"><img src="https://img.shields.io/badge/Registrarse-KEY%20RUO-brightgreen?style=for-the-badge" alt="Registrarse KEY RUO"></a>
 
-[Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/keyruo/) · [Escribir reseña →](https://ai.6659993.xyz/t/site-keyruo)
+[Abrir servicio / registrarse →](https://t.me/+D78ZY7g6x4MzNDBh) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/keyruo/) · [⭐ 3 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-keyruo)
 
 
 - **Créditos del primer día / plan**: 200 puntos
-- **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-keyruo)
+- **Valoración**: [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo)
 - **Código de canje del grupo de Telegram**: 100 puntos
 - **Créditos diarios**: 100 puntos/día · Check-in diario
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.30
 - **Métodos de acceso**: LinuxDO / Correo / Contraseña
-- **Latencia API**: 1061 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2881 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Únete al grupo de Telegram “keyruo公益” desde el enlace de esta página y escribe por mensaje directo al bot para obtener un código de 100 puntos; luego regístrate en https://www.keyruo.com (o entra con LINUX DO) y canjéalo en la página “兑换”
 
 
@@ -867,9 +975,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://api.keyruo.com
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://api.keyruo.com"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -915,7 +1023,7 @@ Configura Base URL = `https://api.keyruo.com/v1` y API Key = la clave creada en 
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://api.keyruo.com/v1/chat/completions \
+curl -s "https://api.keyruo.com/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -952,8 +1060,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.2.29
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 1017 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 2898 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Se reinicia a las 00:00 hora de Pekín: “每日领取” completa tu saldo hasta la cuota del día (al menos 200 unidades internas, no acumulable); códigos de bonificación a las 16:00 y 20:00 en https://t.me/openminds_one
 
 
@@ -987,12 +1095,12 @@ No especificado públicamente
 
 <a href="https://agentrouter.org/register?aff=NVN4"><img src="https://img.shields.io/badge/Registrarse-AgentRouter-brightgreen?style=for-the-badge" alt="Registrarse AgentRouter"></a>
 
-[Abrir servicio / registrarse →](https://agentrouter.org/register?aff=NVN4) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/agentrouter/) · [⭐ 4 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-agentrouter)
+[Abrir servicio / registrarse →](https://agentrouter.org/register?aff=NVN4) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/agentrouter/) · [⭐ 4.5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-agentrouter)
 
 > Datos en caché: el último sondeo no obtuvo una instantánea reciente. Última instantánea correcta: 2026-09-23 14:55 UTC.
 
 - **Créditos del primer día / plan**: $175
-- **Valoración**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-agentrouter)
+- **Valoración**: [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter)
 - **Registro**: $100
 - **Bono por referido**: $50
 - **Créditos diarios**: $25/día · Check-in diario
@@ -1000,7 +1108,7 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: init-20260918-cbda758f
 - **Métodos de acceso**: GitHub / LinuxDO
-- **Latencia API**: 254 ms
+- **Latencia API**: 237 ms
 - **Instantánea actualizada**: 2026-09-23 14:55 UTC
 - **Observaciones**: El registro requiere una cuenta de GitHub con al menos 1 año de antigüedad
 
@@ -1021,9 +1129,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://agentrouter.org
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=claude-opus-5
+export ANTHROPIC_BASE_URL="https://agentrouter.org"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="claude-opus-5"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1069,7 +1177,7 @@ Configura Base URL = `https://agentrouter.org/v1` y API Key = la clave creada en
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://agentrouter.org/v1/chat/completions \
+curl -s "https://agentrouter.org/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"gpt-6-astra","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1112,8 +1220,8 @@ Solo se muestran los modelos devueltos por la instantánea pública; la falta de
 - **Completar Get started**: $5
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 5040 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 4922 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Los niveles de referidos suman hasta 300 créditos, unos US$3.000 de uso de GPT con la tarifa temporal de 10× tokens en GPT-6.2
 
 
@@ -1148,17 +1256,17 @@ No especificado públicamente
 
 <a href="https://anyrouter.top/register?aff=LEGK"><img src="https://img.shields.io/badge/Registrarse-AnyRouter-brightgreen?style=for-the-badge" alt="Registrarse AnyRouter"></a>
 
-[Abrir servicio / registrarse →](https://anyrouter.top/register?aff=LEGK) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/anyrouter/) · [⭐ 5 (1) · Reseñas y debate →](https://ai.6659993.xyz/t/site-anyrouter)
+[Abrir servicio / registrarse →](https://anyrouter.top/register?aff=LEGK) · [Detalles](https://wangpanying.github.io/ai-coding-welfare/es/sites/anyrouter/) · [⭐ 5 (2) · Reseñas y debate →](https://ai.6659993.xyz/t/site-anyrouter)
 
 
 - **Créditos del primer día / plan**: $150
-- **Valoración**: [⭐ 5 (1)](https://ai.6659993.xyz/t/site-anyrouter)
+- **Valoración**: [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter)
 - **Registro**: $75
 - **Bono por referido**: $50
 - **Créditos diarios**: $25/día · Check-in diario
 - **Estado**: Accesible
-- **Latencia API**: 160 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 143 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: El registro requiere una cuenta de LinuxDO de nivel 2
 
 
@@ -1178,9 +1286,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://anyrouter.top
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://anyrouter.top"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1226,7 +1334,7 @@ Configura Base URL = `https://anyrouter.top/v1` y API Key = la clave creada en t
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://anyrouter.top/v1/chat/completions \
+curl -s "https://anyrouter.top/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1264,8 +1372,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 0.0.160
 - **Métodos de acceso**: OIDC (NodeLoc) / Correo / Contraseña
-- **Latencia API**: 3758 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 4411 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Únete al grupo de QQ 367746547 y pide al administrador del grupo el paquete de prueba para nuevos usuarios
 
 
@@ -1307,8 +1415,8 @@ No especificado públicamente
 - **Registro**: $20
 - **Créditos diarios**: Check-in diario disponible
 - **Estado**: Accesible
-- **Latencia API**: 3813 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 4485 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Es obligatorio unirse al grupo de QQ 239561070
 
 
@@ -1356,7 +1464,7 @@ Configura Base URL = `https://primerelay.online/v1` y API Key = la clave creada 
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://primerelay.online/v1/chat/completions \
+curl -s "https://primerelay.online/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1389,8 +1497,8 @@ No especificado públicamente
 - **Registro**: $10
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 4363 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 5004 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 
 
 #### Requisitos de registro
@@ -1430,8 +1538,8 @@ No especificado públicamente
 - **Valoración**: [Escribir reseña](https://ai.6659993.xyz/t/site-matrix)
 - **Créditos diarios**: No especificado públicamente
 - **Estado**: Accesible
-- **Latencia API**: 5064 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 5320 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 
 
 #### Requisitos de registro
@@ -1475,8 +1583,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: 2.32.1
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 4555 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 4803 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Únete al grupo de QQ 1064350952 y vincula QQ para reclamar; 50 unidades cubren solo el grupo GPT designado durante un mes, mientras que los créditos de prueba/check-in son saldo general
 
 
@@ -1496,9 +1604,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://wjapi.vip
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://wjapi.vip"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1544,7 +1652,7 @@ Configura Base URL = `https://wjapi.vip/v1` y API Key = la clave creada en tu pa
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://wjapi.vip/v1/chat/completions \
+curl -s "https://wjapi.vip/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1579,8 +1687,8 @@ No especificado públicamente
 - **Estado**: Accesible
 - **Versión del panel**: v1.0.0-rc.21-rentals-v94-20261224
 - **Métodos de acceso**: Correo / Contraseña
-- **Latencia API**: 4816 ms
-- **Instantánea actualizada**: 2026-12-24 06:09 UTC
+- **Latencia API**: 4823 ms
+- **Instantánea actualizada**: 2026-12-25 06:04 UTC
 - **Observaciones**: Un usuario informa buena calidad de respuesta en el relay de pago por uso de Claude.
 
 
@@ -1600,9 +1708,9 @@ Crea una clave API en el panel del servicio y usa únicamente un modelo disponib
 
 ```bash
 # macOS / Linux
-export ANTHROPIC_BASE_URL=https://claudeagent.com.cn
-export ANTHROPIC_AUTH_TOKEN=TU_API_KEY
-export ANTHROPIC_MODEL=<consulta el ID del modelo en tu panel>
+export ANTHROPIC_BASE_URL="https://claudeagent.com.cn"
+export ANTHROPIC_AUTH_TOKEN="TU_API_KEY"
+export ANTHROPIC_MODEL="<consulta el ID del modelo en tu panel>"
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1648,7 +1756,7 @@ Configura Base URL = `https://claudeagent.com.cn/v1` y API Key = la clave creada
 <details><summary><b>Prueba de conectividad</b></summary>
 
 ```bash
-curl -s https://claudeagent.com.cn/v1/chat/completions \
+curl -s "https://claudeagent.com.cn/v1/chat/completions" \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<consulta el ID del modelo en tu panel>","messages":[{"role":"user","content":"ping"}]}'
 ```
@@ -1691,7 +1799,7 @@ Ya no se recomiendan para registrarse ni se incluyen en los totales o sondeos. L
 
 ## 🔔 Recibe avisos cuando cambien los créditos
 
-CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (467 muestras en ≈124.9 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
+CI consulta los endpoints públicos cada 6 horas y compara cada campo con la captura anterior (473 muestras en ≈125.9 días hasta ahora). Cambios de créditos, caídas, recuperaciones y precios se registran automáticamente:
 
 - Haz clic en Watch → Custom → Releases arriba a la derecha en GitHub para recibir correos ante cambios importantes
 - Suscríbete con [Canal Atom (chino)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) en cualquier lector RSS, Feedly o bot de Telegram
@@ -1767,11 +1875,10 @@ Sí. Las variables de entorno tienen prioridad sobre el inicio de sesión de sus
 
 ## 🤝 Enviar un nuevo servicio
 
-1. Los operadores deben verificarse primero en [Foro Tokenhub FREE](https://ai.6659993.xyz/t/listing) y publicar una presentación en “Operators”; otros usuarios pueden recomendar servicios en “Free perks”.
-2. Pide a usuarios reales que respondan con resultados de prueba (fecha, modelos probados, precisión del cobro). Se requieren al menos 3 miembros verificados.
-3. Envía el enlace del tema mediante el [Formulario de inclusión](https://github.com/wangpanying/ai-coding-welfare/issues/new?template=new-site.yml). Tras la revisión se añadirá al directorio y se abrirá su página de reseñas en el foro.
+1. Envía directamente mediante [Enviar / Recomendar](https://github.com/wangpanying/ai-coding-welfare/issues/new/choose): elige la solicitud de operador si gestionas el servicio, o la recomendación personal si descubriste uno bueno (se admiten enlaces y códigos de referido personales). Tras verificarlo, se añade al directorio y abre su página de valoraciones en el foro.
+2. Opcional (recomendado): comparte también una presentación o prueba real en [Foro Tokenhub FREE](https://ai.6659993.xyz/t/listing) («Operators» o «Free perks») para acelerar la revisión; no es requisito previo.
 
-Criterios de inclusión: créditos gratuitos disponibles, registro sencillo y endpoint público comprobable, además de pruebas reales de al menos 3 miembros verificados. La inclusión es gratuita y no se puede pagar por prioridad.
+Criterios de inclusión: créditos gratuitos disponibles, registro sencillo y endpoint público comprobable (se recomienda adjuntar pruebas en el foro, no es obligatorio). La inclusión es gratuita y no se puede pagar por prioridad.
 
 ¿Tu servicio ya está incluido? Añade esta insignia en tu anuncio o pie de página para que más desarrolladores encuentren el directorio: [![Incluido en Directorio de créditos gratuitos para AI Coding](https://img.shields.io/badge/Incluido%20en-Directorio%20de%20cr%C3%A9ditos%20gratuitos%20para%20AI%20Coding-7c5cff)](https://wangpanying.github.io/ai-coding-welfare/es/)
 
