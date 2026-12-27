@@ -5,16 +5,16 @@
 <p align="center">เกตเวย์ชุมชน เครดิต API ฟรี และแพ็กเกจราคาประหยัดสำหรับ Claude Code, Codex และเครื่องมือ AI Coding อื่นๆ</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-21%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-blue" alt="จำนวนเว็บ">
-  <img src="https://img.shields.io/badge/%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%9E%E0%B8%B2%E0%B8%93%E0%B8%B4%E0%B8%8A%E0%B8%A2%E0%B9%8C-11%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-7c5cff" alt="รีเลย์เชิงพาณิชย์">
+  <img src="https://img.shields.io/badge/%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-22%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-blue" alt="จำนวนเว็บ">
+  <img src="https://img.shields.io/badge/%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%9E%E0%B8%B2%E0%B8%93%E0%B8%B4%E0%B8%8A%E0%B8%A2%E0%B9%8C-12%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-7c5cff" alt="รีเลย์เชิงพาณิชย์">
   <img src="https://img.shields.io/badge/%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B8%9F%E0%B8%A3%E0%B8%B5-10%20%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A-10b981" alt="รีเลย์ฟรี">
-  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-17%2F21-orange" alt="ออนไลน์">
+  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-22%2F22-brightgreen" alt="ออนไลน์">
   <img src="https://img.shields.io/badge/%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%A3%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94-%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%20%241000-success" alt="วันแรกสูงสุด">
-  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-2026--12--26%2005.57%20UTC-informational" alt="อัปเดตข้อมูลล่าสุด">
+  <img src="https://img.shields.io/badge/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94-2026--12--27%2005.49%20UTC-informational" alt="อัปเดตข้อมูลล่าสุด">
 </p>
 
 <p align="center">
-  <b>💼 อันดับรีเลย์เชิงพาณิชย์:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API สมัคร</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router สมัคร</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode สมัคร</b></a> · <a href="https://redapi.vip/register"><b>Redapi สมัคร</b></a> · <a href="https://mirasim.ai/"><b>Mirasim สมัคร</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code สมัคร</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay สมัคร</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay สมัคร</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix สมัคร</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 สมัคร</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent สมัคร</b></a><br>
+  <b>💼 อันดับรีเลย์เชิงพาณิชย์:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API สมัคร</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router สมัคร</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode สมัคร</b></a> · <a href="https://redapi.vip/register"><b>Redapi สมัคร</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux สมัคร</b></a> · <a href="https://mirasim.ai/"><b>Mirasim สมัคร</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code สมัคร</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay สมัคร</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay สมัคร</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix สมัคร</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 สมัคร</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent สมัคร</b></a><br>
   <b>🎁 อันดับรีเลย์ฟรีของชุมชน:</b> <a href="https://free.pirten.com/"><b>Pirten 开发者计划 สมัคร</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX สมัคร</b></a> · <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI สมัคร</b></a> · <a href="https://sub.omniai.cc/register"><b>OmniAI สมัคร</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 สมัคร</b></a> · <a href="https://jarvisai.to/register"><b>贾维斯 สมัคร</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO สมัคร</b></a> · <a href="https://openminds.one/register"><b>OpenMinds สมัคร</b></a> · <a href="https://agentrouter.org/register?aff=NVN4"><b>AgentRouter สมัคร</b></a> · <a href="https://anyrouter.top/register?aff=LEGK"><b>AnyRouter สมัคร</b></a>
 </p>
 
@@ -62,40 +62,221 @@
 
 ### 💼 อันดับรีเลย์เชิงพาณิชย์
 
-> **11 เว็บ** · ต้องชำระเงินหรือเติมเงิน (บางเว็บมีเครดิตทดลองหรือเช็กอินจำกัด) จุดเด่นคือความเป็นส่วนตัวดีกว่า เสถียรกว่า ตอบสนองเร็วกว่า และรองรับการทำงานพร้อมกันได้ดี เหมาะกับงานพัฒนาหลักประจำวัน
+> **12 เว็บ** · ต้องชำระเงินหรือเติมเงิน (บางเว็บมีเครดิตทดลองหรือเช็กอินจำกัด) จุดเด่นคือความเป็นส่วนตัวดีกว่า เสถียรกว่า ตอบสนองเร็วกว่า และรองรับการทำงานพร้อมกันได้ดี เหมาะกับงานพัฒนาหลักประจำวัน
 
-| เว็บไซต์ | สถานะ | คะแนนรีวิว | เครดิตวันแรก / แพ็กเกจ | ที่มาเครดิต | เครดิตรายวัน | โปรโตคอล | โมเดล | สมัคร | รหัสเชิญ | หมายเหตุ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🔴 ตรวจสอบไม่สำเร็จ | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 หน่วยของเว็บไซต์ (ไม่ใช่ USD)** | สมัครใหม่ 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + เช็กอินครั้งแรก 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) | 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini สร้างภาพ** | [เปิดบริการ / สมัครสมาชิก →](https://api.wuxiankeneng.top/register) | — | ใช้ลิงก์แนะนำแบบเต็ม (คง aff=); ยืนยันอีเมล @qq.com เท่านั้น อัตราเติมเงินหยวน 1:1 และตัวคูณข้อความเริ่มต้น 0.12x พร้อมคิดราคาตาม cache-hit |
-| **OpenDesign Router** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-opendesign-router) | **ไม่ได้ระบุต่อสาธารณะ** | — | แพ็กเกจ Go รีเฟรชตามรอบ 5h/7d แบบต่อเนื่อง ส่วน DeepSeek V4.1 Flash แบบจ่ายตามการใช้งานลด 80% | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 และอีก 100+ โมเดล** | [เปิดบริการ / สมัครสมาชิก →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | แนบในลิงก์แล้ว | พัฒนาโดยทีม OpenDesign ที่มีมากกว่า 100K ดาว รับการ์ดรีเซ็ตโควตาเมื่อชำระเงินครั้งแรก ตั้งค่าผ่าน CC Switch ได้ในคลิกเดียว รองรับ Alipay และ Visa/Mastercard |
-| **DoCode** | 🔴 ตรวจสอบไม่สำเร็จ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-docode) | **300 หน่วยของเว็บไซต์ (ไม่ใช่ USD)** | สมัครใหม่ 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + โบนัสแนะนำ 250 หน่วยของเว็บไซต์ (ไม่ใช่ USD) | จับรางวัลฟรี + คูปองส่วนลดเติมเงิน | Anthropic + OpenAI | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://docode.cc/register?aff=suPH) | `suPH` | เข้าร่วมกลุ่ม QQ เพื่อปลดล็อกสิทธิพิเศษเพิ่มเติมอีกมากมาย |
-| **Redapi** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-redapi) | **50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) ยอดคงเหลือทั่วไป** | รับสิทธิ์หลังเข้ากลุ่ม QQ และผูกบัญชี 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) ยอดคงเหลือทั่วไป | เช็กอินด้วยคำสั่ง /签到 ในกลุ่ม QQ รางวัลและเงื่อนไขเป็นไปตามกฎของกลุ่ม | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / โมเดลจีน** | [เปิดบริการ / สมัครสมาชิก →](https://redapi.vip/register) | — | กลุ่ม QQ 894796942: ส่ง “/绑定” ตามด้วยอีเมลที่สมัครเพื่อรับสิทธิ์ จำกัด 1 ครั้งต่อบัญชีเว็บและบัญชี QQ |
-| **Mirasim** | 🔴 ตรวจสอบไม่สำเร็จ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-mirasim) | **$5** | ทำขั้นตอน Get started ให้เสร็จ $5 | ไม่ได้ระบุต่อสาธารณะ | ไคลเอนต์ Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek ฯลฯ** | [เปิดบริการ / สมัครสมาชิก →](https://mirasim.ai/) | — | รางวัลแนะนำแบบขั้นบันไดรวมสูงสุด 300 เครดิต เทียบเท่าการใช้งาน GPT ราว US$3,000 ที่อัตราโปรโมชันโทเคน GPT-6.2 10× |
-| **Happy Code** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-happycode) | **$100** | สมัครใหม่ $100 | ไม่ได้ระบุต่อสาธารณะ | ดูในแดชบอร์ด | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://happycodeai.com/register) | — | เข้าร่วมกลุ่ม QQ 367746547 และขอรับแพ็กทดลองผู้ใช้ใหม่จากเจ้าของกลุ่ม |
-| **Prime Relay** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-primerelay) | **$20** | สมัครใหม่ $20 | รองรับการเช็กอินรายวัน | OpenAI | **Claude / GPT ฯลฯ** | [เปิดบริการ / สมัครสมาชิก →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | แนบในลิงก์แล้ว | ต้องเข้าร่วมกลุ่ม QQ 239561070 |
-| **Codex Relay** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | สมัครใหม่ $10 | ไม่ได้ระบุต่อสาธารณะ | ดูในแดชบอร์ด | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://codex-relay.codes/register?aff=UjvP) | แนบในลิงก์แล้ว | — |
-| **Matrix** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-matrix) | **ไม่ได้ระบุต่อสาธารณะ** | — | ไม่ได้ระบุต่อสาธารณะ | รองรับ OpenAI | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | แนบในลิงก์แล้ว | — |
-| **万家灯火** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป** | รับสิทธิ์หลังเข้ากลุ่ม QQ และผูกบัญชี 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป | หลังเติมเงิน CNY 10: สุ่มรับ CNY 0.1–1 เข้าบัญชีทั่วไปต่อการเช็กอินรายวัน | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / โมเดลจีน** | [เปิดบริการ / สมัครสมาชิก →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | แนบในลิงก์แล้ว | เข้ากลุ่ม QQ 1064350952 และผูก QQ เพื่อรับสิทธิ์; 50 หน่วยใช้ได้เฉพาะกลุ่ม GPT ที่กำหนดนาน 1 เดือน ส่วนเครดิตทดลอง/เช็กอินเป็นยอดคงเหลือทั่วไป |
-| **Claude Agent** | 🔴 ตรวจสอบไม่สำเร็จ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-claudeagent) | **ไม่ได้ระบุต่อสาธารณะ** | — | ไม่มีเช็กอิน | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [เปิดบริการ / สมัครสมาชิก →](https://claudeagent.com.cn/sign-up) | — | มีผู้ใช้รายงานว่าคุณภาพคำตอบของรีเลย์ Claude แบบจ่ายตามจริงอยู่ในเกณฑ์ดี |
+<table width="100%">
+<thead>
+<tr><th width="20%">เว็บไซต์ · คะแนนรีวิว</th><th width="34%">เครดิตวันแรก / แพ็กเกจ · เครดิตรายวัน</th><th width="27%">โปรโตคอล · โมเดล</th><th width="19%" align="center">สมัคร · รหัสเชิญ</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>无限可能 API</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-wuxiankeneng">⭐ 5 (3)</a></sub></td>
+<td><b>1 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</b><br><sub>ที่มาเครดิต: สมัครใหม่ 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + เช็กอินครั้งแรก 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</sub><br><sub>เครดิตรายวัน: 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini สร้างภาพ</b></td>
+<td align="center"><a href="https://api.wuxiankeneng.top/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> ใช้ลิงก์แนะนำแบบเต็ม (คง aff=); ยืนยันอีเมล @qq.com เท่านั้น อัตราเติมเงินหยวน 1:1 และตัวคูณข้อความเริ่มต้น 0.12x พร้อมคิดราคาตาม cache-hit</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenDesign Router</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-opendesign-router">เขียนรีวิว</a></sub></td>
+<td><b>ไม่ได้ระบุต่อสาธารณะ</b><br><sub>เครดิตรายวัน: แพ็กเกจ Go รีเฟรชตามรอบ 5h/7d แบบต่อเนื่อง ส่วน DeepSeek V4.1 Flash แบบจ่ายตามการใช้งานลด 80%</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 และอีก 100+ โมเดล</b></td>
+<td align="center"><a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> พัฒนาโดยทีม OpenDesign ที่มีมากกว่า 100K ดาว รับการ์ดรีเซ็ตโควตาเมื่อชำระเงินครั้งแรก ตั้งค่าผ่าน CC Switch ได้ในคลิกเดียว รองรับ Alipay และ Visa/Mastercard</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>DoCode</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-docode">เขียนรีวิว</a></sub></td>
+<td><b>300 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</b><br><sub>ที่มาเครดิต: สมัครใหม่ 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + โบนัสแนะนำ 250 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</sub><br><sub>เครดิตรายวัน: จับรางวัลฟรี + คูปองส่วนลดเติมเงิน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://docode.cc/register?aff=suPH"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: <code>suPH</code></sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> เข้าร่วมกลุ่ม QQ เพื่อปลดล็อกสิทธิพิเศษเพิ่มเติมอีกมากมาย</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Redapi</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-redapi">เขียนรีวิว</a></sub></td>
+<td><b>50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) ยอดคงเหลือทั่วไป</b><br><sub>ที่มาเครดิต: รับสิทธิ์หลังเข้ากลุ่ม QQ และผูกบัญชี 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD) ยอดคงเหลือทั่วไป</sub><br><sub>เครดิตรายวัน: เช็กอินด้วยคำสั่ง /签到 ในกลุ่ม QQ รางวัลและเงื่อนไขเป็นไปตามกฎของกลุ่ม</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / โมเดลจีน</b></td>
+<td align="center"><a href="https://redapi.vip/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> กลุ่ม QQ 894796942: ส่ง “/绑定” ตามด้วยอีเมลที่สมัครเพื่อรับสิทธิ์ จำกัด 1 ครั้งต่อบัญชีเว็บและบัญชี QQ</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>LLMlux</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-llmlux">เขียนรีวิว</a></sub></td>
+<td><b>¥0.6</b><br><sub>ที่มาเครดิต: สมัครใหม่ ¥0.5 + เช็กอินครั้งแรก ¥0.1</sub><br><sub>เครดิตรายวัน: ¥0.1/วัน · เช็กอินรายวัน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno และอีก 310 โมเดล</b></td>
+<td align="center"><a href="https://llmlux.com/login?c=c_g7niflo2"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> ใช้ลิงก์เชิญฉบับเต็ม (คง c=c_g7niflo2 ไว้); คิดราคาเป็น CNY แบบจ่ายตามจริง (ไม่ใช่ USD); สมัครด้วยรหัสอีเมลหรือ Google พร้อมยืนยัน Cloudflare; ดูราคา 310 โมเดลไม่ต้องล็อกอินที่ <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Mirasim</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-mirasim">เขียนรีวิว</a></sub></td>
+<td><b>$5</b><br><sub>ที่มาเครดิต: ทำขั้นตอน Get started ให้เสร็จ $5</sub><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>ไคลเอนต์ Mirasim</code><br><b>Claude / GPT / Gemini / Kimi / DeepSeek ฯลฯ</b></td>
+<td align="center"><a href="https://mirasim.ai/"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> รางวัลแนะนำแบบขั้นบันไดรวมสูงสุด 300 เครดิต เทียบเท่าการใช้งาน GPT ราว US$3,000 ที่อัตราโปรโมชันโทเคน GPT-6.2 10×</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Happy Code</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-happycode">เขียนรีวิว</a></sub></td>
+<td><b>$100</b><br><sub>ที่มาเครดิต: สมัครใหม่ $100</sub><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>ดูในแดชบอร์ด</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://happycodeai.com/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> เข้าร่วมกลุ่ม QQ 367746547 และขอรับแพ็กทดลองผู้ใช้ใหม่จากเจ้าของกลุ่ม</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Prime Relay</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-primerelay">เขียนรีวิว</a></sub></td>
+<td><b>$20</b><br><sub>ที่มาเครดิต: สมัครใหม่ $20</sub><br><sub>เครดิตรายวัน: รองรับการเช็กอินรายวัน</sub></td>
+<td><code>OpenAI</code><br><b>Claude / GPT ฯลฯ</b></td>
+<td align="center"><a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> ต้องเข้าร่วมกลุ่ม QQ 239561070</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Codex Relay</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-codex-relay">เขียนรีวิว</a></sub></td>
+<td><b>$10</b><br><sub>ที่มาเครดิต: สมัครใหม่ $10</sub><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>ดูในแดชบอร์ด</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://codex-relay.codes/register?aff=UjvP"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Matrix</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-matrix">เขียนรีวิว</a></sub></td>
+<td><b>ไม่ได้ระบุต่อสาธารณะ</b><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>รองรับ OpenAI</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>万家灯火</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">เขียนรีวิว</a></sub></td>
+<td><b>50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป</b><br><sub>ที่มาเครดิต: รับสิทธิ์หลังเข้ากลุ่ม QQ และผูกบัญชี 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) + ¥2 เครดิตทดลองทั่วไป</sub><br><sub>เครดิตรายวัน: หลังเติมเงิน CNY 10: สุ่มรับ CNY 0.1–1 เข้าบัญชีทั่วไปต่อการเช็กอินรายวัน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / โมเดลจีน</b></td>
+<td align="center"><a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> เข้ากลุ่ม QQ 1064350952 และผูก QQ เพื่อรับสิทธิ์; 50 หน่วยใช้ได้เฉพาะกลุ่ม GPT ที่กำหนดนาน 1 เดือน ส่วนเครดิตทดลอง/เช็กอินเป็นยอดคงเหลือทั่วไป</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Claude Agent</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-claudeagent">เขียนรีวิว</a></sub></td>
+<td><b>ไม่ได้ระบุต่อสาธารณะ</b><br><sub>เครดิตรายวัน: ไม่มีเช็กอิน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax</b></td>
+<td align="center"><a href="https://claudeagent.com.cn/sign-up"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> มีผู้ใช้รายงานว่าคุณภาพคำตอบของรีเลย์ Claude แบบจ่ายตามจริงอยู่ในเกณฑ์ดี</sub></td></tr>
+</tbody>
+</table>
 
 ### 🎁 อันดับรีเลย์ฟรีของชุมชน
 
 > **10 เว็บ** · ใช้งานฟรีผ่านเครดิตสมัครใหม่ เช็กอินรายวัน โควตารายวันฟรี หรือโปรแกรมแลกสิทธิ์ข้อมูล แต่ความเป็นส่วนตัวโดยทั่วไปต่ำ (ข้อมูลอาจถูกเก็บหรือนำไปเทรน/ประเมินโมเดล) ไม่เสถียรและตัดบริการบ่อย รวมถึงความเร็วค่อนข้างช้า เหมาะสำหรับทดลองฟรีและงานส่วนตัวที่ไม่เป็นความลับเท่านั้น
 
-| เว็บไซต์ | สถานะ | คะแนนรีวิว | เครดิตวันแรก / แพ็กเกจ | ที่มาเครดิต | เครดิตรายวัน | โปรโตคอล | โมเดล | สมัคร | รหัสเชิญ | หมายเหตุ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-pirten) | **ไม่ได้ระบุต่อสาธารณะ** | — | ไม่จำกัดโควตาโดยค่าเริ่มต้น (ปรับคำขอพร้อมกันอัตโนมัติ 2–32 ตามอัตราผ่านเกณฑ์ ไม่มีเช็กอินรายวัน) | Anthropic + OpenAI | **gpt-6.3-astra** | [เปิดบริการ / สมัครสมาชิก →](https://free.pirten.com/) | — | ใช้ https://free.pirten.com/ (คง ref=); เฉพาะ @qq.com อายุ 18+ และต้องพิมพ์คำยินยอมให้สิทธิ์ข้อมูลเอง (เก็บที่ OVH FR/US); รับเฉพาะข้อความ ใช้กับโปรเจกต์ส่วนตัวไม่ลับเท่านั้น พร้อมกัน 2–32 |
-| **12ZX** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-12zx) | **≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)** | เช็กอินครั้งแรก ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD) | ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [เปิดบริการ / สมัครสมาชิก →](https://www.12zx.net/auth?mode=register&via=main) | แนบในลิงก์แล้ว | สมัครผ่าน https://www.12zx.net/auth?mode=register&amp;via=main (คง ref=) แล้วเข้าสู่ระบบที่ https://api.12zx.net ด้วย OIDC เว็บหลัก; รองรับเฉพาะ OpenAI /v1/responses (ปิด /v1/messages และ /v1/chat/completions); เฉพาะงานเขียนโค้ด เก็บข้อมูลคำขอเป็นค่าเริ่มต้น และโทเคนที่แลกหมดอายุใน 24 ชม. |
-| **ChatflowsAI** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-chatflowsai) | **50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)** | เช็กอินครั้งแรก 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD) | 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน | ดูในแดชบอร์ด | **GPT-6.2 ซีรีส์** | [เปิดบริการ / สมัครสมาชิก →](https://ai.chatflowsai.com/register) | — | รับรหัสเชิญสมัครโดยเข้ากลุ่ม Telegram https://t.me/+FSgo-MTBEN5hNGY0 แล้ว DM หาบอต; aff หน้านี้ใช้ผูกผู้แนะนำเท่านั้น DM บอตเพื่อรับเครดิตผู้ใช้ใหม่และเช็กอินทุกชั่วโมง (3 หน่วย/ชม., 24 ครั้ง/วัน ห้ามสแปมในกลุ่ม); คอนโซลมีเช็กอินรายวันอีก 50 หน่วยของเว็บไซต์ตั้งแต่ 12:00 น. เวลาปักกิ่ง |
-| **OmniAI** | 🟢 เข้าถึงได้ | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **ไม่ได้ระบุต่อสาธารณะ** | — | ไม่ได้ระบุต่อสาธารณะ | ดูในแดชบอร์ด | **GPT-6 ซีรีส์** | [เปิดบริการ / สมัครสมาชิก →](https://sub.omniai.cc/register) | — | รับรหัสเชิญจาก @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); สมัครผ่านลิงก์หน้านี้รับ 800 หน่วยของเว็บไซต์หลังเรียกใช้จริงครั้งแรก และเพิ่มอีก 1000 เมื่อใช้งานจริงครบ 500 |
-| **星驰管家** | 🟢 เข้าถึงได้ | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | สมัครผ่านลิงก์แนะนำนี้ $1000 | ไม่ได้ระบุต่อสาธารณะ | ดูในบอต Telegram | **GPT6a** | [เปิดบริการ / สมัครสมาชิก →](https://t.me/xingchi66bot?start=inv_8111640723) | แนบในลิงก์แล้ว | ตัวคูณ 0.25 ใช้ GPT6a ได้ พร้อมเครดิตจำนวนมาก ใช้ลิงก์แนะนำนี้เพื่อรับรางวัลสมัครใหม่ |
-| **贾维斯** | 🟢 เข้าถึงได้ | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | เช็กอินครั้งแรก ≈$300 | ≈$300/วัน · เช็กอินรายวัน | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [เปิดบริการ / สมัครสมาชิก →](https://jarvisai.to/register) | — | สมัครผ่านลิงก์แนะนำแบบเต็ม คง aff= เช็กอินก่อนใช้งาน และใช้เอนด์พอยต์ OpenAI Responses ที่ https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 เข้าถึงได้ | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 คะแนน** | รหัสแลกคะแนนจากกลุ่ม Telegram 100 คะแนน + เช็กอินครั้งแรก 100 คะแนน | 100 คะแนน/วัน · เช็กอินรายวัน | Anthropic + OpenAI | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://t.me/+D78ZY7g6x4MzNDBh) | — | เข้าร่วมกลุ่ม Telegram “keyruo公益” ผ่านลิงก์หน้านี้แล้วทักบอตเพื่อรับรหัสแลก 100 คะแนน จากนั้นสมัครที่ https://www.keyruo.com (หรือล็อกอินด้วย LINUX DO) แล้วนำไปแลกในหน้า “兑换” |
-| **OpenMinds** | 🟢 เข้าถึงได้ | [เขียนรีวิว](https://ai.6659993.xyz/t/site-openminds) | **200 หน่วยของเว็บไซต์ (ไม่ใช่ USD)** | โควตารายวัน (รีเซ็ตทุกวัน ไม่สะสม) 200 หน่วยของเว็บไซต์ (ไม่ใช่ USD) | 200 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · โควตารายวัน (รีเซ็ตทุกวัน ไม่สะสม) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [เปิดบริการ / สมัครสมาชิก →](https://openminds.one/register) | — | รีเฟรชเวลา 00:00 น. เวลาปักกิ่ง: “每日领取” เติมยอดให้ถึงโควตาประจำวัน (อย่างน้อย 200 หน่วยของเว็บไซต์ ไม่ทบยอด); แจกโค้ดโบนัสเวลา 16:00 น. และ 20:00 น. ที่ https://t.me/openminds_one |
-| **AgentRouter** | 🟢 เข้าถึงได้ | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | สมัครใหม่ $100 + โบนัสแนะนำ $50 + เช็กอินครั้งแรก $25 | $25/วัน · เช็กอินรายวัน | Anthropic + OpenAI | 4 รายการ | [เปิดบริการ / สมัครสมาชิก →](https://agentrouter.org/register?aff=NVN4) | แนบในลิงก์แล้ว | การสมัครต้องใช้บัญชี GitHub ที่มีอายุอย่างน้อย 1 ปี |
-| **AnyRouter** | 🟢 เข้าถึงได้ | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | สมัครใหม่ $75 + โบนัสแนะนำ $50 + เช็กอินครั้งแรก $25 | $25/วัน · เช็กอินรายวัน | Anthropic + OpenAI | ดูในแดชบอร์ด | [เปิดบริการ / สมัครสมาชิก →](https://anyrouter.top/register?aff=LEGK) | แนบในลิงก์แล้ว | การสมัครต้องใช้บัญชี LinuxDO ระดับ 2 |
+<table width="100%">
+<thead>
+<tr><th width="20%">เว็บไซต์ · คะแนนรีวิว</th><th width="34%">เครดิตวันแรก / แพ็กเกจ · เครดิตรายวัน</th><th width="27%">โปรโตคอล · โมเดล</th><th width="19%" align="center">สมัคร · รหัสเชิญ</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>Pirten 开发者计划</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-pirten">เขียนรีวิว</a></sub></td>
+<td><b>ไม่ได้ระบุต่อสาธารณะ</b><br><sub>เครดิตรายวัน: ไม่จำกัดโควตาโดยค่าเริ่มต้น (ปรับคำขอพร้อมกันอัตโนมัติ 2–32 ตามอัตราผ่านเกณฑ์ ไม่มีเช็กอินรายวัน)</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>gpt-6.3-astra</b></td>
+<td align="center"><a href="https://free.pirten.com/"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> ใช้ <a href="https://free.pirten.com/">https://free.pirten.com/</a> (คง ref=); เฉพาะ @qq.com อายุ 18+ และต้องพิมพ์คำยินยอมให้สิทธิ์ข้อมูลเอง (เก็บที่ OVH FR/US); รับเฉพาะข้อความ ใช้กับโปรเจกต์ส่วนตัวไม่ลับเท่านั้น พร้อมกัน 2–32</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>12ZX</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-12zx">เขียนรีวิว</a></sub></td>
+<td><b>≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</b><br><sub>ที่มาเครดิต: เช็กอินครั้งแรก ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</sub><br><sub>เครดิตรายวัน: ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex</b></td>
+<td align="center"><a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> สมัครผ่าน <a href="https://www.12zx.net/auth?mode=register&amp;via=main">https://www.12zx.net/auth?mode=register&amp;via=main</a> (คง ref=) แล้วเข้าสู่ระบบที่ <a href="https://api.12zx.net/">https://api.12zx.net</a> ด้วย OIDC เว็บหลัก; รองรับเฉพาะ OpenAI /v1/responses (ปิด /v1/messages และ /v1/chat/completions); เฉพาะงานเขียนโค้ด เก็บข้อมูลคำขอเป็นค่าเริ่มต้น และโทเคนที่แลกหมดอายุใน 24 ชม.</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>ChatflowsAI</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-chatflowsai">เขียนรีวิว</a></sub></td>
+<td><b>50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</b><br><sub>ที่มาเครดิต: เช็กอินครั้งแรก 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</sub><br><sub>เครดิตรายวัน: 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน</sub></td>
+<td><code>ดูในแดชบอร์ด</code><br><b>GPT-6.2 ซีรีส์</b></td>
+<td align="center"><a href="https://ai.chatflowsai.com/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> รับรหัสเชิญสมัครโดยเข้ากลุ่ม Telegram <a href="https://t.me/+FSgo-MTBEN5hNGY0">https://t.me/+FSgo-MTBEN5hNGY0</a> แล้ว DM หาบอต; aff หน้านี้ใช้ผูกผู้แนะนำเท่านั้น DM บอตเพื่อรับเครดิตผู้ใช้ใหม่และเช็กอินทุกชั่วโมง (3 หน่วย/ชม., 24 ครั้ง/วัน ห้ามสแปมในกลุ่ม); คอนโซลมีเช็กอินรายวันอีก 50 หน่วยของเว็บไซต์ตั้งแต่ 12:00 น. เวลาปักกิ่ง</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OmniAI</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></sub></td>
+<td><b>ไม่ได้ระบุต่อสาธารณะ</b><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>ดูในแดชบอร์ด</code><br><b>GPT-6 ซีรีส์</b></td>
+<td align="center"><a href="https://sub.omniai.cc/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> รับรหัสเชิญจาก @OmniAI_cc_Assistant_Bot (<a href="https://t.me/OmniAI_cc_Assistant_Bot">https://t.me/OmniAI_cc_Assistant_Bot</a>); สมัครผ่านลิงก์หน้านี้รับ 800 หน่วยของเว็บไซต์หลังเรียกใช้จริงครั้งแรก และเพิ่มอีก 1000 เมื่อใช้งานจริงครบ 500</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>星驰管家</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4 (8)</a></sub></td>
+<td><b>$1000</b><br><sub>ที่มาเครดิต: สมัครผ่านลิงก์แนะนำนี้ $1000</sub><br><sub>เครดิตรายวัน: ไม่ได้ระบุต่อสาธารณะ</sub></td>
+<td><code>ดูในบอต Telegram</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> ตัวคูณ 0.25 ใช้ GPT6a ได้ พร้อมเครดิตจำนวนมาก ใช้ลิงก์แนะนำนี้เพื่อรับรางวัลสมัครใหม่</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>贾维斯</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-jarvis">⭐ 2 (1)</a></sub></td>
+<td><b>≈$300</b><br><sub>ที่มาเครดิต: เช็กอินครั้งแรก ≈$300</sub><br><sub>เครดิตรายวัน: ≈$300/วัน · เช็กอินรายวัน</sub></td>
+<td><code>OpenAI</code><br><b>gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra</b></td>
+<td align="center"><a href="https://jarvisai.to/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> สมัครผ่านลิงก์แนะนำแบบเต็ม คง aff= เช็กอินก่อนใช้งาน และใช้เอนด์พอยต์ OpenAI Responses ที่ <a href="https://jarvisai.to/v1">https://jarvisai.to/v1</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>KEY RUO</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></sub></td>
+<td><b>200 คะแนน</b><br><sub>ที่มาเครดิต: รหัสแลกคะแนนจากกลุ่ม Telegram 100 คะแนน + เช็กอินครั้งแรก 100 คะแนน</sub><br><sub>เครดิตรายวัน: 100 คะแนน/วัน · เช็กอินรายวัน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> เข้าร่วมกลุ่ม Telegram “keyruo公益” ผ่านลิงก์หน้านี้แล้วทักบอตเพื่อรับรหัสแลก 100 คะแนน จากนั้นสมัครที่ <a href="https://www.keyruo.com/">https://www.keyruo.com</a> (หรือล็อกอินด้วย LINUX DO) แล้วนำไปแลกในหน้า “兑换”</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenMinds</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-openminds">เขียนรีวิว</a></sub></td>
+<td><b>200 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</b><br><sub>ที่มาเครดิต: โควตารายวัน (รีเซ็ตทุกวัน ไม่สะสม) 200 หน่วยของเว็บไซต์ (ไม่ใช่ USD)</sub><br><sub>เครดิตรายวัน: 200 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · โควตารายวัน (รีเซ็ตทุกวัน ไม่สะสม)</sub></td>
+<td><code>Codex CLI</code><br><b>gpt-6.1-sol / gpt-6-astra</b></td>
+<td align="center"><a href="https://openminds.one/register"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>รหัสเชิญ: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> รีเฟรชเวลา 00:00 น. เวลาปักกิ่ง: “每日领取” เติมยอดให้ถึงโควตาประจำวัน (อย่างน้อย 200 หน่วยของเว็บไซต์ ไม่ทบยอด); แจกโค้ดโบนัสเวลา 16:00 น. และ 20:00 น. ที่ <a href="https://t.me/openminds_one">https://t.me/openminds_one</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AgentRouter</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></sub></td>
+<td><b>$175</b><br><sub>ที่มาเครดิต: สมัครใหม่ $100 + โบนัสแนะนำ $50 + เช็กอินครั้งแรก $25</sub><br><sub>เครดิตรายวัน: $25/วัน · เช็กอินรายวัน</sub></td>
+<td><code>Anthropic + OpenAI</code><br>4 รายการ</td>
+<td align="center"><a href="https://agentrouter.org/register?aff=NVN4"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> การสมัครต้องใช้บัญชี GitHub ที่มีอายุอย่างน้อย 1 ปี</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AnyRouter</b><br>🟢 เข้าถึงได้<br><sub><a href="https://ai.6659993.xyz/t/site-anyrouter">⭐ 5 (2)</a></sub></td>
+<td><b>$150</b><br><sub>ที่มาเครดิต: สมัครใหม่ $75 + โบนัสแนะนำ $50 + เช็กอินครั้งแรก $25</sub><br><sub>เครดิตรายวัน: $25/วัน · เช็กอินรายวัน</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>ดูในแดชบอร์ด</sub></td>
+<td align="center"><a href="https://anyrouter.top/register?aff=LEGK"><b>เปิดบริการ / สมัครสมาชิก →</b></a><br><sub>แนบในลิงก์แล้ว</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>หมายเหตุ:</b> การสมัครต้องใช้บัญชี LinuxDO ระดับ 2</sub></td></tr>
+</tbody>
+</table>
 
-> **อัปเดตข้อมูลล่าสุด:** `2026-12-26 05:57 UTC` · เครดิตวันแรก = โบนัสสมัครใหม่ + โบนัสแนะนำ + เช็กอินครั้งแรก (หรือโควตารายวัน 1 รอบ) เครดิตเป็นยอดคงเหลือแยกของแต่ละบริการ ไม่ใช่เงินสด คะแนน หน่วยของเว็บไซต์ แพ็กเกจแบบชำระเงิน บริการที่เก็บถาวร และบริการที่ปิดรับสมัครจะไม่นับรวมในยอดรวม USD เงื่อนไขและจำนวนที่ได้รับจริงอาจแตกต่างกันไป
+> **อัปเดตข้อมูลล่าสุด:** `2026-12-27 05:49 UTC` · เครดิตวันแรก = โบนัสสมัครใหม่ + โบนัสแนะนำ + เช็กอินครั้งแรก (หรือโควตารายวัน 1 รอบ) เครดิตเป็นยอดคงเหลือแยกของแต่ละบริการ ไม่ใช่เงินสด คะแนน หน่วยของเว็บไซต์ แพ็กเกจแบบชำระเงิน บริการที่เก็บถาวร และบริการที่ปิดรับสมัครจะไม่นับรวมในยอดรวม USD เงื่อนไขและจำนวนที่ได้รับจริงอาจแตกต่างกันไป
 >
 > “คะแนนผู้ใช้” ดึงจาก [ฟอรัม Tokenhub FREE](https://ai.6659993.xyz/ratings) โดยนับเฉพาะสมาชิกที่ยืนยันตัวตนแล้วและอัปเดตพร้อมหน้านี้ ผู้ดูแลเว็บไม่สามารถให้คะแนนเว็บตนเองหรือจ่ายเงินแก้คะแนนได้
 >
@@ -127,9 +308,9 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 รายละเอียดแต่ละเว็บ
 
-> **💼 อันดับรีเลย์เชิงพาณิชย์ — รายละเอียด (11 เว็บ)** — เสียเงิน / เติมเงิน · เป็นส่วนตัวกว่า เสถียรกว่า และเร็วกว่า
+> **💼 อันดับรีเลย์เชิงพาณิชย์ — รายละเอียด (12 เว็บ)** — เสียเงิน / เติมเงิน · เป็นส่วนตัวกว่า เสถียรกว่า และเร็วกว่า
 
-### 🔴 无限可能 API
+### 🟢 无限可能 API
 
 > แพลตฟอร์ม Sub2API มอบ 0.5 หน่วยของเว็บไซต์เมื่อสมัคร และ 0.5 หน่วยของเว็บไซต์เมื่อเช็กอินรายวัน ตัวคูณกลุ่มข้อความเริ่มต้น 0.12x รองรับ OpenAI Responses API และโมเดลภาพ
 
@@ -139,17 +320,16 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 [เปิดบริการ / สมัครสมาชิก →](https://api.wuxiankeneng.top/register) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/wuxiankeneng/) · [⭐ 5 (3) · รีวิวและพูดคุย →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
-> ข้อมูลแคช: การตรวจสอบล่าสุดไม่สามารถดึงข้อมูลใหม่ได้ ข้อมูลสำเร็จล่าสุดเมื่อ: 2026-12-25 22:57 UTC
 
 - **เครดิตวันแรก / แพ็กเกจ**: 1 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **คะแนนรีวิว**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **สมัครใหม่**: 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **เครดิตรายวัน**: 0.5 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน
-- **สถานะ**: ตรวจสอบไม่สำเร็จ
+- **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.27
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 10496 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-25 22:57 UTC
+- **ความหน่วง API**: 674 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: ใช้ลิงก์แนะนำแบบเต็ม (คง aff=); ยืนยันอีเมล @qq.com เท่านั้น อัตราเติมเงินหยวน 1:1 และตัวคูณข้อความเริ่มต้น 0.12x พร้อมคิดราคาตาม cache-hit
 
 
@@ -234,8 +414,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-opendesign-router)
 - **เครดิตรายวัน**: แพ็กเกจ Go รีเฟรชตามรอบ 5h/7d แบบต่อเนื่อง ส่วน DeepSeek V4.1 Flash แบบจ่ายตามการใช้งานลด 80%
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 250 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 319 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: พัฒนาโดยทีม OpenDesign ที่มีมากกว่า 100K ดาว รับการ์ดรีเซ็ตโควตาเมื่อชำระเงินครั้งแรก ตั้งค่าผ่าน CC Switch ได้ในคลิกเดียว รองรับ Alipay และ Visa/Mastercard
 
 
@@ -324,7 +504,7 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 ---
 
-### 🔴 DoCode
+### 🟢 DoCode
 
 > เกตเวย์ New API ที่มีบริการ Claude และ GPT โบนัสใช้หน่วยภายในของเว็บไซต์ ไม่ใช่ดอลลาร์สหรัฐ
 
@@ -334,17 +514,16 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 [เปิดบริการ / สมัครสมาชิก →](https://docode.cc/register?aff=suPH) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/docode/) · [เขียนรีวิว →](https://ai.6659993.xyz/t/site-docode)
 
-> ข้อมูลแคช: การตรวจสอบล่าสุดไม่สามารถดึงข้อมูลใหม่ได้ ข้อมูลสำเร็จล่าสุดเมื่อ: 2026-12-25 22:57 UTC
 
 - **เครดิตวันแรก / แพ็กเกจ**: 300 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-docode)
 - **สมัครใหม่**: 50 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **โบนัสแนะนำ**: 250 หน่วยของเว็บไซต์ (ไม่ใช่ USD)
 - **เครดิตรายวัน**: จับรางวัลฟรี + คูปองส่วนลดเติมเงิน
-- **สถานะ**: ตรวจสอบไม่สำเร็จ
+- **สถานะ**: เข้าถึงได้
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 10494 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-25 22:57 UTC
+- **ความหน่วง API**: 617 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม QQ เพื่อปลดล็อกสิทธิพิเศษเพิ่มเติมอีกมากมาย
 
 
@@ -453,8 +632,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 2.32.1
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7832 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 588 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: กลุ่ม QQ 894796942: ส่ง “/绑定” ตามด้วยอีเมลที่สมัครเพื่อรับสิทธิ์ จำกัด 1 ครั้งต่อบัญชีเว็บและบัญชี QQ
 
 
@@ -542,7 +721,113 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Mirasim
+### 🟢 LLMlux
+
+> รีเลย์หลายโมเดลราคาประหยัดแบบจ่ายตามจริงที่มี 310 โมเดล (Claude, GPT, Gemini, DeepSeek, GLM พร้อมโมเดลภาพ วิดีโอ และเพลงอย่าง Kling, Seedance, PixVerse, Suno และ Seedream) รับโบนัสสมัคร ¥0.5 + เช็กอินรายวันสะสม ¥0.1 (หน่วย CNY ไม่ใช่ USD) รองรับทั้ง Anthropic และ OpenAI พร้อมเว็บเวิร์กสเปซในตัว
+
+<a href="https://llmlux.com/login?c=c_g7niflo2"><img src="https://img.shields.io/badge/%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%A2-LLMlux-brightgreen?style=for-the-badge" alt="สมัครเลย LLMlux"></a>
+
+**อันดับ**: 💼 อันดับรีเลย์เชิงพาณิชย์ (เสียเงิน / เติมเงิน · เป็นส่วนตัวกว่า เสถียรกว่า และเร็วกว่า)
+
+[เปิดบริการ / สมัครสมาชิก →](https://llmlux.com/login?c=c_g7niflo2) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/llmlux/) · [เขียนรีวิว →](https://ai.6659993.xyz/t/site-llmlux)
+
+
+- **เครดิตวันแรก / แพ็กเกจ**: ¥0.6
+- **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-llmlux)
+- **สมัครใหม่**: ¥0.5
+- **เครดิตรายวัน**: ¥0.1/วัน · เช็กอินรายวัน
+- **สถานะ**: เข้าถึงได้
+- **ความหน่วง API**: 1176 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
+- **หมายเหตุ**: ใช้ลิงก์เชิญฉบับเต็ม (คง c=c_g7niflo2 ไว้); คิดราคาเป็น CNY แบบจ่ายตามจริง (ไม่ใช่ USD); สมัครด้วยรหัสอีเมลหรือ Google พร้อมยืนยัน Cloudflare; ดูราคา 310 โมเดลไม่ต้องล็อกอินที่ https://llmlux.com/pricing
+
+
+#### เงื่อนไขการสมัครสมาชิก
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. เปิดลิงก์เชิญฉบับเต็ม https://llmlux.com/login?c=c_g7niflo2 โดยคงค่า c=c_g7niflo2 ไว้ (ไม่ต้องกรอกรหัสเชิญเอง) สมัครได้ด้วยอีเมลพร้อมรหัสยืนยันหรือเข้าสู่ระบบด่วนด้วย Google โดยต้องผ่านการยืนยันตัวตนของ Cloudflare และยอมรับข้อตกลงผู้ใช้
+
+#### รางวัล ข้อจำกัด และข้อควรระวังสำคัญ
+
+ยอดเงินคิดเป็นเงินหยวน (CNY อัตรา 1:1) ไม่ใช่ดอลลาร์สหรัฐ: ¥0.5 เทียบเท่าประมาณ 0.07 USD (เพียงพอสำหรับสร้างภาพประมาณ 2 ภาพ หรือสนทนาด้วยโมเดลขนาดเบามากกว่าร้อยรอบ) และเช็กอินรายวันรับ ¥0.1 สะสมได้ไม่รีเซ็ต เนื่องจากวางตำแหน่งเป็นรีเลย์แบบจ่ายตามจริงราคาประหยัดไม่ใช่แหล่งแจกเครดิตฟรีจำนวนมาก จึงบันทึกเป็น CNY และไม่รวมในยอดรวม USD รายชื่อโมเดลทั้ง 310 รายการพร้อมราคาดูได้โดยไม่ต้องล็อกอินที่ https://llmlux.com/pricing และเอกสาร API อยู่ที่ https://llmlux.com/docs รองรับสองโปรโตคอลโดยตรงคือ https://llmlux.com สำหรับ Claude Code (/v1/messages) และ https://llmlux.com/v1 สำหรับ Codex / OpenAI SDK (/v1/chat/completions และ /v1/responses) เวิร์กสเปซแชต ภาพ วิดีโอ และเพลงบนเว็บใช้ยอดเงินเดียวกับ API เนื่องจากแผงควบคุมพัฒนาเองไม่มี /api/status หรือ /api/pricing และ robots.txt ไม่อนุญาต /api/ ระบบตรวจสอบสถานะจึงตรวจที่ /v1/models (HTTP 401 เมื่อไม่ใส่คีย์ถือว่าเกตเวย์ออนไลน์) ตรวจสอบจริงเมื่อ 2026-12-26 พบ HTTP 200 ที่ /, /login?c=c_g7niflo2, /pricing และ /docs และ HTTP 401 ที่ /v1/models, /v1/messages, /v1/chat/completions และ /v1/responses ส่วนโบนัส ¥0.5 และ ¥0.1 อ้างอิงจากข้อมูลที่ส่งขอขึ้นรายการและยังไม่ได้ทดสอบหลังล็อกอิน
+
+#### การตั้งค่าไคลเอนต์
+
+สร้าง API key ในแดชบอร์ดของบริการและเลือกใช้เฉพาะโมเดลที่มีในบัญชีของคุณ Base URL ของ Anthropic จะไม่มี /v1 ส่วน URL ที่รองรับ OpenAI มักจะมี /v1 การมีเอนด์พอยต์โปรโตคอลไม่ได้รับประกันว่าจะใช้ได้กับทุกโมเดลหรือทุกไคลเอนต์
+
+<details open><summary><b>Claude Code (รองรับ Anthropic, Base URL ไม่ต้องใส่ /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://llmlux.com"
+export ANTHROPIC_AUTH_TOKEN="API_KEY_ของคุณ"
+export ANTHROPIC_MODEL="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://llmlux.com"
+$env:ANTHROPIC_AUTH_TOKEN = "API_KEY_ของคุณ"
+$env:ANTHROPIC_MODEL = "<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (รองรับ OpenAI, เพิ่มใน ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "<ดูชื่อรุ่นโมเดลในแดชบอร์ด>"
+model_provider = "llmlux"
+
+[model_providers.llmlux]
+name = "LLMlux"
+base_url = "https://llmlux.com/v1"
+env_key = "LLMLUX_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor และไคลเอนต์ทั่วไป</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="API_KEY_ของคุณ", base_url="https://llmlux.com/v1")
+resp = client.chat.completions.create(model="<ดูชื่อรุ่นโมเดลในแดชบอร์ด>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+ตั้งค่า Base URL = `https://llmlux.com/v1` และ API Key = คีย์ที่สร้างจากแดชบอร์ด
+
+</details>
+
+<details><summary><b>ทดสอบการเชื่อมต่อ</b></summary>
+
+```bash
+curl -s "https://llmlux.com/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<ดูชื่อรุ่นโมเดลในแดชบอร์ด>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://llmlux.com`
+- OpenAI Base URL: `https://llmlux.com/v1`
+- [เอกสารผู้ให้บริการ (อาจเป็นภาษาจีน)](https://llmlux.com/docs)
+
+#### ข้อมูลโมเดลสาธารณะล่าสุด
+
+แสดงเฉพาะโมเดลที่ได้จากข้อมูลสาธารณะ การไม่มีข้อมูลไม่ได้หมายความว่าไม่มีโมเดล กรุณาตรวจสอบราคาล่าสุด กลุ่มบัญชี และความพร้อมใช้งานในแดชบอร์ด ราคาต่อคำขอไม่ใช่ราคาต่อโทเคน
+
+ไม่ได้ระบุต่อสาธารณะ
+
+[หมายเหตุต้นฉบับฉบับเต็ม (ภาษาจีน)](https://wangpanying.github.io/ai-coding-welfare/sites/llmlux/)
+
+---
+
+### 🟢 Mirasim
 
 > พื้นที่ทำงานเขียนโค้ดแบบหลายเอเจนต์ ระดับรางวัลแนะนำสะสมได้สูงสุด 300 เครดิต (1 เครดิต = US$1) ที่อัตราโปรโมชันจำกัดเวลาของ GPT-6.2 แบบโทเคน 10× เทียบเท่าการใช้งาน GPT ราว US$3,000 ผู้ใช้ใหม่ที่เข้าร่วมผ่านลิงก์นี้รับได้สูงสุด 15 เครดิต
 
@@ -557,9 +842,9 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-mirasim)
 - **ทำขั้นตอน Get started ให้เสร็จ**: $5
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
-- **สถานะ**: ตรวจสอบไม่สำเร็จ
-- **ความหน่วง API**: 10495 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:57 UTC
+- **สถานะ**: เข้าถึงได้
+- **ความหน่วง API**: 3076 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: รางวัลแนะนำแบบขั้นบันไดรวมสูงสุด 300 เครดิต เทียบเท่าการใช้งาน GPT ราว US$3,000 ที่อัตราโปรโมชันโทเคน GPT-6.2 10×
 
 
@@ -604,10 +889,10 @@ No referral code is configured here. Registration links contain no referral code
 - **สมัครใหม่**: $100
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **เวอร์ชันแผงควบคุม**: 0.0.160
+- **เวอร์ชันแผงควบคุม**: 0.0.161
 - **วิธีเข้าสู่ระบบ**: OIDC (NodeLoc) / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 6806 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 1988 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม QQ 367746547 และขอรับแพ็กทดลองผู้ใช้ใหม่จากเจ้าของกลุ่ม
 
 
@@ -651,8 +936,8 @@ No referral code is configured here. Registration links contain no referral code
 - **สมัครใหม่**: $20
 - **เครดิตรายวัน**: รองรับการเช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 6839 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 2112 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: ต้องเข้าร่วมกลุ่ม QQ 239561070
 
 
@@ -735,8 +1020,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **สมัครใหม่**: $10
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 6930 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 2865 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 
 
 #### เงื่อนไขการสมัครสมาชิก
@@ -778,8 +1063,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-matrix)
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 199 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 211 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 
 
 #### เงื่อนไขการสมัครสมาชิก
@@ -825,8 +1110,8 @@ No referral code is configured here. Registration links contain no referral code
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 2.32.1
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 6286 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 2867 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: เข้ากลุ่ม QQ 1064350952 และผูก QQ เพื่อรับสิทธิ์; 50 หน่วยใช้ได้เฉพาะกลุ่ม GPT ที่กำหนดนาน 1 เดือน ส่วนเครดิตทดลอง/เช็กอินเป็นยอดคงเหลือทั่วไป
 
 
@@ -914,7 +1199,7 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Claude Agent
+### 🟢 Claude Agent
 
 > กลุ่มโปรโมชันจำกัดเวลาให้บริการโมเดล Flash จาก DeepSeek, GLM และ MiniMax ส่วน Claude ใช้งานได้ผ่านรีเลย์แบบจ่ายตามจริงแยกต่างหาก (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5)
 
@@ -924,16 +1209,15 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 [เปิดบริการ / สมัครสมาชิก →](https://claudeagent.com.cn/sign-up) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/claudeagent/) · [เขียนรีวิว →](https://ai.6659993.xyz/t/site-claudeagent)
 
-> ข้อมูลแคช: การตรวจสอบล่าสุดไม่สามารถดึงข้อมูลใหม่ได้ ข้อมูลสำเร็จล่าสุดเมื่อ: 2026-12-25 22:58 UTC
 
 - **เครดิตวันแรก / แพ็กเกจ**: ไม่ได้ระบุต่อสาธารณะ
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-claudeagent)
 - **เครดิตรายวัน**: ไม่มีเช็กอิน
-- **สถานะ**: ตรวจสอบไม่สำเร็จ
+- **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: v1.0.0-rc.21-rentals-v94-20261224
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 10492 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-25 22:58 UTC
+- **ความหน่วง API**: 3120 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: มีผู้ใช้รายงานว่าคุณภาพคำตอบของรีเลย์ Claude แบบจ่ายตามจริงอยู่ในเกณฑ์ดี
 
 
@@ -1040,8 +1324,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **เครดิตรายวัน**: ไม่จำกัดโควตาโดยค่าเริ่มต้น (ปรับคำขอพร้อมกันอัตโนมัติ 2–32 ตามอัตราผ่านเกณฑ์ ไม่มีเช็กอินรายวัน)
 - **สถานะ**: เข้าถึงได้
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7866 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 930 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: ใช้ https://free.pirten.com/ (คง ref=); เฉพาะ @qq.com อายุ 18+ และต้องพิมพ์คำยินยอมให้สิทธิ์ข้อมูลเอง (เก็บที่ OVH FR/US); รับเฉพาะข้อความ ใช้กับโปรเจกต์ส่วนตัวไม่ลับเท่านั้น พร้อมกัน 2–32
 
 
@@ -1147,8 +1431,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **คะแนนรีวิว**: [เขียนรีวิว](https://ai.6659993.xyz/t/site-12zx)
 - **เครดิตรายวัน**: ≈100 หน่วยของเว็บไซต์ (ไม่ใช่ USD)/วัน · เช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 7891 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 817 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: สมัครผ่าน https://www.12zx.net/auth?mode=register&via=main (คง ref=) แล้วเข้าสู่ระบบที่ https://api.12zx.net ด้วย OIDC เว็บหลัก; รองรับเฉพาะ OpenAI /v1/responses (ปิด /v1/messages และ /v1/chat/completions); เฉพาะงานเขียนโค้ด เก็บข้อมูลคำขอเป็นค่าเริ่มต้น และโทเคนที่แลกหมดอายุใน 24 ชม.
 
 
@@ -1235,8 +1519,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.18
 - **วิธีเข้าสู่ระบบ**: LinuxDO / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7779 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 865 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: รับรหัสเชิญสมัครโดยเข้ากลุ่ม Telegram https://t.me/+FSgo-MTBEN5hNGY0 แล้ว DM หาบอต; aff หน้านี้ใช้ผูกผู้แนะนำเท่านั้น DM บอตเพื่อรับเครดิตผู้ใช้ใหม่และเช็กอินทุกชั่วโมง (3 หน่วย/ชม., 24 ครั้ง/วัน ห้ามสแปมในกลุ่ม); คอนโซลมีเช็กอินรายวันอีก 50 หน่วยของเว็บไซต์ตั้งแต่ 12:00 น. เวลาปักกิ่ง
 
 
@@ -1281,10 +1565,10 @@ No referral code is configured here. Registration links contain no referral code
 - **คะแนนรีวิว**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai)
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **เวอร์ชันแผงควบคุม**: 0.2.18-upstreamhdr-keylimit
+- **เวอร์ชันแผงควบคุม**: 0.2.18-openai-models
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7760 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 914 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: รับรหัสเชิญจาก @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); สมัครผ่านลิงก์หน้านี้รับ 800 หน่วยของเว็บไซต์หลังเรียกใช้จริงครั้งแรก และเพิ่มอีก 1000 เมื่อใช้งานจริงครบ 500
 
 
@@ -1322,16 +1606,16 @@ OmniAI ให้บริการเข้าถึง GPT-6-series API ฟร�
 
 **อันดับ**: 🎁 อันดับรีเลย์ฟรีของชุมชน (ฟรี · ความเป็นส่วนตัวต่ำ (ข้อมูลอาจถูกใช้เทรนโมเดล) ไม่เสถียรล่มบ่อย และช้ากว่า)
 
-[เปิดบริการ / สมัครสมาชิก →](https://t.me/xingchi66bot?start=inv_8111640723) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/xingchi/) · [⭐ 3.7 (6) · รีวิวและพูดคุย →](https://ai.6659993.xyz/t/site-xingchi)
+[เปิดบริการ / สมัครสมาชิก →](https://t.me/xingchi66bot?start=inv_8111640723) · [รายละเอียด](https://wangpanying.github.io/ai-coding-welfare/th/sites/xingchi/) · [⭐ 4 (8) · รีวิวและพูดคุย →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **เครดิตวันแรก / แพ็กเกจ**: $1000
-- **คะแนนรีวิว**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
+- **คะแนนรีวิว**: [⭐ 4 (8)](https://ai.6659993.xyz/t/site-xingchi)
 - **สมัครผ่านลิงก์แนะนำนี้**: $1000
 - **เครดิตรายวัน**: ไม่ได้ระบุต่อสาธารณะ
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 8132 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 1265 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: ตัวคูณ 0.25 ใช้ GPT6a ได้ พร้อมเครดิตจำนวนมาก ใช้ลิงก์แนะนำนี้เพื่อรับรางวัลสมัครใหม่
 
 
@@ -1377,8 +1661,8 @@ No referral code is configured here. Registration links contain no referral code
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.29
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7795 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 1004 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: สมัครผ่านลิงก์แนะนำแบบเต็ม คง aff= เช็กอินก่อนใช้งาน และใช้เอนด์พอยต์ OpenAI Responses ที่ https://jarvisai.to/v1
 
 
@@ -1468,8 +1752,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.30
 - **วิธีเข้าสู่ระบบ**: LinuxDO / อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7733 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 1330 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: เข้าร่วมกลุ่ม Telegram “keyruo公益” ผ่านลิงก์หน้านี้แล้วทักบอตเพื่อรับรหัสแลก 100 คะแนน จากนั้นสมัครที่ https://www.keyruo.com (หรือล็อกอินด้วย LINUX DO) แล้วนำไปแลกในหน้า “兑换”
 
 
@@ -1576,8 +1860,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: 0.2.29
 - **วิธีเข้าสู่ระบบ**: อีเมล / รหัสผ่าน
-- **ความหน่วง API**: 7765 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 1003 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: รีเฟรชเวลา 00:00 น. เวลาปักกิ่ง: “每日领取” เติมยอดให้ถึงโควตาประจำวัน (อย่างน้อย 200 หน่วยของเว็บไซต์ ไม่ทบยอด); แจกโค้ดโบนัสเวลา 16:00 น. และ 20:00 น. ที่ https://t.me/openminds_one
 
 
@@ -1626,7 +1910,7 @@ No referral code is configured here. Registration links contain no referral code
 - **สถานะ**: เข้าถึงได้
 - **เวอร์ชันแผงควบคุม**: init-20260918-cbda758f
 - **วิธีเข้าสู่ระบบ**: GitHub / LinuxDO
-- **ความหน่วง API**: 254 ms
+- **ความหน่วง API**: 245 ms
 - **อัปเดตข้อมูลล่าสุด**: 2026-09-23 14:55 UTC
 - **หมายเหตุ**: การสมัครต้องใช้บัญชี GitHub ที่มีอายุอย่างน้อย 1 ปี
 
@@ -1741,8 +2025,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **โบนัสแนะนำ**: $50
 - **เครดิตรายวัน**: $25/วัน · เช็กอินรายวัน
 - **สถานะ**: เข้าถึงได้
-- **ความหน่วง API**: 142 ms
-- **อัปเดตข้อมูลล่าสุด**: 2026-12-26 05:56 UTC
+- **ความหน่วง API**: 164 ms
+- **อัปเดตข้อมูลล่าสุด**: 2026-12-27 05:49 UTC
 - **หมายเหตุ**: การสมัครต้องใช้บัญชี LinuxDO ระดับ 2
 
 
@@ -1854,7 +2138,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 รับการแจ้งเตือนเมื่อเครดิตเปลี่ยน
 
-CI ตรวจสอบปลายทางสาธารณะทุก 6 ชั่วโมงและเทียบทุกฟิลด์กับสแนปช็อตก่อนหน้า (สะสมแล้ว 477 ตัวอย่าง ครอบคลุมราว 126.9 วัน) การปรับเครดิต เว็บล่ม/กลับมาใช้งาน และราคาโมเดลจะถูกบันทึกอัตโนมัติ:
+CI ตรวจสอบปลายทางสาธารณะทุก 6 ชั่วโมงและเทียบทุกฟิลด์กับสแนปช็อตก่อนหน้า (สะสมแล้ว 483 ตัวอย่าง ครอบคลุมราว 127.9 วัน) การปรับเครดิต เว็บล่ม/กลับมาใช้งาน และราคาโมเดลจะถูกบันทึกอัตโนมัติ:
 
 - คลิก Watch → Custom → Releases ที่มุมขวาบนของ GitHub เพื่อรับอีเมลแจ้งเตือนการเปลี่ยนแปลงสำคัญ
 - ติดตามผ่าน [ฟีด Atom (ภาษาจีน)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) ด้วยแอปอ่าน RSS, Feedly หรือบอต Telegram

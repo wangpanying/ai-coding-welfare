@@ -7,16 +7,16 @@
 <p align="center">بوابات مجتمعية وأرصدة API مجانية وباقات منخفضة التكلفة لـ Claude Code وCodex وأدوات البرمجة بالذكاء الاصطناعي الأخرى.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-21%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-blue" alt="المواقع">
-  <img src="https://img.shields.io/badge/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-11%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-7c5cff" alt="بوابة تجارية">
+  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-22%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-blue" alt="المواقع">
+  <img src="https://img.shields.io/badge/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-12%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-7c5cff" alt="بوابة تجارية">
   <img src="https://img.shields.io/badge/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-10%20%D9%85%D9%88%D9%82%D8%B9%D8%A7%D9%8B-10b981" alt="بوابة مجانية">
-  <img src="https://img.shields.io/badge/%D9%85%D8%AA%D8%A7%D8%AD-17%2F21-orange" alt="متاح">
+  <img src="https://img.shields.io/badge/%D9%85%D8%AA%D8%A7%D8%AD-22%2F22-brightgreen" alt="متاح">
   <img src="https://img.shields.io/badge/%D8%A3%D8%B9%D9%84%D9%89%20%D8%B1%D8%B5%D9%8A%D8%AF%20%D9%8A%D9%88%D9%85%201-%D8%AD%D8%AA%D9%89%20%241000-success" alt="أعلى رصيد يوم 1">
-  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--26%2005.57%20UTC-informational" alt="تحديث اللقطة">
+  <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-2026--12--27%2005.49%20UTC-informational" alt="تحديث اللقطة">
 </p>
 
 <p align="center">
-  <b>💼 قائمة البوابات التجارية:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API تسجيل</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router تسجيل</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode تسجيل</b></a> · <a href="https://redapi.vip/register"><b>Redapi تسجيل</b></a> · <a href="https://mirasim.ai/"><b>Mirasim تسجيل</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code تسجيل</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay تسجيل</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay تسجيل</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix تسجيل</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 تسجيل</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent تسجيل</b></a><br>
+  <b>💼 قائمة البوابات التجارية:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API تسجيل</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router تسجيل</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode تسجيل</b></a> · <a href="https://redapi.vip/register"><b>Redapi تسجيل</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux تسجيل</b></a> · <a href="https://mirasim.ai/"><b>Mirasim تسجيل</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code تسجيل</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay تسجيل</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay تسجيل</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix تسجيل</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 تسجيل</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent تسجيل</b></a><br>
   <b>🎁 قائمة البوابات المجانية العامة:</b> <a href="https://free.pirten.com/"><b>Pirten 开发者计划 تسجيل</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX تسجيل</b></a> · <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI تسجيل</b></a> · <a href="https://sub.omniai.cc/register"><b>OmniAI تسجيل</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 تسجيل</b></a> · <a href="https://jarvisai.to/register"><b>贾维斯 تسجيل</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO تسجيل</b></a> · <a href="https://openminds.one/register"><b>OpenMinds تسجيل</b></a> · <a href="https://agentrouter.org/register?aff=NVN4"><b>AgentRouter تسجيل</b></a> · <a href="https://anyrouter.top/register?aff=LEGK"><b>AnyRouter تسجيل</b></a>
 </p>
 
@@ -68,40 +68,221 @@
 
 ### 💼 قائمة البوابات التجارية
 
-> **11 مواقع** · تتطلب الدفع أو شحن الرصيد (يوفر بعضها رصيدًا تجريبيًا أو تسجيل حضور محدودًا). تتميز بخصوصية أفضل، واستقرار أعلى، وسرعة استجابة وتزامن أفضل للتطوير اليومي الأساسي.
+> **12 مواقع** · تتطلب الدفع أو شحن الرصيد (يوفر بعضها رصيدًا تجريبيًا أو تسجيل حضور محدودًا). تتميز بخصوصية أفضل، واستقرار أعلى، وسرعة استجابة وتزامن أفضل للتطوير اليومي الأساسي.
 
-| الموقع | الحالة | تقييم المستخدمين | أرصدة اليوم الأول / الباقة | تفصيل الرصيد | الأرصدة اليومية | البروتوكول | النماذج | تسجيل | رمز الدعوة | ملاحظات |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🔴 فشل الفحص | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 وحدات موقع (ليست USD)** | التسجيل 0.5 وحدات موقع (ليست USD) + أول تسجيل حضور 0.5 وحدات موقع (ليست USD) | 0.5 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini صور** | [فتح الخدمة / التسجيل ←](https://api.wuxiankeneng.top/register) | — | استخدم رابط الإحالة الكامل (احتفظ بـ aff=)؛ التحقق ببريد @qq.com فقط، نسبة شحن 1:1 باليوان RMB ومضاعِف نص افتراضي 0.12x مع فوترة مطابقة الذاكرة المخبأة |
-| **OpenDesign Router** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-opendesign-router) | **غير محدد علناً** | — | تتجدد باقات Go ضمن نوافذ متحركة مدتها 5h/7d؛ وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 و100+ نموذجاً** | [فتح الخدمة / التسجيل ←](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | مضمّن في الرابط | من فريق OpenDesign صاحب أكثر من 100K نجمة؛ بطاقة إعادة ضبط إضافية عند أول طلب مدفوع، وإعداد بنقرة واحدة عبر CC Switch، ودعم Alipay وVisa/Mastercard. |
-| **DoCode** | 🔴 فشل الفحص | [كتابة مراجعة](https://ai.6659993.xyz/t/site-docode) | **300 وحدات موقع (ليست USD)** | التسجيل 50 وحدات موقع (ليست USD) + مكافأة الإحالة 250 وحدات موقع (ليست USD) | سحب جوائز مجاني + قسائم خصم للشحن | Anthropic + OpenAI | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://docode.cc/register?aff=suPH) | `suPH` | انضم إلى مجموعة QQ لفتح المزيد من المزايا |
-| **Redapi** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-redapi) | **50 وحدات موقع (ليست USD) + 0.5 وحدات موقع (ليست USD) رصيد عام** | المطالبة بعد الانضمام إلى QQ وربط حسابك 50 وحدات موقع (ليست USD) + 0.5 وحدات موقع (ليست USD) رصيد عام | سجّل الحضور بالأمر /签到 في مجموعة QQ؛ تخضع المكافآت والشروط لقواعد المجموعة | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / نماذج صينية** | [فتح الخدمة / التسجيل ←](https://redapi.vip/register) | — | مجموعة QQ 894796942: أرسل “/绑定” مع بريد التسجيل للمطالبة؛ مطالبة واحدة لكل حساب موقع وحساب QQ |
-| **Mirasim** | 🔴 فشل الفحص | [كتابة مراجعة](https://ai.6659993.xyz/t/site-mirasim) | **$5** | أكمل Get started $5 | غير محدد علناً | عميل Mirasim | **Claude / GPT / Gemini / Kimi / DeepSeek إلخ** | [فتح الخدمة / التسجيل ←](https://mirasim.ai/) | — | تصل شرائح الإحالة إلى 300 رصيد، أي نحو US$3,000 من استخدام GPT بمعدل 10× المؤقت لرموز GPT-6.2 |
-| **Happy Code** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-happycode) | **$100** | التسجيل $100 | غير محدد علناً | تحقق من لوحة التحكم | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://happycodeai.com/register) | — | انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد |
-| **Prime Relay** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-primerelay) | **$20** | التسجيل $20 | يدعم تسجيل الحضور اليومي | OpenAI | **Claude / GPT إلخ** | [فتح الخدمة / التسجيل ←](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | مضمّن في الرابط | يجب الانضمام إلى مجموعة QQ 239561070 |
-| **Codex Relay** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | التسجيل $10 | غير محدد علناً | تحقق من لوحة التحكم | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://codex-relay.codes/register?aff=UjvP) | مضمّن في الرابط | — |
-| **Matrix** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-matrix) | **غير محدد علناً** | — | غير محدد علناً | متوافق مع OpenAI | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | مضمّن في الرابط | — |
-| **万家灯火** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام** | المطالبة بعد الانضمام إلى QQ وربط حسابك 50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام | بعد شحن CNY 10: مبلغ عشوائي CNY 0.1–1 في الرصيد العام لكل حضور يومي | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / نماذج صينية** | [فتح الخدمة / التسجيل ←](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | مضمّن في الرابط | انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام |
-| **Claude Agent** | 🔴 فشل الفحص | [كتابة مراجعة](https://ai.6659993.xyz/t/site-claudeagent) | **غير محدد علناً** | — | بدون تسجيل حضور | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [فتح الخدمة / التسجيل ←](https://claudeagent.com.cn/sign-up) | — | أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام. |
+<table width="100%">
+<thead>
+<tr><th width="20%">الموقع · تقييم المستخدمين</th><th width="34%">أرصدة اليوم الأول / الباقة · الأرصدة اليومية</th><th width="27%">البروتوكول · النماذج</th><th width="19%" align="center">تسجيل · رمز الدعوة</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>无限可能 API</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-wuxiankeneng">⭐ 5 (3)</a></sub></td>
+<td><b>1 وحدات موقع (ليست USD)</b><br><sub>تفصيل الرصيد: التسجيل 0.5 وحدات موقع (ليست USD) + أول تسجيل حضور 0.5 وحدات موقع (ليست USD)</sub><br><sub>الأرصدة اليومية: 0.5 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini صور</b></td>
+<td align="center"><a href="https://api.wuxiankeneng.top/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> استخدم رابط الإحالة الكامل (احتفظ بـ aff=)؛ التحقق ببريد @qq.com فقط، نسبة شحن 1:1 باليوان RMB ومضاعِف نص افتراضي 0.12x مع فوترة مطابقة الذاكرة المخبأة</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenDesign Router</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-opendesign-router">كتابة مراجعة</a></sub></td>
+<td><b>غير محدد علناً</b><br><sub>الأرصدة اليومية: تتجدد باقات Go ضمن نوافذ متحركة مدتها 5h/7d؛ وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام.</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 و100+ نموذجاً</b></td>
+<td align="center"><a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> من فريق OpenDesign صاحب أكثر من 100K نجمة؛ بطاقة إعادة ضبط إضافية عند أول طلب مدفوع، وإعداد بنقرة واحدة عبر CC Switch، ودعم Alipay وVisa/Mastercard.</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>DoCode</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-docode">كتابة مراجعة</a></sub></td>
+<td><b>300 وحدات موقع (ليست USD)</b><br><sub>تفصيل الرصيد: التسجيل 50 وحدات موقع (ليست USD) + مكافأة الإحالة 250 وحدات موقع (ليست USD)</sub><br><sub>الأرصدة اليومية: سحب جوائز مجاني + قسائم خصم للشحن</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://docode.cc/register?aff=suPH"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: <code>suPH</code></sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> انضم إلى مجموعة QQ لفتح المزيد من المزايا</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Redapi</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-redapi">كتابة مراجعة</a></sub></td>
+<td><b>50 وحدات موقع (ليست USD) + 0.5 وحدات موقع (ليست USD) رصيد عام</b><br><sub>تفصيل الرصيد: المطالبة بعد الانضمام إلى QQ وربط حسابك 50 وحدات موقع (ليست USD) + 0.5 وحدات موقع (ليست USD) رصيد عام</sub><br><sub>الأرصدة اليومية: سجّل الحضور بالأمر /签到 في مجموعة QQ؛ تخضع المكافآت والشروط لقواعد المجموعة</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / نماذج صينية</b></td>
+<td align="center"><a href="https://redapi.vip/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> مجموعة QQ 894796942: أرسل “/绑定” مع بريد التسجيل للمطالبة؛ مطالبة واحدة لكل حساب موقع وحساب QQ</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>LLMlux</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-llmlux">كتابة مراجعة</a></sub></td>
+<td><b>¥0.6</b><br><sub>تفصيل الرصيد: التسجيل ¥0.5 + أول تسجيل حضور ¥0.1</sub><br><sub>الأرصدة اليومية: ¥0.1/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno و310 نموذجاً</b></td>
+<td align="center"><a href="https://llmlux.com/login?c=c_g7niflo2"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> استخدم رابط الإحالة الكامل (احتفظ بـ c=c_g7niflo2)؛ التسعير باليوان الصيني بنظام الدفع حسب الاستخدام (وليس بالدولار)؛ التسجيل عبر البريد ورمز التحقق أو Google مع تحقق Cloudflare؛ أسعار 310 نموذجاً دون تسجيل دخول في <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Mirasim</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-mirasim">كتابة مراجعة</a></sub></td>
+<td><b>$5</b><br><sub>تفصيل الرصيد: أكمل Get started $5</sub><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>عميل Mirasim</code><br><b>Claude / GPT / Gemini / Kimi / DeepSeek إلخ</b></td>
+<td align="center"><a href="https://mirasim.ai/"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> تصل شرائح الإحالة إلى 300 رصيد، أي نحو US$3,000 من استخدام GPT بمعدل 10× المؤقت لرموز GPT-6.2</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Happy Code</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-happycode">كتابة مراجعة</a></sub></td>
+<td><b>$100</b><br><sub>تفصيل الرصيد: التسجيل $100</sub><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>تحقق من لوحة التحكم</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://happycodeai.com/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Prime Relay</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-primerelay">كتابة مراجعة</a></sub></td>
+<td><b>$20</b><br><sub>تفصيل الرصيد: التسجيل $20</sub><br><sub>الأرصدة اليومية: يدعم تسجيل الحضور اليومي</sub></td>
+<td><code>OpenAI</code><br><b>Claude / GPT إلخ</b></td>
+<td align="center"><a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> يجب الانضمام إلى مجموعة QQ 239561070</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Codex Relay</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-codex-relay">كتابة مراجعة</a></sub></td>
+<td><b>$10</b><br><sub>تفصيل الرصيد: التسجيل $10</sub><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>تحقق من لوحة التحكم</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://codex-relay.codes/register?aff=UjvP"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Matrix</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-matrix">كتابة مراجعة</a></sub></td>
+<td><b>غير محدد علناً</b><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>متوافق مع OpenAI</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>万家灯火</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">كتابة مراجعة</a></sub></td>
+<td><b>50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</b><br><sub>تفصيل الرصيد: المطالبة بعد الانضمام إلى QQ وربط حسابك 50 وحدات موقع (ليست USD) + ¥2 رصيد تجريبي عام</sub><br><sub>الأرصدة اليومية: بعد شحن CNY 10: مبلغ عشوائي CNY 0.1–1 في الرصيد العام لكل حضور يومي</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / نماذج صينية</b></td>
+<td align="center"><a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Claude Agent</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-claudeagent">كتابة مراجعة</a></sub></td>
+<td><b>غير محدد علناً</b><br><sub>الأرصدة اليومية: بدون تسجيل حضور</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax</b></td>
+<td align="center"><a href="https://claudeagent.com.cn/sign-up"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام.</sub></td></tr>
+</tbody>
+</table>
 
 ### 🎁 قائمة البوابات المجانية العامة
 
 > **10 مواقع** · مجانية عبر هدايا التسجيل أو تسجيل الحضور اليومي أو الحصص المجانية أو برامج ترخيص البيانات. لكن الخصوصية ضعيفة عمومًا (قد تُستخدم بيانات الطلبات لتدريب أو تقييم النماذج)، وتتعرض لانقطاعات مفاجئة متكررة وتكون أبطأ عادةً — تُنصح فقط للتجربة المجانية والمشاريع الشخصية غير الحساسة.
 
-| الموقع | الحالة | تقييم المستخدمين | أرصدة اليوم الأول / الباقة | تفصيل الرصيد | الأرصدة اليومية | البروتوكول | النماذج | تسجيل | رمز الدعوة | ملاحظات |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-pirten) | **غير محدد علناً** | — | حصة غير محدودة افتراضيًا (يتغير التزامن تلقائيًا من 2 إلى 32 حسب نسبة اجتياز الجلسات؛ دون تسجيل حضور يومي). | Anthropic + OpenAI | **gpt-6.3-astra** | [فتح الخدمة / التسجيل ←](https://free.pirten.com/) | — | استخدم https://free.pirten.com/ (أبقِ ref=)؛ بريد @qq.com فقط، للعمر 18+ مع كتابة موافقة ترخيص البيانات يدويًا (تخزين OVH فرنسا/أمريكا)؛ نص فقط ولمشاريع شخصية غير حساسة، تزامن 2–32 |
-| **12ZX** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-12zx) | **≈100 وحدات موقع (ليست USD)** | أول تسجيل حضور ≈100 وحدات موقع (ليست USD) | ≈100 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [فتح الخدمة / التسجيل ←](https://www.12zx.net/auth?mode=register&via=main) | مضمّن في الرابط | سجّل عبر https://www.12zx.net/auth?mode=register&amp;via=main (احتفظ بـ ref=) ثم سجّل الدخول إلى https://api.12zx.net عبر OIDC للموقع الرئيسي؛ OpenAI /v1/responses فقط (/v1/messages و/v1/chat/completions معطّلة)؛ للبرمجة فقط مع جمع افتراضي للبيانات وصلاحية 24h للرموز بعد الاستبدال |
-| **ChatflowsAI** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-chatflowsai) | **50 وحدات موقع (ليست USD)** | أول تسجيل حضور 50 وحدات موقع (ليست USD) | 50 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي | تحقق من لوحة التحكم | **GPT-6.2 سلسلة** | [فتح الخدمة / التسجيل ←](https://ai.chatflowsai.com/register) | — | احصل على رمز دعوة التسجيل بالانضمام إلى مجموعة Telegram https://t.me/+FSgo-MTBEN5hNGY0 ومراسلة البوت؛ aff هنا لربط المُحيل فقط. راسل البوت لرصيد الوافد الجديد والحضور الساعي (3 وحدات/ساعة، 24 مرة/يوم؛ دون إزعاج بالمجموعة)؛ وتمنح لوحة التحكم أيضاً حضوراً يومياً بقيمة 50 وحدة موقع من 12:00 بتوقيت بكين |
-| **OmniAI** | 🟢 متاح | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **غير محدد علناً** | — | غير محدد علناً | تحقق من لوحة التحكم | **GPT-6 سلسلة** | [فتح الخدمة / التسجيل ←](https://sub.omniai.cc/register) | — | رمز الدعوة من @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot)؛ سجّل عبر رابط هذه الصفحة لتحصل على 800 وحدة موقع بعد أول استدعاء صالح، و1000 أخرى بعد إنفاق صالح بقيمة 500 |
-| **星驰管家** | 🟢 متاح | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | سجّل عبر رابط الإحالة هذا $1000 | غير محدد علناً | تحقق من بوت Telegram | **GPT6a** | [فتح الخدمة / التسجيل ←](https://t.me/xingchi66bot?start=inv_8111640723) | مضمّن في الرابط | مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل |
-| **贾维斯** | 🟢 متاح | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | أول تسجيل حضور ≈$300 | ≈$300/يوم · تسجيل الحضور اليومي | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [فتح الخدمة / التسجيل ←](https://jarvisai.to/register) | — | سجّل عبر رابط الإحالة الكامل، احتفظ بـ aff=، سجّل الحضور أولاً، واستخدم نقطة نهاية OpenAI Responses على https://jarvisai.to/v1 |
-| **KEY RUO** | 🟢 متاح | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 نقاط** | رمز استرداد من مجموعة Telegram 100 نقاط + أول تسجيل حضور 100 نقاط | 100 نقاط/يوم · تسجيل الحضور اليومي | Anthropic + OpenAI | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://t.me/+D78ZY7g6x4MzNDBh) | — | انضم إلى مجموعة Telegram “keyruo公益” عبر رابط هذه الصفحة وراسل البوت للحصول على رمز استرداد 100 نقطة، ثم سجّل على https://www.keyruo.com (أو ادخل بـ LINUX DO) واسترده في صفحة “兑换” |
-| **OpenMinds** | 🟢 متاح | [كتابة مراجعة](https://ai.6659993.xyz/t/site-openminds) | **200 وحدات موقع (ليست USD)** | الحصة اليومية (تُعاد يومياً دون ترحيل) 200 وحدات موقع (ليست USD) | 200 وحدات موقع (ليست USD)/يوم · الحصة اليومية (تُعاد يومياً دون ترحيل) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [فتح الخدمة / التسجيل ←](https://openminds.one/register) | — | يتجدّد 00:00 بتوقيت بكين: “每日领取” تكمل رصيدك إلى حصة اليوم (200 وحدة موقع على الأقل دون ترحيل)؛ رموز مكافآت الساعة 16:00 و20:00 في https://t.me/openminds_one |
-| **AgentRouter** | 🟢 متاح | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | التسجيل $100 + مكافأة الإحالة $50 + أول تسجيل حضور $25 | $25/يوم · تسجيل الحضور اليومي | Anthropic + OpenAI | 4 متاح عام | [فتح الخدمة / التسجيل ←](https://agentrouter.org/register?aff=NVN4) | مضمّن في الرابط | يتطلب التسجيل حساب GitHub عمره سنة واحدة على الأقل |
-| **AnyRouter** | 🟢 متاح | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | التسجيل $75 + مكافأة الإحالة $50 + أول تسجيل حضور $25 | $25/يوم · تسجيل الحضور اليومي | Anthropic + OpenAI | تحقق من لوحة التحكم | [فتح الخدمة / التسجيل ←](https://anyrouter.top/register?aff=LEGK) | مضمّن في الرابط | يتطلب التسجيل حساب LinuxDO من المستوى 2 |
+<table width="100%">
+<thead>
+<tr><th width="20%">الموقع · تقييم المستخدمين</th><th width="34%">أرصدة اليوم الأول / الباقة · الأرصدة اليومية</th><th width="27%">البروتوكول · النماذج</th><th width="19%" align="center">تسجيل · رمز الدعوة</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>Pirten 开发者计划</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-pirten">كتابة مراجعة</a></sub></td>
+<td><b>غير محدد علناً</b><br><sub>الأرصدة اليومية: حصة غير محدودة افتراضيًا (يتغير التزامن تلقائيًا من 2 إلى 32 حسب نسبة اجتياز الجلسات؛ دون تسجيل حضور يومي).</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>gpt-6.3-astra</b></td>
+<td align="center"><a href="https://free.pirten.com/"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> استخدم <a href="https://free.pirten.com/">https://free.pirten.com/</a> (أبقِ ref=)؛ بريد @qq.com فقط، للعمر 18+ مع كتابة موافقة ترخيص البيانات يدويًا (تخزين OVH فرنسا/أمريكا)؛ نص فقط ولمشاريع شخصية غير حساسة، تزامن 2–32</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>12ZX</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-12zx">كتابة مراجعة</a></sub></td>
+<td><b>≈100 وحدات موقع (ليست USD)</b><br><sub>تفصيل الرصيد: أول تسجيل حضور ≈100 وحدات موقع (ليست USD)</sub><br><sub>الأرصدة اليومية: ≈100 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex</b></td>
+<td align="center"><a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> سجّل عبر <a href="https://www.12zx.net/auth?mode=register&amp;via=main">https://www.12zx.net/auth?mode=register&amp;via=main</a> (احتفظ بـ ref=) ثم سجّل الدخول إلى <a href="https://api.12zx.net/">https://api.12zx.net</a> عبر OIDC للموقع الرئيسي؛ OpenAI /v1/responses فقط (/v1/messages و/v1/chat/completions معطّلة)؛ للبرمجة فقط مع جمع افتراضي للبيانات وصلاحية 24h للرموز بعد الاستبدال</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>ChatflowsAI</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-chatflowsai">كتابة مراجعة</a></sub></td>
+<td><b>50 وحدات موقع (ليست USD)</b><br><sub>تفصيل الرصيد: أول تسجيل حضور 50 وحدات موقع (ليست USD)</sub><br><sub>الأرصدة اليومية: 50 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>تحقق من لوحة التحكم</code><br><b>GPT-6.2 سلسلة</b></td>
+<td align="center"><a href="https://ai.chatflowsai.com/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> احصل على رمز دعوة التسجيل بالانضمام إلى مجموعة Telegram <a href="https://t.me/+FSgo-MTBEN5hNGY0">https://t.me/+FSgo-MTBEN5hNGY0</a> ومراسلة البوت؛ aff هنا لربط المُحيل فقط. راسل البوت لرصيد الوافد الجديد والحضور الساعي (3 وحدات/ساعة، 24 مرة/يوم؛ دون إزعاج بالمجموعة)؛ وتمنح لوحة التحكم أيضاً حضوراً يومياً بقيمة 50 وحدة موقع من 12:00 بتوقيت بكين</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OmniAI</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></sub></td>
+<td><b>غير محدد علناً</b><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>تحقق من لوحة التحكم</code><br><b>GPT-6 سلسلة</b></td>
+<td align="center"><a href="https://sub.omniai.cc/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> رمز الدعوة من @OmniAI_cc_Assistant_Bot (<a href="https://t.me/OmniAI_cc_Assistant_Bot">https://t.me/OmniAI_cc_Assistant_Bot</a>)؛ سجّل عبر رابط هذه الصفحة لتحصل على 800 وحدة موقع بعد أول استدعاء صالح، و1000 أخرى بعد إنفاق صالح بقيمة 500</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>星驰管家</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4 (8)</a></sub></td>
+<td><b>$1000</b><br><sub>تفصيل الرصيد: سجّل عبر رابط الإحالة هذا $1000</sub><br><sub>الأرصدة اليومية: غير محدد علناً</sub></td>
+<td><code>تحقق من بوت Telegram</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>贾维斯</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-jarvis">⭐ 2 (1)</a></sub></td>
+<td><b>≈$300</b><br><sub>تفصيل الرصيد: أول تسجيل حضور ≈$300</sub><br><sub>الأرصدة اليومية: ≈$300/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>OpenAI</code><br><b>gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra</b></td>
+<td align="center"><a href="https://jarvisai.to/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> سجّل عبر رابط الإحالة الكامل، احتفظ بـ aff=، سجّل الحضور أولاً، واستخدم نقطة نهاية OpenAI Responses على <a href="https://jarvisai.to/v1">https://jarvisai.to/v1</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>KEY RUO</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></sub></td>
+<td><b>200 نقاط</b><br><sub>تفصيل الرصيد: رمز استرداد من مجموعة Telegram 100 نقاط + أول تسجيل حضور 100 نقاط</sub><br><sub>الأرصدة اليومية: 100 نقاط/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> انضم إلى مجموعة Telegram “keyruo公益” عبر رابط هذه الصفحة وراسل البوت للحصول على رمز استرداد 100 نقطة، ثم سجّل على <a href="https://www.keyruo.com/">https://www.keyruo.com</a> (أو ادخل بـ LINUX DO) واسترده في صفحة “兑换”</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenMinds</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-openminds">كتابة مراجعة</a></sub></td>
+<td><b>200 وحدات موقع (ليست USD)</b><br><sub>تفصيل الرصيد: الحصة اليومية (تُعاد يومياً دون ترحيل) 200 وحدات موقع (ليست USD)</sub><br><sub>الأرصدة اليومية: 200 وحدات موقع (ليست USD)/يوم · الحصة اليومية (تُعاد يومياً دون ترحيل)</sub></td>
+<td><code>Codex CLI</code><br><b>gpt-6.1-sol / gpt-6-astra</b></td>
+<td align="center"><a href="https://openminds.one/register"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>رمز الدعوة: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> يتجدّد 00:00 بتوقيت بكين: “每日领取” تكمل رصيدك إلى حصة اليوم (200 وحدة موقع على الأقل دون ترحيل)؛ رموز مكافآت الساعة 16:00 و20:00 في <a href="https://t.me/openminds_one">https://t.me/openminds_one</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AgentRouter</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></sub></td>
+<td><b>$175</b><br><sub>تفصيل الرصيد: التسجيل $100 + مكافأة الإحالة $50 + أول تسجيل حضور $25</sub><br><sub>الأرصدة اليومية: $25/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>Anthropic + OpenAI</code><br>4 متاح عام</td>
+<td align="center"><a href="https://agentrouter.org/register?aff=NVN4"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> يتطلب التسجيل حساب GitHub عمره سنة واحدة على الأقل</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AnyRouter</b><br>🟢 متاح<br><sub><a href="https://ai.6659993.xyz/t/site-anyrouter">⭐ 5 (2)</a></sub></td>
+<td><b>$150</b><br><sub>تفصيل الرصيد: التسجيل $75 + مكافأة الإحالة $50 + أول تسجيل حضور $25</sub><br><sub>الأرصدة اليومية: $25/يوم · تسجيل الحضور اليومي</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>تحقق من لوحة التحكم</sub></td>
+<td align="center"><a href="https://anyrouter.top/register?aff=LEGK"><b>فتح الخدمة / التسجيل ←</b></a><br><sub>مضمّن في الرابط</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>ملاحظات:</b> يتطلب التسجيل حساب LinuxDO من المستوى 2</sub></td></tr>
+</tbody>
+</table>
 
-> **تحديث اللقطة:** `2026-12-26 05:57 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
+> **تحديث اللقطة:** `2026-12-27 05:49 UTC` · رصيد اليوم الأول = التسجيل + الإحالة + أول تسجيل حضور (أو حصة يومية واحدة). الأرصدة أرصدة خدمات منفصلة وليست نقداً. تُستثنى النقاط ووحدات الموقع والباقات المدفوعة والخدمات المؤرشفة وذات التسجيل المغلق من إجمالي الدولار. قد تختلف الشروط والمكافآت الفعلية.
 >
 > يأتي «تقييم المستخدمين» من [منتدى Tokenhub FREE](https://ai.6659993.xyz/ratings) ويحتسب الأعضاء الموثقين فقط ويتحدث مع هذه الصفحة. لا يمكن للمشغلين تقييم خدماتهم أو الدفع لتغيير التقييم.
 >
@@ -133,9 +314,9 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 تفاصيل الخدمات
 
-> **💼 قائمة البوابات التجارية — التفاصيل (11 مواقع)** — مدفوعة · خصوصية أفضل، أكثر استقرارًا وأسرع
+> **💼 قائمة البوابات التجارية — التفاصيل (12 مواقع)** — مدفوعة · خصوصية أفضل، أكثر استقرارًا وأسرع
 
-### 🔴 无限可能 API
+### 🟢 无限可能 API
 
 > منصة Sub2API تمنح 0.5 وحدة موقع عند التسجيل و0.5 وحدة موقع بالحضور اليومي، مع مضاعِف افتراضي 0.12x لمجموعة النصوص وواجهة OpenAI Responses API ونماذج صور.
 
@@ -145,17 +326,16 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 [فتح الخدمة / التسجيل ←](https://api.wuxiankeneng.top/register) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/wuxiankeneng/) · [⭐ 5 (3) · التقييمات والنقاش ←](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
-> بيانات مخبأة: لم يحصل آخر فحص على لقطة حديثة. آخر لقطة ناجحة: 2026-12-25 22:57 UTC.
 
 - **أرصدة اليوم الأول / الباقة**: 1 وحدات موقع (ليست USD)
 - **تقييم المستخدمين**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **التسجيل**: 0.5 وحدات موقع (ليست USD)
 - **الأرصدة اليومية**: 0.5 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي
-- **الحالة**: فشل الفحص
+- **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.27
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 10496 ms
-- **تحديث اللقطة**: 2026-12-25 22:57 UTC
+- **زمن استجابة API**: 674 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: استخدم رابط الإحالة الكامل (احتفظ بـ aff=)؛ التحقق ببريد @qq.com فقط، نسبة شحن 1:1 باليوان RMB ومضاعِف نص افتراضي 0.12x مع فوترة مطابقة الذاكرة المخبأة
 
 
@@ -240,8 +420,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-opendesign-router)
 - **الأرصدة اليومية**: تتجدد باقات Go ضمن نوافذ متحركة مدتها 5h/7d؛ وخصم 80% على DeepSeek V4.1 Flash بنظام الدفع حسب الاستخدام.
 - **الحالة**: متاح
-- **زمن استجابة API**: 250 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 319 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: من فريق OpenDesign صاحب أكثر من 100K نجمة؛ بطاقة إعادة ضبط إضافية عند أول طلب مدفوع، وإعداد بنقرة واحدة عبر CC Switch، ودعم Alipay وVisa/Mastercard.
 
 
@@ -330,7 +510,7 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 ---
 
-### 🔴 DoCode
+### 🟢 DoCode
 
 > بوابة New API بخدمات Claude وGPT؛ تستخدم المكافآت وحدات موقع داخلية وليست دولارات أمريكية.
 
@@ -340,17 +520,16 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 [فتح الخدمة / التسجيل ←](https://docode.cc/register?aff=suPH) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/docode/) · [كتابة مراجعة ←](https://ai.6659993.xyz/t/site-docode)
 
-> بيانات مخبأة: لم يحصل آخر فحص على لقطة حديثة. آخر لقطة ناجحة: 2026-12-25 22:57 UTC.
 
 - **أرصدة اليوم الأول / الباقة**: 300 وحدات موقع (ليست USD)
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-docode)
 - **التسجيل**: 50 وحدات موقع (ليست USD)
 - **مكافأة الإحالة**: 250 وحدات موقع (ليست USD)
 - **الأرصدة اليومية**: سحب جوائز مجاني + قسائم خصم للشحن
-- **الحالة**: فشل الفحص
+- **الحالة**: متاح
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 10494 ms
-- **تحديث اللقطة**: 2026-12-25 22:57 UTC
+- **زمن استجابة API**: 617 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ لفتح المزيد من المزايا
 
 
@@ -459,8 +638,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.1
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7832 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 588 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: مجموعة QQ 894796942: أرسل “/绑定” مع بريد التسجيل للمطالبة؛ مطالبة واحدة لكل حساب موقع وحساب QQ
 
 
@@ -548,7 +727,113 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Mirasim
+### 🟢 LLMlux
+
+> بوابة متعددة النماذج منخفضة التكلفة بنظام الدفع حسب الاستخدام تضم 310 نموذجاً (Claude وGPT وGemini وDeepSeek وGLM إضافةً إلى نماذج الصور والفيديو والموسيقى مثل Kling وSeedance وPixVerse وSuno وSeedream)؛ مكافأة تسجيل ¥0.5 وتسجيل دخول يومي ¥0.1 تراكمي دون انتهاء صلاحية (باليوان الصيني لا الدولار)، مع دعم أصلي لبروتوكولي Anthropic وOpenAI ومساحة عمل ويب مدمجة.
+
+<a href="https://llmlux.com/login?c=c_g7niflo2"><img src="https://img.shields.io/badge/%D8%B3%D8%AC%D9%91%D9%84%20%D8%A7%D9%84%D8%A2%D9%86-LLMlux-brightgreen?style=for-the-badge" alt="سجّل الآن LLMlux"></a>
+
+**القائمة**: 💼 قائمة البوابات التجارية (مدفوعة · خصوصية أفضل، أكثر استقرارًا وأسرع)
+
+[فتح الخدمة / التسجيل ←](https://llmlux.com/login?c=c_g7niflo2) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/llmlux/) · [كتابة مراجعة ←](https://ai.6659993.xyz/t/site-llmlux)
+
+
+- **أرصدة اليوم الأول / الباقة**: ¥0.6
+- **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-llmlux)
+- **التسجيل**: ¥0.5
+- **الأرصدة اليومية**: ¥0.1/يوم · تسجيل الحضور اليومي
+- **الحالة**: متاح
+- **زمن استجابة API**: 1176 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
+- **ملاحظات**: استخدم رابط الإحالة الكامل (احتفظ بـ c=c_g7niflo2)؛ التسعير باليوان الصيني بنظام الدفع حسب الاستخدام (وليس بالدولار)؛ التسجيل عبر البريد ورمز التحقق أو Google مع تحقق Cloudflare؛ أسعار 310 نموذجاً دون تسجيل دخول في https://llmlux.com/pricing
+
+
+#### متطلبات التسجيل
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. افتح رابط الإحالة الكامل https://llmlux.com/login?c=c_g7niflo2 مع الإبقاء على c=c_g7niflo2 (لا يلزم إدخال رمز دعوة يدوياً). يدعم التسجيل عبر البريد الإلكتروني ورمز التحقق أو تسجيل الدخول السريع عبر Google، مع اجتياز تحقق Cloudflare والموافقة على اتفاقية المستخدم.
+
+#### المكافآت والقيود والتنبيهات المهمة
+
+الرصيد مقوّم باليوان الصيني (CNY بنسبة 1:1) وليس بالدولار الأمريكي: ¥0.5 يعادل نحو 0.07 USD (يكفي لإنشاء صورتين تقريباً أو أكثر من مئة جولة محادثة على النماذج الخفيفة)، ويضيف تسجيل الحضور اليومي ¥0.1 يتراكم دون تصفير. وبما أن الموقع مصمم كخدمة دفع حسب الاستخدام منخفضة التكلفة لا كمجمّع رصيد مجاني كبير، يُعرض الرصيد باليوان ويُستبعد من إجمالي الدولار. جميع النماذج الـ 310 وأسعارها منشورة علناً دون تسجيل دخول على https://llmlux.com/pricing، وتوثيق الواجهة البرمجية متاح على https://llmlux.com/docs. يدعم الاتصال المباشر ببروتوكولي Anthropic عبر https://llmlux.com لـ Claude Code (/v1/messages) وOpenAI عبر https://llmlux.com/v1 لـ Codex وSDKs (/v1/chat/completions و/v1/responses). كما تشترك مساحة عمل الويب للمحادثة والصور والفيديو والموسيقى في الرصيد نفسه مع الـ API. نظراً لأن اللوحة مخصصة ولا تحتوي على /api/status أو /api/pricing ويمنع robots.txt المسار /api/، يقتصر الفحص الآلي على /v1/models (استجابة HTTP 401 دون مفتاح تؤكد عمل البوابة). تم التحقق في 2026-12-26 من استجابة HTTP 200 على الصفحة الرئيسية و/login?c=c_g7niflo2 و/pricing و/docs، وHTTP 401 على /v1/models و/v1/messages و/v1/chat/completions و/v1/responses؛ وتستند مبالغ ¥0.5 و¥0.1 إلى بيانات الإدراج ولم تُختبر بحساب مسجّل.
+
+#### إعداد العميل
+
+أنشئ مفتاح API في لوحة تحكم الخدمة واستخدم فقط نموذجاً مدرجاً لحسابك. عناوين الأساس لـ Anthropic لا تتضمن /v1؛ بينما تتضمنها عادةً عناوين OpenAI المتوافقة. وجود نقطة نهاية لبروتوكول لا يضمن دعم كل نموذج أو عميل.
+
+<details open><summary><b>Claude Code (متوافق مع Anthropic، عنوان Base URL بدون /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://llmlux.com"
+export ANTHROPIC_AUTH_TOKEN="مفتاح_API_الخاص_بك"
+export ANTHROPIC_MODEL="<تحقق من معرف النموذج في لوحة التحكم>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://llmlux.com"
+$env:ANTHROPIC_AUTH_TOKEN = "مفتاح_API_الخاص_بك"
+$env:ANTHROPIC_MODEL = "<تحقق من معرف النموذج في لوحة التحكم>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (متوافق مع OpenAI، أضفه إلى ~/.codex/config.toml)</b></summary>
+
+```toml
+model = "<تحقق من معرف النموذج في لوحة التحكم>"
+model_provider = "llmlux"
+
+[model_providers.llmlux]
+name = "LLMlux"
+base_url = "https://llmlux.com/v1"
+env_key = "LLMLUX_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor والعملاء العامون</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="مفتاح_API_الخاص_بك", base_url="https://llmlux.com/v1")
+resp = client.chat.completions.create(model="<تحقق من معرف النموذج في لوحة التحكم>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+اضبط Base URL = `https://llmlux.com/v1` وAPI Key = المفتاح المنشأ في لوحة التحكم.
+
+</details>
+
+<details><summary><b>اختبار الاتصال الذاتي</b></summary>
+
+```bash
+curl -s "https://llmlux.com/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<تحقق من معرف النموذج في لوحة التحكم>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://llmlux.com`
+- OpenAI Base URL: `https://llmlux.com/v1`
+- [وثائق المزوّد (قد تكون بالصينية)](https://llmlux.com/docs)
+
+#### لقطة النماذج العامة
+
+تُعرض النماذج التي أعادتها اللقطة العامة فقط؛ نقص البيانات لا يعني عدم وجود نماذج. تحقّق من الأسعار الحالية ومجموعات الحساب والتوافر في لوحة التحكم. أسعار الطلب الواحد ليست أسعار رموز.
+
+غير محدد علناً
+
+[ملاحظات المصدر الكاملة (بالصينية)](https://wangpanying.github.io/ai-coding-welfare/sites/llmlux/)
+
+---
+
+### 🟢 Mirasim
 
 > مساحة عمل برمجية متعددة الوكلاء. تصل شرائح الإحالة إلى 300 رصيد (1 رصيد = US$1)؛ وبمعدل GPT-6.2 المؤقت 10× للرموز يعادل ذلك نحو US$3,000 من استخدام GPT. يمكن للمستخدمين الجدد عبر هذا الرابط الحصول على ما يصل إلى 15 رصيداً.
 
@@ -563,9 +848,9 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-mirasim)
 - **أكمل Get started**: $5
 - **الأرصدة اليومية**: غير محدد علناً
-- **الحالة**: فشل الفحص
-- **زمن استجابة API**: 10495 ms
-- **تحديث اللقطة**: 2026-12-26 05:57 UTC
+- **الحالة**: متاح
+- **زمن استجابة API**: 3076 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: تصل شرائح الإحالة إلى 300 رصيد، أي نحو US$3,000 من استخدام GPT بمعدل 10× المؤقت لرموز GPT-6.2
 
 
@@ -610,10 +895,10 @@ No referral code is configured here. Registration links contain no referral code
 - **التسجيل**: $100
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **إصدار اللوحة**: 0.0.160
+- **إصدار اللوحة**: 0.0.161
 - **طرق تسجيل الدخول**: OIDC (NodeLoc) / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 6806 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 1988 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 367746547 واطلب من مالك المجموعة حزمة التجربة للوافدين الجدد
 
 
@@ -657,8 +942,8 @@ No referral code is configured here. Registration links contain no referral code
 - **التسجيل**: $20
 - **الأرصدة اليومية**: يدعم تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 6839 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 2112 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: يجب الانضمام إلى مجموعة QQ 239561070
 
 
@@ -741,8 +1026,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **التسجيل**: $10
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 6930 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 2865 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 
 
 #### متطلبات التسجيل
@@ -784,8 +1069,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-matrix)
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 199 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 211 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 
 
 #### متطلبات التسجيل
@@ -831,8 +1116,8 @@ No referral code is configured here. Registration links contain no referral code
 - **الحالة**: متاح
 - **إصدار اللوحة**: 2.32.1
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 6286 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 2867 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: انضم إلى مجموعة QQ 1064350952 واربط QQ للمطالبة؛ تغطي 50 وحدة مجموعة GPT المحددة لشهر واحد فقط، بينما أرصدة التجربة والحضور رصيد عام
 
 
@@ -920,7 +1205,7 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Claude Agent
+### 🟢 Claude Agent
 
 > تقدم المجموعة الترويجية المؤقتة نماذج Flash من DeepSeek وGLM وMiniMax. ويتوفر Claude عبر مرحّل منفصل بالدفع حسب الاستخدام (claude-fable-5-2 وclaude-opus-5-5 وclaude-sonnet-5-5).
 
@@ -930,16 +1215,15 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 [فتح الخدمة / التسجيل ←](https://claudeagent.com.cn/sign-up) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/claudeagent/) · [كتابة مراجعة ←](https://ai.6659993.xyz/t/site-claudeagent)
 
-> بيانات مخبأة: لم يحصل آخر فحص على لقطة حديثة. آخر لقطة ناجحة: 2026-12-25 22:58 UTC.
 
 - **أرصدة اليوم الأول / الباقة**: غير محدد علناً
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-claudeagent)
 - **الأرصدة اليومية**: بدون تسجيل حضور
-- **الحالة**: فشل الفحص
+- **الحالة**: متاح
 - **إصدار اللوحة**: v1.0.0-rc.21-rentals-v94-20261224
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 10492 ms
-- **تحديث اللقطة**: 2026-12-25 22:58 UTC
+- **زمن استجابة API**: 3120 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: أفاد أحد المستخدمين بجودة استجابة جيدة في مرحّل Claude المدفوع حسب الاستخدام.
 
 
@@ -1046,8 +1330,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **الأرصدة اليومية**: حصة غير محدودة افتراضيًا (يتغير التزامن تلقائيًا من 2 إلى 32 حسب نسبة اجتياز الجلسات؛ دون تسجيل حضور يومي).
 - **الحالة**: متاح
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7866 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 930 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: استخدم https://free.pirten.com/ (أبقِ ref=)؛ بريد @qq.com فقط، للعمر 18+ مع كتابة موافقة ترخيص البيانات يدويًا (تخزين OVH فرنسا/أمريكا)؛ نص فقط ولمشاريع شخصية غير حساسة، تزامن 2–32
 
 
@@ -1153,8 +1437,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **تقييم المستخدمين**: [كتابة مراجعة](https://ai.6659993.xyz/t/site-12zx)
 - **الأرصدة اليومية**: ≈100 وحدات موقع (ليست USD)/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 7891 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 817 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: سجّل عبر https://www.12zx.net/auth?mode=register&via=main (احتفظ بـ ref=) ثم سجّل الدخول إلى https://api.12zx.net عبر OIDC للموقع الرئيسي؛ OpenAI /v1/responses فقط (/v1/messages و/v1/chat/completions معطّلة)؛ للبرمجة فقط مع جمع افتراضي للبيانات وصلاحية 24h للرموز بعد الاستبدال
 
 
@@ -1241,8 +1525,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.18
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7779 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 865 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: احصل على رمز دعوة التسجيل بالانضمام إلى مجموعة Telegram https://t.me/+FSgo-MTBEN5hNGY0 ومراسلة البوت؛ aff هنا لربط المُحيل فقط. راسل البوت لرصيد الوافد الجديد والحضور الساعي (3 وحدات/ساعة، 24 مرة/يوم؛ دون إزعاج بالمجموعة)؛ وتمنح لوحة التحكم أيضاً حضوراً يومياً بقيمة 50 وحدة موقع من 12:00 بتوقيت بكين
 
 
@@ -1287,10 +1571,10 @@ No referral code is configured here. Registration links contain no referral code
 - **تقييم المستخدمين**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai)
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **إصدار اللوحة**: 0.2.18-upstreamhdr-keylimit
+- **إصدار اللوحة**: 0.2.18-openai-models
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7760 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 914 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: رمز الدعوة من @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot)؛ سجّل عبر رابط هذه الصفحة لتحصل على 800 وحدة موقع بعد أول استدعاء صالح، و1000 أخرى بعد إنفاق صالح بقيمة 500
 
 
@@ -1328,16 +1612,16 @@ No referral code is configured here. Registration links contain no referral code
 
 **القائمة**: 🎁 قائمة البوابات المجانية العامة (مجانية · خصوصية ضعيفة (قد تُستخدم البيانات لتدريب النماذج)، غير مستقرة وأبطأ)
 
-[فتح الخدمة / التسجيل ←](https://t.me/xingchi66bot?start=inv_8111640723) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/xingchi/) · [⭐ 3.7 (6) · التقييمات والنقاش ←](https://ai.6659993.xyz/t/site-xingchi)
+[فتح الخدمة / التسجيل ←](https://t.me/xingchi66bot?start=inv_8111640723) · [التفاصيل](https://wangpanying.github.io/ai-coding-welfare/ar/sites/xingchi/) · [⭐ 4 (8) · التقييمات والنقاش ←](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **أرصدة اليوم الأول / الباقة**: $1000
-- **تقييم المستخدمين**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
+- **تقييم المستخدمين**: [⭐ 4 (8)](https://ai.6659993.xyz/t/site-xingchi)
 - **سجّل عبر رابط الإحالة هذا**: $1000
 - **الأرصدة اليومية**: غير محدد علناً
 - **الحالة**: متاح
-- **زمن استجابة API**: 8132 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 1265 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: مضاعِف 0.25 وGPT6a وأرصدة سخية؛ استخدم رابط الإحالة هذا للحصول على مكافأة التسجيل
 
 
@@ -1383,8 +1667,8 @@ No referral code is configured here. Registration links contain no referral code
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7795 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 1004 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: سجّل عبر رابط الإحالة الكامل، احتفظ بـ aff=، سجّل الحضور أولاً، واستخدم نقطة نهاية OpenAI Responses على https://jarvisai.to/v1
 
 
@@ -1474,8 +1758,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.30
 - **طرق تسجيل الدخول**: LinuxDO / البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7733 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 1330 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: انضم إلى مجموعة Telegram “keyruo公益” عبر رابط هذه الصفحة وراسل البوت للحصول على رمز استرداد 100 نقطة، ثم سجّل على https://www.keyruo.com (أو ادخل بـ LINUX DO) واسترده في صفحة “兑换”
 
 
@@ -1582,8 +1866,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **الحالة**: متاح
 - **إصدار اللوحة**: 0.2.29
 - **طرق تسجيل الدخول**: البريد الإلكتروني / كلمة المرور
-- **زمن استجابة API**: 7765 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 1003 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: يتجدّد 00:00 بتوقيت بكين: “每日领取” تكمل رصيدك إلى حصة اليوم (200 وحدة موقع على الأقل دون ترحيل)؛ رموز مكافآت الساعة 16:00 و20:00 في https://t.me/openminds_one
 
 
@@ -1632,7 +1916,7 @@ No referral code is configured here. Registration links contain no referral code
 - **الحالة**: متاح
 - **إصدار اللوحة**: init-20260918-cbda758f
 - **طرق تسجيل الدخول**: GitHub / LinuxDO
-- **زمن استجابة API**: 254 ms
+- **زمن استجابة API**: 245 ms
 - **تحديث اللقطة**: 2026-09-23 14:55 UTC
 - **ملاحظات**: يتطلب التسجيل حساب GitHub عمره سنة واحدة على الأقل
 
@@ -1747,8 +2031,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **مكافأة الإحالة**: $50
 - **الأرصدة اليومية**: $25/يوم · تسجيل الحضور اليومي
 - **الحالة**: متاح
-- **زمن استجابة API**: 142 ms
-- **تحديث اللقطة**: 2026-12-26 05:56 UTC
+- **زمن استجابة API**: 164 ms
+- **تحديث اللقطة**: 2026-12-27 05:49 UTC
 - **ملاحظات**: يتطلب التسجيل حساب LinuxDO من المستوى 2
 
 
@@ -1860,7 +2144,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 احصل على إشعار عند تغير الأرصدة
 
-تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (477 عينة عبر ≈126.9 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
+تفحص CI نقاط النهاية العامة كل 6 ساعات وتقارن كل حقل باللقطة السابقة (483 عينة عبر ≈127.9 يوماً حتى الآن). يتم تسجيل تغيرات الأرصدة والانقطاعات والتعافي وتحديثات الأسعار تلقائياً:
 
 - انقر على Watch → Custom → Releases أعلى يمين GitHub لتلقي رسائل بريدية بالتغييرات المهمة
 - اشترك عبر [خلاصة Atom (بالصينية)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) في أي قارئ RSS أو Feedly أو بوت Telegram

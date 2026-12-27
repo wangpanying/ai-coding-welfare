@@ -5,16 +5,16 @@
 <p align="center">Claude Code, Codex 및 기타 AI 코딩 도구를 위한 커뮤니티 게이트웨이, 무료 API 크레딧, 저가 요금제 안내.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%EB%93%B1%EB%A1%9D%20%EC%82%AC%EC%9D%B4%ED%8A%B8-21%EA%B3%B3-blue" alt="등록 사이트">
-  <img src="https://img.shields.io/badge/%EC%83%81%EC%9A%A9%20%EC%A4%91%EA%B3%84-11%EA%B3%B3-7c5cff" alt="상용 중계">
+  <img src="https://img.shields.io/badge/%EB%93%B1%EB%A1%9D%20%EC%82%AC%EC%9D%B4%ED%8A%B8-22%EA%B3%B3-blue" alt="등록 사이트">
+  <img src="https://img.shields.io/badge/%EC%83%81%EC%9A%A9%20%EC%A4%91%EA%B3%84-12%EA%B3%B3-7c5cff" alt="상용 중계">
   <img src="https://img.shields.io/badge/%EB%AC%B4%EB%A3%8C%20%EA%B3%B5%EC%9D%B5-10%EA%B3%B3-10b981" alt="무료 공익">
-  <img src="https://img.shields.io/badge/%EC%98%A8%EB%9D%BC%EC%9D%B8-17%2F21-orange" alt="온라인">
+  <img src="https://img.shields.io/badge/%EC%98%A8%EB%9D%BC%EC%9D%B8-22%2F22-brightgreen" alt="온라인">
   <img src="https://img.shields.io/badge/%EC%B2%AB%EB%82%A0%20%EC%B5%9C%EB%8C%80-%EC%B5%9C%EB%8C%80%20%241000-success" alt="첫날 최대">
-  <img src="https://img.shields.io/badge/%EC%8A%A4%EB%83%85%EC%83%B7%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-2026--12--26%2005.57%20UTC-informational" alt="스냅샷 업데이트">
+  <img src="https://img.shields.io/badge/%EC%8A%A4%EB%83%85%EC%83%B7%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-2026--12--27%2005.49%20UTC-informational" alt="스냅샷 업데이트">
 </p>
 
 <p align="center">
-  <b>💼 상용 중계 랭킹:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API 가입</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router 가입</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode 가입</b></a> · <a href="https://redapi.vip/register"><b>Redapi 가입</b></a> · <a href="https://mirasim.ai/"><b>Mirasim 가입</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code 가입</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay 가입</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay 가입</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix 가입</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 가입</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent 가입</b></a><br>
+  <b>💼 상용 중계 랭킹:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API 가입</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router 가입</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode 가입</b></a> · <a href="https://redapi.vip/register"><b>Redapi 가입</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux 가입</b></a> · <a href="https://mirasim.ai/"><b>Mirasim 가입</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code 가입</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay 가입</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay 가입</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix 가입</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 가입</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent 가입</b></a><br>
   <b>🎁 무료 공익 랭킹:</b> <a href="https://free.pirten.com/"><b>Pirten 开发者计划 가입</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX 가입</b></a> · <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI 가입</b></a> · <a href="https://sub.omniai.cc/register"><b>OmniAI 가입</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 가입</b></a> · <a href="https://jarvisai.to/register"><b>贾维斯 가입</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO 가입</b></a> · <a href="https://openminds.one/register"><b>OpenMinds 가입</b></a> · <a href="https://agentrouter.org/register?aff=NVN4"><b>AgentRouter 가입</b></a> · <a href="https://anyrouter.top/register?aff=LEGK"><b>AnyRouter 가입</b></a>
 </p>
 
@@ -62,40 +62,221 @@
 
 ### 💼 상용 중계 랭킹
 
-> **11곳** · 유료 결제 또는 충전이 필요합니다(일부 사이트는 소액 체험·출석 크레딧 제공). 개인정보 보호가 비교적 양호하고 안정성·응답 속도·동시 처리 성능이 우수해 일상 메인 개발에 적합합니다.
+> **12곳** · 유료 결제 또는 충전이 필요합니다(일부 사이트는 소액 체험·출석 크레딧 제공). 개인정보 보호가 비교적 양호하고 안정성·응답 속도·동시 처리 성능이 우수해 일상 메인 개발에 적합합니다.
 
-| 사이트 | 상태 | 평점 | 첫날 크레딧 / 요금제 | 크레딧 구성 | 일일 크레딧 | 프로토콜 | 모델 | 가입 | 초대 코드 | 비고 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🔴 확인 실패 | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 사이트 단위 (미국 달러 아님)** | 가입 혜택 0.5 사이트 단위 (미국 달러 아님) + 첫 출석 0.5 사이트 단위 (미국 달러 아님) | 0.5 사이트 단위 (미국 달러 아님)/일 · 매일 출석 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 이미지** | [서비스 열기 / 가입 →](https://api.wuxiankeneng.top/register) | — | 전체 추천 링크 사용(aff= 유지); @qq.com 이메일 인증 전용, 위안화 1:1 충전 비율, 텍스트 기본 0.12x 배율 및 캐시 적중 과금 지원 |
-| **OpenDesign Router** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-opendesign-router) | **공개되지 않음** | — | Go 요금제는 5시간/7일 롤링 주기로 갱신되며, 종량제 DeepSeek V4.1 Flash는 80% 할인됩니다. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 외 100+개 모델** | [서비스 열기 / 가입 →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | 링크에 자동 포함 | 스타 100K+ OpenDesign 팀 제작. 첫 유료 주문 시 리셋 카드 증정, CC Switch 원클릭 설정, Alipay 및 Visa/Mastercard 지원. |
-| **DoCode** | 🔴 확인 실패 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-docode) | **300 사이트 단위 (미국 달러 아님)** | 가입 혜택 50 사이트 단위 (미국 달러 아님) + 추천 보너스 250 사이트 단위 (미국 달러 아님) | 무료 추첨 + 충전 할인 쿠폰 | Anthropic + OpenAI | 대시보드 확인 | [서비스 열기 / 가입 →](https://docode.cc/register?aff=suPH) | `suPH` | QQ 그룹에 참여하면 더 많은 혜택을 받을 수 있습니다 |
-| **Redapi** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-redapi) | **50 사이트 단위 (미국 달러 아님) + 0.5 사이트 단위 (미국 달러 아님) 일반 잔액** | QQ 그룹 참여 및 계정 연동 후 수령 50 사이트 단위 (미국 달러 아님) + 0.5 사이트 단위 (미국 달러 아님) 일반 잔액 | QQ 그룹에서 /签到로 출석 가능; 보상과 조건은 그룹 규칙을 따름 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 중국 모델** | [서비스 열기 / 가입 →](https://redapi.vip/register) | — | QQ 그룹 894796942에서 “/绑定” + 가입 이메일 전송으로 수령; 사이트 계정 및 QQ당 1회 |
-| **Mirasim** | 🔴 확인 실패 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-mirasim) | **$5** | Get started 완료 $5 | 공개되지 않음 | Mirasim 클라이언트 | **Claude / GPT / Gemini / Kimi / DeepSeek 등** | [서비스 열기 / 가입 →](https://mirasim.ai/) | — | 단계별 추천 보상 최대 300 크레딧, 기간 한정 GPT-6.2 10배 토큰 기준 약 US$3,000 상당의 GPT 사용량 |
-| **Happy Code** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-happycode) | **$100** | 가입 혜택 $100 | 공개되지 않음 | 대시보드 확인 | 대시보드 확인 | [서비스 열기 / 가입 →](https://happycodeai.com/register) | — | QQ 그룹 367746547 참여 후 그룹 관리자에게 신규 체험 팩 요청 |
-| **Prime Relay** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-primerelay) | **$20** | 가입 혜택 $20 | 매일 출석 지원 | OpenAI | **Claude / GPT 등** | [서비스 열기 / 가입 →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | 링크에 자동 포함 | QQ 그룹 239561070 참여 필요 |
-| **Codex Relay** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | 가입 혜택 $10 | 공개되지 않음 | 대시보드 확인 | 대시보드 확인 | [서비스 열기 / 가입 →](https://codex-relay.codes/register?aff=UjvP) | 링크에 자동 포함 | — |
-| **Matrix** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-matrix) | **공개되지 않음** | — | 공개되지 않음 | OpenAI 호환 | 대시보드 확인 | [서비스 열기 / 가입 →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | 링크에 자동 포함 | — |
-| **万家灯火** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 사이트 단위 (미국 달러 아님) + ¥2 일반 체험 크레딧** | QQ 그룹 참여 및 계정 연동 후 수령 50 사이트 단위 (미국 달러 아님) + ¥2 일반 체험 크레딧 | CNY 10 충전 후 매일 출석 시 일반 잔액 CNY 0.1–1 무작위 지급 | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / 중국 모델** | [서비스 열기 / 가입 →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | 링크에 자동 포함 | QQ 그룹 1064350952 참여 및 QQ 연동으로 수령; 50단위는 지정 GPT 그룹 전용 1개월 유효, 체험·출석 크레딧은 일반 잔액 |
-| **Claude Agent** | 🔴 확인 실패 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-claudeagent) | **공개되지 않음** | — | 출석 없음 | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [서비스 열기 / 가입 →](https://claudeagent.com.cn/sign-up) | — | 종량제 Claude 중계의 응답 품질이 좋다는 사용자 후기가 있습니다. |
+<table width="100%">
+<thead>
+<tr><th width="20%">사이트 · 평점</th><th width="34%">첫날 크레딧 / 요금제 · 일일 크레딧</th><th width="27%">프로토콜 · 모델</th><th width="19%" align="center">가입 · 초대 코드</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>无限可能 API</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-wuxiankeneng">⭐ 5 (3)</a></sub></td>
+<td><b>1 사이트 단위 (미국 달러 아님)</b><br><sub>크레딧 구성: 가입 혜택 0.5 사이트 단위 (미국 달러 아님) + 첫 출석 0.5 사이트 단위 (미국 달러 아님)</sub><br><sub>일일 크레딧: 0.5 사이트 단위 (미국 달러 아님)/일 · 매일 출석</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini 이미지</b></td>
+<td align="center"><a href="https://api.wuxiankeneng.top/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 전체 추천 링크 사용(aff= 유지); @qq.com 이메일 인증 전용, 위안화 1:1 충전 비율, 텍스트 기본 0.12x 배율 및 캐시 적중 과금 지원</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenDesign Router</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-opendesign-router">리뷰 쓰기</a></sub></td>
+<td><b>공개되지 않음</b><br><sub>일일 크레딧: Go 요금제는 5시간/7일 롤링 주기로 갱신되며, 종량제 DeepSeek V4.1 Flash는 80% 할인됩니다.</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 외 100+개 모델</b></td>
+<td align="center"><a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 스타 100K+ OpenDesign 팀 제작. 첫 유료 주문 시 리셋 카드 증정, CC Switch 원클릭 설정, Alipay 및 Visa/Mastercard 지원.</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>DoCode</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-docode">리뷰 쓰기</a></sub></td>
+<td><b>300 사이트 단위 (미국 달러 아님)</b><br><sub>크레딧 구성: 가입 혜택 50 사이트 단위 (미국 달러 아님) + 추천 보너스 250 사이트 단위 (미국 달러 아님)</sub><br><sub>일일 크레딧: 무료 추첨 + 충전 할인 쿠폰</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://docode.cc/register?aff=suPH"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: <code>suPH</code></sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> QQ 그룹에 참여하면 더 많은 혜택을 받을 수 있습니다</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Redapi</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-redapi">리뷰 쓰기</a></sub></td>
+<td><b>50 사이트 단위 (미국 달러 아님) + 0.5 사이트 단위 (미국 달러 아님) 일반 잔액</b><br><sub>크레딧 구성: QQ 그룹 참여 및 계정 연동 후 수령 50 사이트 단위 (미국 달러 아님) + 0.5 사이트 단위 (미국 달러 아님) 일반 잔액</sub><br><sub>일일 크레딧: QQ 그룹에서 /签到로 출석 가능; 보상과 조건은 그룹 규칙을 따름</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / 중국 모델</b></td>
+<td align="center"><a href="https://redapi.vip/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> QQ 그룹 894796942에서 “/绑定” + 가입 이메일 전송으로 수령; 사이트 계정 및 QQ당 1회</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>LLMlux</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-llmlux">리뷰 쓰기</a></sub></td>
+<td><b>¥0.6</b><br><sub>크레딧 구성: 가입 혜택 ¥0.5 + 첫 출석 ¥0.1</sub><br><sub>일일 크레딧: ¥0.1/일 · 매일 출석</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno 외 310개 모델</b></td>
+<td align="center"><a href="https://llmlux.com/login?c=c_g7niflo2"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 전체 추천 링크 사용(c=c_g7niflo2 유지); 위안화 기준 저가 종량제 중계소(달러 아님); 이메일 인증 코드 또는 Google 로그인(Cloudflare 인증 필요); 310개 모델 가격표 <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a> (비로그인 열람 가능)</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Mirasim</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-mirasim">리뷰 쓰기</a></sub></td>
+<td><b>$5</b><br><sub>크레딧 구성: Get started 완료 $5</sub><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>Mirasim 클라이언트</code><br><b>Claude / GPT / Gemini / Kimi / DeepSeek 등</b></td>
+<td align="center"><a href="https://mirasim.ai/"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 단계별 추천 보상 최대 300 크레딧, 기간 한정 GPT-6.2 10배 토큰 기준 약 US$3,000 상당의 GPT 사용량</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Happy Code</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-happycode">리뷰 쓰기</a></sub></td>
+<td><b>$100</b><br><sub>크레딧 구성: 가입 혜택 $100</sub><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>대시보드 확인</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://happycodeai.com/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> QQ 그룹 367746547 참여 후 그룹 관리자에게 신규 체험 팩 요청</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Prime Relay</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-primerelay">리뷰 쓰기</a></sub></td>
+<td><b>$20</b><br><sub>크레딧 구성: 가입 혜택 $20</sub><br><sub>일일 크레딧: 매일 출석 지원</sub></td>
+<td><code>OpenAI</code><br><b>Claude / GPT 등</b></td>
+<td align="center"><a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> QQ 그룹 239561070 참여 필요</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Codex Relay</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-codex-relay">리뷰 쓰기</a></sub></td>
+<td><b>$10</b><br><sub>크레딧 구성: 가입 혜택 $10</sub><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>대시보드 확인</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://codex-relay.codes/register?aff=UjvP"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Matrix</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-matrix">리뷰 쓰기</a></sub></td>
+<td><b>공개되지 않음</b><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>OpenAI 호환</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>万家灯火</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">리뷰 쓰기</a></sub></td>
+<td><b>50 사이트 단위 (미국 달러 아님) + ¥2 일반 체험 크레딧</b><br><sub>크레딧 구성: QQ 그룹 참여 및 계정 연동 후 수령 50 사이트 단위 (미국 달러 아님) + ¥2 일반 체험 크레딧</sub><br><sub>일일 크레딧: CNY 10 충전 후 매일 출석 시 일반 잔액 CNY 0.1–1 무작위 지급</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / 중국 모델</b></td>
+<td align="center"><a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> QQ 그룹 1064350952 참여 및 QQ 연동으로 수령; 50단위는 지정 GPT 그룹 전용 1개월 유효, 체험·출석 크레딧은 일반 잔액</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Claude Agent</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-claudeagent">리뷰 쓰기</a></sub></td>
+<td><b>공개되지 않음</b><br><sub>일일 크레딧: 출석 없음</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax</b></td>
+<td align="center"><a href="https://claudeagent.com.cn/sign-up"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 종량제 Claude 중계의 응답 품질이 좋다는 사용자 후기가 있습니다.</sub></td></tr>
+</tbody>
+</table>
 
 ### 🎁 무료 공익 랭킹
 
 > **10곳** · 가입 크레딧, 일일 출석, 무료 한도 풀 또는 데이터 제휴 플랜으로 무료 이용 가능합니다. 다만 개인정보 보호가 대체로 취약하고(모델 학습·평가에 데이터가 쓰일 수 있음) 잦은 중단과 느린 속도가 발생하므로 무비용 체험 및 비민감 개인 프로젝트에만 권장합니다.
 
-| 사이트 | 상태 | 평점 | 첫날 크레딧 / 요금제 | 크레딧 구성 | 일일 크레딧 | 프로토콜 | 모델 | 가입 | 초대 코드 | 비고 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-pirten) | **공개되지 않음** | — | 기본 무제한 한도(통과율에 따라 동시성 2~32 자동 조정; 출석 체크 없음) | Anthropic + OpenAI | **gpt-6.3-astra** | [서비스 열기 / 가입 →](https://free.pirten.com/) | — | https://free.pirten.com/ 유지) 사용; @qq.com 전용, 만 18세 이상 및 데이터 라이선스 동의 문구 직접 입력 필수(OVH 프랑스/미국 저장); 텍스트 전용, 비민감 개인 프로젝트 한정, 동시성 2–32 |
-| **12ZX** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-12zx) | **≈100 사이트 단위 (미국 달러 아님)** | 첫 출석 ≈100 사이트 단위 (미국 달러 아님) | ≈100 사이트 단위 (미국 달러 아님)/일 · 매일 출석 | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [서비스 열기 / 가입 →](https://www.12zx.net/auth?mode=register&via=main) | 링크에 자동 포함 | https://www.12zx.net/auth?mode=register&amp;via=main%28ref%3D2RC5XYZJ 유지)으로 가입 후 https://api.12zx.net에서 메인 사이트 OIDC 로그인; OpenAI /v1/responses 전용(/v1/messages·/v1/chat/completions 비활성화); 코딩 전용·기본 데이터 수집·교환 후 24시간 만료 |
-| **ChatflowsAI** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-chatflowsai) | **50 사이트 단위 (미국 달러 아님)** | 첫 출석 50 사이트 단위 (미국 달러 아님) | 50 사이트 단위 (미국 달러 아님)/일 · 매일 출석 | 대시보드 확인 | **GPT-6.2 시리즈** | [서비스 열기 / 가입 →](https://ai.chatflowsai.com/register) | — | Telegram 그룹 https://t.me/+FSgo-MTBEN5hNGY0 참여 후 봇 DM으로 가입 초대 코드 수령; 이 페이지의 aff는 추천인 연결 전용. 봇 DM으로 신규 크레딧 및 매시간 출석(3단위/시간, 일 24회, 그룹 도배 금지) 가능; 콘솔에서도 매일 베이징 시간 12:00부터 50 사이트 단위 출석 제공 |
-| **OmniAI** | 🟢 접속 가능 | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **공개되지 않음** | — | 공개되지 않음 | 대시보드 확인 | **GPT-6 시리즈** | [서비스 열기 / 가입 →](https://sub.omniai.cc/register) | — | @OmniAI_cc_Assistant_Bot(https://t.me/OmniAI_cc_Assistant_Bot)에서 초대 코드 수령; 이 페이지 링크로 가입 시 첫 유효 호출 후 800 사이트 단위, 유효 사용액 500 달성 시 1000 추가 지급 |
-| **星驰管家** | 🟢 접속 가능 | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | 이 추천 링크로 가입 $1000 | 공개되지 않음 | Telegram 봇 확인 | **GPT6a** | [서비스 열기 / 가입 →](https://t.me/xingchi66bot?start=inv_8111640723) | 링크에 자동 포함 | 0.25 배율, GPT6a 및 넉넉한 크레딧; 가입 보상을 받으려면 이 추천 링크를 사용하세요 |
-| **贾维斯** | 🟢 접속 가능 | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | 첫 출석 ≈$300 | ≈$300/일 · 매일 출석 | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [서비스 열기 / 가입 →](https://jarvisai.to/register) | — | 전체 추천 링크로 가입(aff= 유지), 먼저 출석 후 OpenAI Responses 엔드포인트 https://jarvisai.to/v1 사용 |
-| **KEY RUO** | 🟢 접속 가능 | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 포인트** | Telegram 그룹 교환 코드 100 포인트 + 첫 출석 100 포인트 | 100 포인트/일 · 매일 출석 | Anthropic + OpenAI | 대시보드 확인 | [서비스 열기 / 가입 →](https://t.me/+D78ZY7g6x4MzNDBh) | — | 이 페이지 링크로 Telegram 그룹 “keyruo公益”에 참여해 봇 DM으로 100포인트 교환 코드를 받은 뒤 https://www.keyruo.com 가입(또는 LINUX DO 로그인) 후 “兑换” 페이지에서 등록 |
-| **OpenMinds** | 🟢 접속 가능 | [리뷰 쓰기](https://ai.6659993.xyz/t/site-openminds) | **200 사이트 단위 (미국 달러 아님)** | 일일 풀 (매일 초기화, 이월 불가) 200 사이트 단위 (미국 달러 아님) | 200 사이트 단위 (미국 달러 아님)/일 · 일일 풀 (매일 초기화, 이월 불가) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [서비스 열기 / 가입 →](https://openminds.one/register) | — | 베이징 시간 00:00 초기화: “每日领取”으로 당일 한도(최소 200 사이트 단위, 이월 불가)까지 보충; 매일 16:00 및 20:00에 https://t.me/openminds_one에서 보너스 코드 배포 |
-| **AgentRouter** | 🟢 접속 가능 | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | 가입 혜택 $100 + 추천 보너스 $50 + 첫 출석 $25 | $25/일 · 매일 출석 | Anthropic + OpenAI | 4개 공개 | [서비스 열기 / 가입 →](https://agentrouter.org/register?aff=NVN4) | 링크에 자동 포함 | 가입 시 생성 1년 이상의 GitHub 계정 필요 |
-| **AnyRouter** | 🟢 접속 가능 | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | 가입 혜택 $75 + 추천 보너스 $50 + 첫 출석 $25 | $25/일 · 매일 출석 | Anthropic + OpenAI | 대시보드 확인 | [서비스 열기 / 가입 →](https://anyrouter.top/register?aff=LEGK) | 링크에 자동 포함 | 가입 시 레벨 2 LinuxDO 계정 필요 |
+<table width="100%">
+<thead>
+<tr><th width="20%">사이트 · 평점</th><th width="34%">첫날 크레딧 / 요금제 · 일일 크레딧</th><th width="27%">프로토콜 · 모델</th><th width="19%" align="center">가입 · 초대 코드</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>Pirten 开发者计划</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-pirten">리뷰 쓰기</a></sub></td>
+<td><b>공개되지 않음</b><br><sub>일일 크레딧: 기본 무제한 한도(통과율에 따라 동시성 2~32 자동 조정; 출석 체크 없음)</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>gpt-6.3-astra</b></td>
+<td align="center"><a href="https://free.pirten.com/"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> <a href="https://free.pirten.com/">https://free.pirten.com/</a> 유지) 사용; @qq.com 전용, 만 18세 이상 및 데이터 라이선스 동의 문구 직접 입력 필수(OVH 프랑스/미국 저장); 텍스트 전용, 비민감 개인 프로젝트 한정, 동시성 2–32</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>12ZX</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-12zx">리뷰 쓰기</a></sub></td>
+<td><b>≈100 사이트 단위 (미국 달러 아님)</b><br><sub>크레딧 구성: 첫 출석 ≈100 사이트 단위 (미국 달러 아님)</sub><br><sub>일일 크레딧: ≈100 사이트 단위 (미국 달러 아님)/일 · 매일 출석</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex</b></td>
+<td align="center"><a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> <a href="https://www.12zx.net/auth?mode=register&amp;via=main%28ref%3D2RC5XYZJ">https://www.12zx.net/auth?mode=register&amp;via=main%28ref%3D2RC5XYZJ</a> 유지)으로 가입 후 <a href="https://api.12zx.xn--net-k94n91q/">https://api.12zx.net에서</a> 메인 사이트 OIDC 로그인; OpenAI /v1/responses 전용(/v1/messages·/v1/chat/completions 비활성화); 코딩 전용·기본 데이터 수집·교환 후 24시간 만료</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>ChatflowsAI</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-chatflowsai">리뷰 쓰기</a></sub></td>
+<td><b>50 사이트 단위 (미국 달러 아님)</b><br><sub>크레딧 구성: 첫 출석 50 사이트 단위 (미국 달러 아님)</sub><br><sub>일일 크레딧: 50 사이트 단위 (미국 달러 아님)/일 · 매일 출석</sub></td>
+<td><code>대시보드 확인</code><br><b>GPT-6.2 시리즈</b></td>
+<td align="center"><a href="https://ai.chatflowsai.com/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> Telegram 그룹 <a href="https://t.me/+FSgo-MTBEN5hNGY0">https://t.me/+FSgo-MTBEN5hNGY0</a> 참여 후 봇 DM으로 가입 초대 코드 수령; 이 페이지의 aff는 추천인 연결 전용. 봇 DM으로 신규 크레딧 및 매시간 출석(3단위/시간, 일 24회, 그룹 도배 금지) 가능; 콘솔에서도 매일 베이징 시간 12:00부터 50 사이트 단위 출석 제공</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OmniAI</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></sub></td>
+<td><b>공개되지 않음</b><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>대시보드 확인</code><br><b>GPT-6 시리즈</b></td>
+<td align="center"><a href="https://sub.omniai.cc/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> @OmniAI_cc_Assistant_Bot(<a href="https://t.me/OmniAI_cc_Assistant_Bot">https://t.me/OmniAI_cc_Assistant_Bot</a>)에서 초대 코드 수령; 이 페이지 링크로 가입 시 첫 유효 호출 후 800 사이트 단위, 유효 사용액 500 달성 시 1000 추가 지급</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>星驰管家</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4 (8)</a></sub></td>
+<td><b>$1000</b><br><sub>크레딧 구성: 이 추천 링크로 가입 $1000</sub><br><sub>일일 크레딧: 공개되지 않음</sub></td>
+<td><code>Telegram 봇 확인</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 0.25 배율, GPT6a 및 넉넉한 크레딧; 가입 보상을 받으려면 이 추천 링크를 사용하세요</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>贾维斯</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-jarvis">⭐ 2 (1)</a></sub></td>
+<td><b>≈$300</b><br><sub>크레딧 구성: 첫 출석 ≈$300</sub><br><sub>일일 크레딧: ≈$300/일 · 매일 출석</sub></td>
+<td><code>OpenAI</code><br><b>gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra</b></td>
+<td align="center"><a href="https://jarvisai.to/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 전체 추천 링크로 가입(aff= 유지), 먼저 출석 후 OpenAI Responses 엔드포인트 <a href="https://jarvisai.to/v1">https://jarvisai.to/v1</a> 사용</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>KEY RUO</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></sub></td>
+<td><b>200 포인트</b><br><sub>크레딧 구성: Telegram 그룹 교환 코드 100 포인트 + 첫 출석 100 포인트</sub><br><sub>일일 크레딧: 100 포인트/일 · 매일 출석</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 이 페이지 링크로 Telegram 그룹 “keyruo公益”에 참여해 봇 DM으로 100포인트 교환 코드를 받은 뒤 <a href="https://www.keyruo.com/">https://www.keyruo.com</a> 가입(또는 LINUX DO 로그인) 후 “兑换” 페이지에서 등록</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenMinds</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-openminds">리뷰 쓰기</a></sub></td>
+<td><b>200 사이트 단위 (미국 달러 아님)</b><br><sub>크레딧 구성: 일일 풀 (매일 초기화, 이월 불가) 200 사이트 단위 (미국 달러 아님)</sub><br><sub>일일 크레딧: 200 사이트 단위 (미국 달러 아님)/일 · 일일 풀 (매일 초기화, 이월 불가)</sub></td>
+<td><code>Codex CLI</code><br><b>gpt-6.1-sol / gpt-6-astra</b></td>
+<td align="center"><a href="https://openminds.one/register"><b>서비스 열기 / 가입 →</b></a><br><sub>초대 코드: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 베이징 시간 00:00 초기화: “每日领取”으로 당일 한도(최소 200 사이트 단위, 이월 불가)까지 보충; 매일 16:00 및 20:00에 <a href="https://t.me/openminds_one%EC%97%90%EC%84%9C">https://t.me/openminds_one에서</a> 보너스 코드 배포</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AgentRouter</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></sub></td>
+<td><b>$175</b><br><sub>크레딧 구성: 가입 혜택 $100 + 추천 보너스 $50 + 첫 출석 $25</sub><br><sub>일일 크레딧: $25/일 · 매일 출석</sub></td>
+<td><code>Anthropic + OpenAI</code><br>4개 공개</td>
+<td align="center"><a href="https://agentrouter.org/register?aff=NVN4"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 가입 시 생성 1년 이상의 GitHub 계정 필요</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AnyRouter</b><br>🟢 접속 가능<br><sub><a href="https://ai.6659993.xyz/t/site-anyrouter">⭐ 5 (2)</a></sub></td>
+<td><b>$150</b><br><sub>크레딧 구성: 가입 혜택 $75 + 추천 보너스 $50 + 첫 출석 $25</sub><br><sub>일일 크레딧: $25/일 · 매일 출석</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>대시보드 확인</sub></td>
+<td align="center"><a href="https://anyrouter.top/register?aff=LEGK"><b>서비스 열기 / 가입 →</b></a><br><sub>링크에 자동 포함</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>비고:</b> 가입 시 레벨 2 LinuxDO 계정 필요</sub></td></tr>
+</tbody>
+</table>
 
-> **스냅샷 업데이트:** `2026-12-26 05:57 UTC` · 첫날 크레딧 = 가입 + 추천 + 첫 출석(또는 1일 풀). 크레딧은 각 서비스의 독립 잔액이며 현금이 아닙니다. 포인트, 사이트 단위, 유료 요금제, 보관된 서비스 및 가입 중단 서비스는 USD 합계에서 제외됩니다. 지급 조건과 실제 금액은 변동될 수 있습니다.
+> **스냅샷 업데이트:** `2026-12-27 05:49 UTC` · 첫날 크레딧 = 가입 + 추천 + 첫 출석(또는 1일 풀). 크레딧은 각 서비스의 독립 잔액이며 현금이 아닙니다. 포인트, 사이트 단위, 유료 요금제, 보관된 서비스 및 가입 중단 서비스는 USD 합계에서 제외됩니다. 지급 조건과 실제 금액은 변동될 수 있습니다.
 >
 > “사용자 평점”은 [Tokenhub FREE 포럼](https://ai.6659993.xyz/ratings)의 인증된 회원 평가만 집계하며 이 페이지와 함께 갱신됩니다. 운영자는 자신의 사이트를 평가하거나 비용을 내고 점수를 바꿀 수 없습니다.
 >
@@ -127,9 +308,9 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 서비스 상세 정보
 
-> **💼 상용 중계 랭킹 상세 (11곳)** — 유료 중심 · 개인정보 보호 양호·안정적·빠른 속도
+> **💼 상용 중계 랭킹 상세 (12곳)** — 유료 중심 · 개인정보 보호 양호·안정적·빠른 속도
 
-### 🔴 无限可能 API
+### 🟢 无限可能 API
 
 > Sub2API 기반 플랫폼으로 가입 시 0.5 사이트 단위, 매일 출석 0.5 사이트 단위를 제공하며 텍스트 그룹 기본 0.12x 배율, OpenAI Responses API 및 이미지 모델을 지원합니다.
 
@@ -139,17 +320,16 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 [서비스 열기 / 가입 →](https://api.wuxiankeneng.top/register) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/wuxiankeneng/) · [⭐ 5 (3) · 리뷰 및 토론 →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
-> 캐시된 데이터: 최근 점검에서 새 스냅샷을 가져오지 못했습니다. 마지막 성공 시각: 2026-12-25 22:57 UTC.
 
 - **첫날 크레딧 / 요금제**: 1 사이트 단위 (미국 달러 아님)
 - **평점**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **가입 혜택**: 0.5 사이트 단위 (미국 달러 아님)
 - **일일 크레딧**: 0.5 사이트 단위 (미국 달러 아님)/일 · 매일 출석
-- **상태**: 확인 실패
+- **상태**: 접속 가능
 - **패널 버전**: 0.2.27
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 10496 ms
-- **스냅샷 업데이트**: 2026-12-25 22:57 UTC
+- **API 지연 시간**: 674 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 전체 추천 링크 사용(aff= 유지); @qq.com 이메일 인증 전용, 위안화 1:1 충전 비율, 텍스트 기본 0.12x 배율 및 캐시 적중 과금 지원
 
 
@@ -234,8 +414,8 @@ curl -s "https://api.wuxiankeneng.top/v1/responses" \
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-opendesign-router)
 - **일일 크레딧**: Go 요금제는 5시간/7일 롤링 주기로 갱신되며, 종량제 DeepSeek V4.1 Flash는 80% 할인됩니다.
 - **상태**: 접속 가능
-- **API 지연 시간**: 250 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 319 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 스타 100K+ OpenDesign 팀 제작. 첫 유료 주문 시 리셋 카드 증정, CC Switch 원클릭 설정, Alipay 및 Visa/Mastercard 지원.
 
 
@@ -324,7 +504,7 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 ---
 
-### 🔴 DoCode
+### 🟢 DoCode
 
 > Claude와 GPT를 제공하는 New API 게이트웨이. 보너스는 미국 달러가 아닌 사이트 내부 단위로 지급됩니다.
 
@@ -334,17 +514,16 @@ curl -s "https://amr-link.open-design.ai/v1/chat/completions" \
 
 [서비스 열기 / 가입 →](https://docode.cc/register?aff=suPH) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/docode/) · [리뷰 쓰기 →](https://ai.6659993.xyz/t/site-docode)
 
-> 캐시된 데이터: 최근 점검에서 새 스냅샷을 가져오지 못했습니다. 마지막 성공 시각: 2026-12-25 22:57 UTC.
 
 - **첫날 크레딧 / 요금제**: 300 사이트 단위 (미국 달러 아님)
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-docode)
 - **가입 혜택**: 50 사이트 단위 (미국 달러 아님)
 - **추천 보너스**: 250 사이트 단위 (미국 달러 아님)
 - **일일 크레딧**: 무료 추첨 + 충전 할인 쿠폰
-- **상태**: 확인 실패
+- **상태**: 접속 가능
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 10494 ms
-- **스냅샷 업데이트**: 2026-12-25 22:57 UTC
+- **API 지연 시간**: 617 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: QQ 그룹에 참여하면 더 많은 혜택을 받을 수 있습니다
 
 
@@ -453,8 +632,8 @@ curl -s "https://docode.cc/v1/chat/completions" \
 - **상태**: 접속 가능
 - **패널 버전**: 2.32.1
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 7832 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 588 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: QQ 그룹 894796942에서 “/绑定” + 가입 이메일 전송으로 수령; 사이트 계정 및 QQ당 1회
 
 
@@ -542,7 +721,113 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Mirasim
+### 🟢 LLMlux
+
+> 저가 종량제 멀티모델 중계소(310개 모델 제공: Claude / GPT / Gemini / DeepSeek / GLM 외 Kling·Seedance·PixVerse·Suno·Seedream 등 이미지·영상·음악 모델). 가입 시 ¥0.5 지급 + 매일 출석 체크 ¥0.1 누적(소멸 없음, 위안화 기준), Anthropic + OpenAI 듀얼 프로토콜과 웹 워크스페이스 지원.
+
+<a href="https://llmlux.com/login?c=c_g7niflo2"><img src="https://img.shields.io/badge/%EC%A7%80%EA%B8%88%20%EA%B0%80%EC%9E%85-LLMlux-brightgreen?style=for-the-badge" alt="지금 가입 LLMlux"></a>
+
+**소속 랭킹**: 💼 상용 중계 랭킹 (유료 중심 · 개인정보 보호 양호·안정적·빠른 속도)
+
+[서비스 열기 / 가입 →](https://llmlux.com/login?c=c_g7niflo2) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/llmlux/) · [리뷰 쓰기 →](https://ai.6659993.xyz/t/site-llmlux)
+
+
+- **첫날 크레딧 / 요금제**: ¥0.6
+- **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-llmlux)
+- **가입 혜택**: ¥0.5
+- **일일 크레딧**: ¥0.1/일 · 매일 출석
+- **상태**: 접속 가능
+- **API 지연 시간**: 1176 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
+- **비고**: 전체 추천 링크 사용(c=c_g7niflo2 유지); 위안화 기준 저가 종량제 중계소(달러 아님); 이메일 인증 코드 또는 Google 로그인(Cloudflare 인증 필요); 310개 모델 가격표 https://llmlux.com/pricing (비로그인 열람 가능)
+
+
+#### 가입 조건
+
+No referral code is configured here. Registration links contain no referral code and referral bonuses are excluded from totals; referral conditions below are for reference. 전체 추천 링크 https://llmlux.com/login?c=c_g7niflo2(c=c_g7niflo2 유지)를 열어 가입하세요(초대 코드 수동 입력 불필요). 이메일+인증 코드 또는 Google 간편 로그인을 지원하며 Cloudflare 사람 인증과 이용약관 동의가 필요합니다.
+
+#### 혜택, 제한 및 주의사항
+
+잔액은 달러가 아닌 위안화(CNY, 1:1) 기준입니다. 가입 지급 ¥0.5는 약 0.07 USD 수준(이미지 약 2장 또는 경량 모델 100회 이상 대화 분량)이며 매일 출석으로 ¥0.1이 소멸 없이 누적됩니다. 대규모 무료 크레딧 공익 사이트가 아닌 저가 종량제 중계소이므로 위안화로 표기하고 달러 합계에서 제외합니다. 전체 310개 모델과 단가는 로그인 없이 https://llmlux.com/pricing 에서 확인할 수 있고 API 문서는 https://llmlux.com/docs 에 공개되어 있습니다. Claude Code용 Anthropic 호환(https://llmlux.com, /v1/messages)과 Codex / SDK용 OpenAI 호환(https://llmlux.com/v1, /v1/chat/completions 및 /v1/responses)을 기본 지원합니다. 웹의 대화·이미지·영상·음악 워크스페이스는 API와 동일한 잔액을 공유합니다. 자체 패널로 /api/status와 /api/pricing이 없고 robots.txt가 /api/를 차단하므로 자동 상태 점검은 허용된 /v1/models를 탐지합니다(키 없이 HTTP 401 응답 시 정상 가동). 2026-12-26 실측으로 홈·/login?c=c_g7niflo2·/pricing·/docs의 HTTP 200과 /v1/models·/v1/messages·/v1/chat/completions·/v1/responses의 HTTP 401을 확인했으며, ¥0.5 가입 및 ¥0.1 출석 보너스는 제보 기준이며 로그인 실측은 진행하지 않았습니다.
+
+#### 클라이언트 설정
+
+서비스 대시보드에서 API 키를 생성하고 본인 계정에서 허용된 모델만 사용하세요. Anthropic Base URL에는 /v1을 붙이지 않으며, OpenAI 호환 URL에는 보통 /v1을 포함합니다. 프로토콜 엔드포인트가 있더라도 모든 모델이나 클라이언트를 지원하지는 않을 수 있습니다.
+
+<details open><summary><b>Claude Code (Anthropic 호환, Base URL에 /v1 제외)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://llmlux.com"
+export ANTHROPIC_AUTH_TOKEN="대시보드에서_발급한_API_KEY"
+export ANTHROPIC_MODEL="<대시보드에서 사용 가능한 모델 ID 확인>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://llmlux.com"
+$env:ANTHROPIC_AUTH_TOKEN = "대시보드에서_발급한_API_KEY"
+$env:ANTHROPIC_MODEL = "<대시보드에서 사용 가능한 모델 ID 확인>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI 호환, ~/.codex/config.toml에 추가)</b></summary>
+
+```toml
+model = "<대시보드에서 사용 가능한 모델 ID 확인>"
+model_provider = "llmlux"
+
+[model_providers.llmlux]
+name = "LLMlux"
+base_url = "https://llmlux.com/v1"
+env_key = "LLMLUX_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 등 범용 클라이언트</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="대시보드에서_발급한_API_KEY", base_url="https://llmlux.com/v1")
+resp = client.chat.completions.create(model="<대시보드에서 사용 가능한 모델 ID 확인>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Base URL = `https://llmlux.com/v1`, API Key = 대시보드에서 만든 키를 입력하세요.
+
+</details>
+
+<details><summary><b>연결 자가 테스트</b></summary>
+
+```bash
+curl -s "https://llmlux.com/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<대시보드에서 사용 가능한 모델 ID 확인>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://llmlux.com`
+- OpenAI Base URL: `https://llmlux.com/v1`
+- [제공업체 문서 (중국어일 수 있음)](https://llmlux.com/docs)
+
+#### 공개 모델 스냅샷
+
+공개 스냅샷에서 반환된 모델만 표시되며, 데이터가 없다고 모델이 없다는 뜻은 아닙니다. 최신 가격, 계정 그룹, 이용 가능 여부는 대시보드에서 확인하세요. 요청당 과금은 토큰 단가와 다릅니다.
+
+공개되지 않음
+
+[전체 원문 안내 (중국어)](https://wangpanying.github.io/ai-coding-welfare/sites/llmlux/)
+
+---
+
+### 🟢 Mirasim
 
 > 멀티 에이전트 코딩 워크스페이스. 단계별 추천 보상은 최대 300 크레딧(1 크레딧 = US$1)이며, 기간 한정 GPT-6.2 10배 토큰 기준 약 US$3,000 상당의 GPT 사용량에 해당합니다. 이 링크로 가입한 신규 사용자는 최대 15 크레딧을 받을 수 있습니다.
 
@@ -557,9 +842,9 @@ curl -s "https://redapi.vip/v1/chat/completions" \
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-mirasim)
 - **Get started 완료**: $5
 - **일일 크레딧**: 공개되지 않음
-- **상태**: 확인 실패
-- **API 지연 시간**: 10495 ms
-- **스냅샷 업데이트**: 2026-12-26 05:57 UTC
+- **상태**: 접속 가능
+- **API 지연 시간**: 3076 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 단계별 추천 보상 최대 300 크레딧, 기간 한정 GPT-6.2 10배 토큰 기준 약 US$3,000 상당의 GPT 사용량
 
 
@@ -604,10 +889,10 @@ No referral code is configured here. Registration links contain no referral code
 - **가입 혜택**: $100
 - **일일 크레딧**: 공개되지 않음
 - **상태**: 접속 가능
-- **패널 버전**: 0.0.160
+- **패널 버전**: 0.0.161
 - **로그인 방식**: OIDC (NodeLoc) / 이메일 / 비밀번호
-- **API 지연 시간**: 6806 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 1988 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: QQ 그룹 367746547 참여 후 그룹 관리자에게 신규 체험 팩 요청
 
 
@@ -651,8 +936,8 @@ No referral code is configured here. Registration links contain no referral code
 - **가입 혜택**: $20
 - **일일 크레딧**: 매일 출석 지원
 - **상태**: 접속 가능
-- **API 지연 시간**: 6839 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 2112 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: QQ 그룹 239561070 참여 필요
 
 
@@ -735,8 +1020,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **가입 혜택**: $10
 - **일일 크레딧**: 공개되지 않음
 - **상태**: 접속 가능
-- **API 지연 시간**: 6930 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 2865 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 
 
 #### 가입 조건
@@ -778,8 +1063,8 @@ curl -s "https://primerelay.online/v1/chat/completions" \
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-matrix)
 - **일일 크레딧**: 공개되지 않음
 - **상태**: 접속 가능
-- **API 지연 시간**: 199 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 211 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 
 
 #### 가입 조건
@@ -825,8 +1110,8 @@ No referral code is configured here. Registration links contain no referral code
 - **상태**: 접속 가능
 - **패널 버전**: 2.32.1
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 6286 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 2867 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: QQ 그룹 1064350952 참여 및 QQ 연동으로 수령; 50단위는 지정 GPT 그룹 전용 1개월 유효, 체험·출석 크레딧은 일반 잔액
 
 
@@ -914,7 +1199,7 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 ---
 
-### 🔴 Claude Agent
+### 🟢 Claude Agent
 
 > 기간 한정 프로모션 그룹에서 DeepSeek, GLM, MiniMax의 Flash 모델을 이용할 수 있으며, Claude는 별도의 종량제 중계로 제공됩니다(claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
@@ -924,16 +1209,15 @@ curl -s "https://wjapi.vip/v1/chat/completions" \
 
 [서비스 열기 / 가입 →](https://claudeagent.com.cn/sign-up) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/claudeagent/) · [리뷰 쓰기 →](https://ai.6659993.xyz/t/site-claudeagent)
 
-> 캐시된 데이터: 최근 점검에서 새 스냅샷을 가져오지 못했습니다. 마지막 성공 시각: 2026-12-25 22:58 UTC.
 
 - **첫날 크레딧 / 요금제**: 공개되지 않음
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-claudeagent)
 - **일일 크레딧**: 출석 없음
-- **상태**: 확인 실패
+- **상태**: 접속 가능
 - **패널 버전**: v1.0.0-rc.21-rentals-v94-20261224
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 10492 ms
-- **스냅샷 업데이트**: 2026-12-25 22:58 UTC
+- **API 지연 시간**: 3120 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 종량제 Claude 중계의 응답 품질이 좋다는 사용자 후기가 있습니다.
 
 
@@ -1040,8 +1324,8 @@ curl -s "https://claudeagent.com.cn/v1/chat/completions" \
 - **일일 크레딧**: 기본 무제한 한도(통과율에 따라 동시성 2~32 자동 조정; 출석 체크 없음)
 - **상태**: 접속 가능
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 7866 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 930 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: https://free.pirten.com/ 유지) 사용; @qq.com 전용, 만 18세 이상 및 데이터 라이선스 동의 문구 직접 입력 필수(OVH 프랑스/미국 저장); 텍스트 전용, 비민감 개인 프로젝트 한정, 동시성 2–32
 
 
@@ -1147,8 +1431,8 @@ curl -s "https://free.pirten.com/v1/responses" \
 - **평점**: [리뷰 쓰기](https://ai.6659993.xyz/t/site-12zx)
 - **일일 크레딧**: ≈100 사이트 단위 (미국 달러 아님)/일 · 매일 출석
 - **상태**: 접속 가능
-- **API 지연 시간**: 7891 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 817 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: https://www.12zx.net/auth?mode=register&via=main%28ref%3D2RC5XYZJ 유지)으로 가입 후 https://api.12zx.net에서 메인 사이트 OIDC 로그인; OpenAI /v1/responses 전용(/v1/messages·/v1/chat/completions 비활성화); 코딩 전용·기본 데이터 수집·교환 후 24시간 만료
 
 
@@ -1235,8 +1519,8 @@ curl -s "https://api.12zx.net/v1/responses" \
 - **상태**: 접속 가능
 - **패널 버전**: 0.2.18
 - **로그인 방식**: LinuxDO / 이메일 / 비밀번호
-- **API 지연 시간**: 7779 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 865 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: Telegram 그룹 https://t.me/+FSgo-MTBEN5hNGY0 참여 후 봇 DM으로 가입 초대 코드 수령; 이 페이지의 aff는 추천인 연결 전용. 봇 DM으로 신규 크레딧 및 매시간 출석(3단위/시간, 일 24회, 그룹 도배 금지) 가능; 콘솔에서도 매일 베이징 시간 12:00부터 50 사이트 단위 출석 제공
 
 
@@ -1281,10 +1565,10 @@ Telegram 그룹 https://t.me/+FSgo-MTBEN5hNGY0에 참여한 뒤 봇에게 DM을 
 - **평점**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai)
 - **일일 크레딧**: 공개되지 않음
 - **상태**: 접속 가능
-- **패널 버전**: 0.2.18-upstreamhdr-keylimit
+- **패널 버전**: 0.2.18-openai-models
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 7760 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 914 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: @OmniAI_cc_Assistant_Bot(https://t.me/OmniAI_cc_Assistant_Bot)에서 초대 코드 수령; 이 페이지 링크로 가입 시 첫 유효 호출 후 800 사이트 단위, 유효 사용액 500 달성 시 1000 추가 지급
 
 
@@ -1322,16 +1606,16 @@ OmniAI는 개발자가 토큰 비용 대신 창의성과 코드에 집중할 수
 
 **소속 랭킹**: 🎁 무료 공익 랭킹 (무료 · 개인정보 취약(학습 활용 가능)·불안정/잦은 중단·느린 속도)
 
-[서비스 열기 / 가입 →](https://t.me/xingchi66bot?start=inv_8111640723) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/xingchi/) · [⭐ 3.7 (6) · 리뷰 및 토론 →](https://ai.6659993.xyz/t/site-xingchi)
+[서비스 열기 / 가입 →](https://t.me/xingchi66bot?start=inv_8111640723) · [상세 정보](https://wangpanying.github.io/ai-coding-welfare/ko/sites/xingchi/) · [⭐ 4 (8) · 리뷰 및 토론 →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **첫날 크레딧 / 요금제**: $1000
-- **평점**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
+- **평점**: [⭐ 4 (8)](https://ai.6659993.xyz/t/site-xingchi)
 - **이 추천 링크로 가입**: $1000
 - **일일 크레딧**: 공개되지 않음
 - **상태**: 접속 가능
-- **API 지연 시간**: 8132 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 1265 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 0.25 배율, GPT6a 및 넉넉한 크레딧; 가입 보상을 받으려면 이 추천 링크를 사용하세요
 
 
@@ -1377,8 +1661,8 @@ No referral code is configured here. Registration links contain no referral code
 - **상태**: 접속 가능
 - **패널 버전**: 0.2.29
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 7795 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 1004 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 전체 추천 링크로 가입(aff= 유지), 먼저 출석 후 OpenAI Responses 엔드포인트 https://jarvisai.to/v1 사용
 
 
@@ -1468,8 +1752,8 @@ curl -s "https://jarvisai.to/v1/responses" \
 - **상태**: 접속 가능
 - **패널 버전**: 0.2.30
 - **로그인 방식**: LinuxDO / 이메일 / 비밀번호
-- **API 지연 시간**: 7733 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 1330 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 이 페이지 링크로 Telegram 그룹 “keyruo公益”에 참여해 봇 DM으로 100포인트 교환 코드를 받은 뒤 https://www.keyruo.com 가입(또는 LINUX DO 로그인) 후 “兑换” 페이지에서 등록
 
 
@@ -1576,8 +1860,8 @@ curl -s "https://api.keyruo.com/v1/chat/completions" \
 - **상태**: 접속 가능
 - **패널 버전**: 0.2.29
 - **로그인 방식**: 이메일 / 비밀번호
-- **API 지연 시간**: 7765 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 1003 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 베이징 시간 00:00 초기화: “每日领取”으로 당일 한도(최소 200 사이트 단위, 이월 불가)까지 보충; 매일 16:00 및 20:00에 https://t.me/openminds_one에서 보너스 코드 배포
 
 
@@ -1626,7 +1910,7 @@ No referral code is configured here. Registration links contain no referral code
 - **상태**: 접속 가능
 - **패널 버전**: init-20260918-cbda758f
 - **로그인 방식**: GitHub / LinuxDO
-- **API 지연 시간**: 254 ms
+- **API 지연 시간**: 245 ms
 - **스냅샷 업데이트**: 2026-09-23 14:55 UTC
 - **비고**: 가입 시 생성 1년 이상의 GitHub 계정 필요
 
@@ -1741,8 +2025,8 @@ curl -s "https://agentrouter.org/v1/chat/completions" \
 - **추천 보너스**: $50
 - **일일 크레딧**: $25/일 · 매일 출석
 - **상태**: 접속 가능
-- **API 지연 시간**: 142 ms
-- **스냅샷 업데이트**: 2026-12-26 05:56 UTC
+- **API 지연 시간**: 164 ms
+- **스냅샷 업데이트**: 2026-12-27 05:49 UTC
 - **비고**: 가입 시 레벨 2 LinuxDO 계정 필요
 
 
@@ -1854,7 +2138,7 @@ curl -s "https://anyrouter.top/v1/chat/completions" \
 
 ## 🔔 크레딧 변동 알림 받기
 
-CI가 6시간마다 각 사이트의 공개 엔드포인트를 조회해 이전 스냅샷과 항목별로 비교합니다 (현재까지 477개 샘플, 약 126.9일치 누적). 크레딧 변경, 장애·복구, 모델 및 가격 변동이 자동 기록됩니다:
+CI가 6시간마다 각 사이트의 공개 엔드포인트를 조회해 이전 스냅샷과 항목별로 비교합니다 (현재까지 483개 샘플, 약 127.9일치 누적). 크레딧 변경, 장애·복구, 모델 및 가격 변동이 자동 기록됩니다:
 
 - GitHub 오른쪽 상단 Watch → Custom → Releases를 선택하면 주요 변경 시 이메일 알림을 받습니다
 - [Atom 피드 (중국어)](https://wangpanying.github.io/ai-coding-welfare/feed.xml)을 RSS 리더, Feedly 또는 Telegram 봇으로 구독하세요

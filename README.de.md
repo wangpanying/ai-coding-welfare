@@ -5,16 +5,16 @@
 <p align="center">Community-Gateways, kostenloses API-Guthaben und günstige Tarife für Claude Code, Codex und andere KI-Programmierwerkzeuge.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dienste-21%20Dienste-blue" alt="Dienste">
-  <img src="https://img.shields.io/badge/Kommerziell-11%20Dienste-7c5cff" alt="Kommerziell">
+  <img src="https://img.shields.io/badge/Dienste-22%20Dienste-blue" alt="Dienste">
+  <img src="https://img.shields.io/badge/Kommerziell-12%20Dienste-7c5cff" alt="Kommerziell">
   <img src="https://img.shields.io/badge/Kostenlos-10%20Dienste-10b981" alt="Kostenlos">
-  <img src="https://img.shields.io/badge/Online-17%2F21-orange" alt="Online">
+  <img src="https://img.shields.io/badge/Online-22%2F22-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Max.%20Tag%201-Bis%20zu%20%241000-success" alt="Max. Tag 1">
-  <img src="https://img.shields.io/badge/Datenstand-2026--12--26%2005.57%20UTC-informational" alt="Datenstand">
+  <img src="https://img.shields.io/badge/Datenstand-2026--12--27%2005.49%20UTC-informational" alt="Datenstand">
 </p>
 
 <p align="center">
-  <b>💼 Kommerzielle Relays:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API Registrieren</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Registrieren</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode Registrieren</b></a> · <a href="https://redapi.vip/register"><b>Redapi Registrieren</b></a> · <a href="https://mirasim.ai/"><b>Mirasim Registrieren</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code Registrieren</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay Registrieren</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay Registrieren</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix Registrieren</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 Registrieren</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent Registrieren</b></a><br>
+  <b>💼 Kommerzielle Relays:</b> <a href="https://api.wuxiankeneng.top/register"><b>无限可能 API Registrieren</b></a> · <a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>OpenDesign Router Registrieren</b></a> · <a href="https://docode.cc/register?aff=suPH"><b>DoCode Registrieren</b></a> · <a href="https://redapi.vip/register"><b>Redapi Registrieren</b></a> · <a href="https://llmlux.com/login?c=c_g7niflo2"><b>LLMlux Registrieren</b></a> · <a href="https://mirasim.ai/"><b>Mirasim Registrieren</b></a> · <a href="https://happycodeai.com/register"><b>Happy Code Registrieren</b></a> · <a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Prime Relay Registrieren</b></a> · <a href="https://codex-relay.codes/register?aff=UjvP"><b>Codex Relay Registrieren</b></a> · <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Matrix Registrieren</b></a> · <a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>万家灯火 Registrieren</b></a> · <a href="https://claudeagent.com.cn/sign-up"><b>Claude Agent Registrieren</b></a><br>
   <b>🎁 Kostenlose Community-Relays:</b> <a href="https://free.pirten.com/"><b>Pirten 开发者计划 Registrieren</b></a> · <a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>12ZX Registrieren</b></a> · <a href="https://ai.chatflowsai.com/register"><b>ChatflowsAI Registrieren</b></a> · <a href="https://sub.omniai.cc/register"><b>OmniAI Registrieren</b></a> · <a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>星驰管家 Registrieren</b></a> · <a href="https://jarvisai.to/register"><b>贾维斯 Registrieren</b></a> · <a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>KEY RUO Registrieren</b></a> · <a href="https://openminds.one/register"><b>OpenMinds Registrieren</b></a> · <a href="https://agentrouter.org/register?aff=NVN4"><b>AgentRouter Registrieren</b></a> · <a href="https://anyrouter.top/register?aff=LEGK"><b>AnyRouter Registrieren</b></a>
 </p>
 
@@ -62,40 +62,221 @@ Dieses Verzeichnis ist in zwei Ranglisten unterteilt — Kommerzielle Relays und
 
 ### 💼 Kommerzielle Relays
 
-> **11 Dienste** · Erfordert Bezahlung oder Aufladung (teilweise mit kleinem Test- oder Check-in-Guthaben). Bietet besseren Datenschutz, höhere Stabilität, schnellere Antworten und mehr Parallelität für die tägliche Entwicklung.
+> **12 Dienste** · Erfordert Bezahlung oder Aufladung (teilweise mit kleinem Test- oder Check-in-Guthaben). Bietet besseren Datenschutz, höhere Stabilität, schnellere Antworten und mehr Parallelität für die tägliche Entwicklung.
 
-| Anbieter | Status | Bewertung | Guthaben am ersten Tag / Tarif | Guthaben-Aufschlüsselung | Tägliches Guthaben | Protokoll | Modelle | Registrieren | Einladungscode | Hinweise |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **无限可能 API** | 🔴 Prüfung fehlgeschlagen | [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng) | **1 interne Einheiten (keine USD)** | Registrierung 0.5 interne Einheiten (keine USD) + Erster Check-in 0.5 interne Einheiten (keine USD) | 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Bild** | [Dienst öffnen / registrieren →](https://api.wuxiankeneng.top/register) | — | Vollständigen Link mit aff= nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt |
-| **OpenDesign Router** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-opendesign-router) | **Nicht öffentlich angegeben** | — | Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt. | Anthropic + OpenAI | **Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 und 100+ Modelle** | [Dienst öffnen / registrieren →](https://router.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_138) | Im Link enthalten | Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay &amp; Visa/Mastercard. |
-| **DoCode** | 🔴 Prüfung fehlgeschlagen | [Bewertung schreiben](https://ai.6659993.xyz/t/site-docode) | **300 interne Einheiten (keine USD)** | Registrierung 50 interne Einheiten (keine USD) + Empfehlungsbonus 250 interne Einheiten (keine USD) | Kostenlose Verlosung + Rabattgutscheine für Aufladungen | Anthropic + OpenAI | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://docode.cc/register?aff=suPH) | `suPH` | Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten |
-| **Redapi** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-redapi) | **50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben** | Nach QQ-Beitritt und Kontoverknüpfung erhalten 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben | Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / chinesische Modelle** | [Dienst öffnen / registrieren →](https://redapi.vip/register) | — | QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto |
-| **Mirasim** | 🔴 Prüfung fehlgeschlagen | [Bewertung schreiben](https://ai.6659993.xyz/t/site-mirasim) | **$5** | „Get started“ abschließen $5 | Nicht öffentlich angegeben | Mirasim-Client | **Claude / GPT / Gemini / Kimi / DeepSeek usw.** | [Dienst öffnen / registrieren →](https://mirasim.ai/) | — | Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung |
-| **Happy Code** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-happycode) | **$100** | Registrierung $100 | Nicht öffentlich angegeben | Im Dashboard prüfen | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://happycodeai.com/register) | — | Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern |
-| **Prime Relay** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-primerelay) | **$20** | Registrierung $20 | Tägliche Check-ins verfügbar | OpenAI | **Claude / GPT usw.** | [Dienst öffnen / registrieren →](https://www.primerelay.online/register?aff=5W2YYP5PTEBM) | Im Link enthalten | Beitritt zur QQ-Gruppe 239561070 erforderlich |
-| **Codex Relay** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-codex-relay) | **$10** | Registrierung $10 | Nicht öffentlich angegeben | Im Dashboard prüfen | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://codex-relay.codes/register?aff=UjvP) | Im Link enthalten | — |
-| **Matrix** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-matrix) | **Nicht öffentlich angegeben** | — | Nicht öffentlich angegeben | OpenAI-kompatibel | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth) | Im Link enthalten | — |
-| **万家灯火** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-wanjiadenghuo) | **50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben** | Nach QQ-Beitritt und Kontoverknüpfung erhalten 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben | Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in | Anthropic + OpenAI | **GPT / Claude / Gemini / Grok / chinesische Modelle** | [Dienst öffnen / registrieren →](https://wjapi.vip/register?aff=EV6E3UJZ4J3V) | Im Link enthalten | Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben |
-| **Claude Agent** | 🔴 Prüfung fehlgeschlagen | [Bewertung schreiben](https://ai.6659993.xyz/t/site-claudeagent) | **Nicht öffentlich angegeben** | — | Kein Check-in | Anthropic + OpenAI | **Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax** | [Dienst öffnen / registrieren →](https://claudeagent.com.cn/sign-up) | — | Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang. |
+<table width="100%">
+<thead>
+<tr><th width="20%">Anbieter · Bewertung</th><th width="34%">Guthaben am ersten Tag / Tarif · Tägliches Guthaben</th><th width="27%">Protokoll · Modelle</th><th width="19%" align="center">Registrieren · Einladungscode</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>无限可能 API</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-wuxiankeneng">⭐ 5 (3)</a></sub></td>
+<td><b>1 interne Einheiten (keine USD)</b><br><sub>Guthaben-Aufschlüsselung: Registrierung 0.5 interne Einheiten (keine USD) + Erster Check-in 0.5 interne Einheiten (keine USD)</sub><br><sub>Tägliches Guthaben: 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / GPT Image / Gemini Bild</b></td>
+<td align="center"><a href="https://api.wuxiankeneng.top/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Vollständigen Link mit aff= nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenDesign Router</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-opendesign-router">Bewertung schreiben</a></sub></td>
+<td><b>Nicht öffentlich angegeben</b><br><sub>Tägliches Guthaben: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Opus 5.5 / Sonnet 5.5 / GPT / Gemini 3.8 / DeepSeek V4.1 / GLM 5.4 und 100+ Modelle</b></td>
+<td align="center"><a href="https://router.open-design.ai/?utm_source=affiliate&amp;utm_medium=creator&amp;utm_campaign=affiliate_evergreen&amp;utm_content=aff_138"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay &amp; Visa/Mastercard.</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>DoCode</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-docode">Bewertung schreiben</a></sub></td>
+<td><b>300 interne Einheiten (keine USD)</b><br><sub>Guthaben-Aufschlüsselung: Registrierung 50 interne Einheiten (keine USD) + Empfehlungsbonus 250 interne Einheiten (keine USD)</sub><br><sub>Tägliches Guthaben: Kostenlose Verlosung + Rabattgutscheine für Aufladungen</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://docode.cc/register?aff=suPH"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: <code>suPH</code></sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Redapi</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-redapi">Bewertung schreiben</a></sub></td>
+<td><b>50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben</b><br><sub>Guthaben-Aufschlüsselung: Nach QQ-Beitritt und Kontoverknüpfung erhalten 50 interne Einheiten (keine USD) + 0.5 interne Einheiten (keine USD) allgemeines Guthaben</sub><br><sub>Tägliches Guthaben: Check-in per /签到 in der QQ-Gruppe; Prämien und Bedingungen laut Gruppe</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / chinesische Modelle</b></td>
+<td align="center"><a href="https://redapi.vip/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>LLMlux</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-llmlux">Bewertung schreiben</a></sub></td>
+<td><b>¥0.6</b><br><sub>Guthaben-Aufschlüsselung: Registrierung ¥0.5 + Erster Check-in ¥0.1</sub><br><sub>Tägliches Guthaben: ¥0.1/Tag · Täglicher Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude / GPT / Gemini / DeepSeek / GLM / Kling / Seedance / Suno und 310 Modelle</b></td>
+<td align="center"><a href="https://llmlux.com/login?c=c_g7niflo2"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Vollständigen Empfehlungslink nutzen (c=c_g7niflo2 behalten); CNY-Abrechnung nach Verbrauch (kein USD); E-Mail-Code oder Google-Login mit Cloudflare-Check; 310 Modellpreise ohne Login unter <a href="https://llmlux.com/pricing">https://llmlux.com/pricing</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Mirasim</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-mirasim">Bewertung schreiben</a></sub></td>
+<td><b>$5</b><br><sub>Guthaben-Aufschlüsselung: „Get started“ abschließen $5</sub><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>Mirasim-Client</code><br><b>Claude / GPT / Gemini / Kimi / DeepSeek usw.</b></td>
+<td align="center"><a href="https://mirasim.ai/"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Happy Code</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-happycode">Bewertung schreiben</a></sub></td>
+<td><b>$100</b><br><sub>Guthaben-Aufschlüsselung: Registrierung $100</sub><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>Im Dashboard prüfen</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://happycodeai.com/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Prime Relay</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-primerelay">Bewertung schreiben</a></sub></td>
+<td><b>$20</b><br><sub>Guthaben-Aufschlüsselung: Registrierung $20</sub><br><sub>Tägliches Guthaben: Tägliche Check-ins verfügbar</sub></td>
+<td><code>OpenAI</code><br><b>Claude / GPT usw.</b></td>
+<td align="center"><a href="https://www.primerelay.online/register?aff=5W2YYP5PTEBM"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Beitritt zur QQ-Gruppe 239561070 erforderlich</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Codex Relay</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-codex-relay">Bewertung schreiben</a></sub></td>
+<td><b>$10</b><br><sub>Guthaben-Aufschlüsselung: Registrierung $10</sub><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>Im Dashboard prüfen</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://codex-relay.codes/register?aff=UjvP"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Matrix</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-matrix">Bewertung schreiben</a></sub></td>
+<td><b>Nicht öffentlich angegeben</b><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>OpenAI-kompatibel</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>万家灯火</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-wanjiadenghuo">Bewertung schreiben</a></sub></td>
+<td><b>50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</b><br><sub>Guthaben-Aufschlüsselung: Nach QQ-Beitritt und Kontoverknüpfung erhalten 50 interne Einheiten (keine USD) + ¥2 allgemeines Testguthaben</sub><br><sub>Tägliches Guthaben: Nach einer Aufladung von CNY 10: zufällig CNY 0,1–1 allgemeines Guthaben pro täglichem Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>GPT / Claude / Gemini / Grok / chinesische Modelle</b></td>
+<td align="center"><a href="https://wjapi.vip/register?aff=EV6E3UJZ4J3V"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>Claude Agent</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-claudeagent">Bewertung schreiben</a></sub></td>
+<td><b>Nicht öffentlich angegeben</b><br><sub>Tägliches Guthaben: Kein Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / DeepSeek / GLM / MiniMax</b></td>
+<td align="center"><a href="https://claudeagent.com.cn/sign-up"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.</sub></td></tr>
+</tbody>
+</table>
 
 ### 🎁 Kostenlose Community-Relays
 
 > **10 Dienste** · Kostenlos per Startguthaben, täglichem Check-in, Tageskontingent oder Datenlizenz-Programm nutzbar. Datenschutz ist jedoch meist schwach (Anfragen können protokolliert oder für Modelltraining genutzt werden), Ausfälle sind häufig und die Geschwindigkeit meist geringer — nur für kostenlose Tests und unkritische Privatprojekte.
 
-| Anbieter | Status | Bewertung | Guthaben am ersten Tag / Tarif | Guthaben-Aufschlüsselung | Tägliches Guthaben | Protokoll | Modelle | Registrieren | Einladungscode | Hinweise |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Pirten 开发者计划** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-pirten) | **Nicht öffentlich angegeben** | — | Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in). | Anthropic + OpenAI | **gpt-6.3-astra** | [Dienst öffnen / registrieren →](https://free.pirten.com/) | — | Nutze https://free.pirten.com/ (ref= beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität |
-| **12ZX** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-12zx) | **≈100 interne Einheiten (keine USD)** | Erster Check-in ≈100 interne Einheiten (keine USD) | ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in | OpenAI | **GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex** | [Dienst öffnen / registrieren →](https://www.12zx.net/auth?mode=register&via=main) | Im Link enthalten | Über https://www.12zx.net/auth?mode=register&amp;via=main (mit ref=) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch |
-| **ChatflowsAI** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-chatflowsai) | **50 interne Einheiten (keine USD)** | Erster Check-in 50 interne Einheiten (keine USD) | 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in | Im Dashboard prüfen | **GPT-6.2 Serie** | [Dienst öffnen / registrieren →](https://ai.chatflowsai.com/register) | — | Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten |
-| **OmniAI** | 🟢 Erreichbar | [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai) | **Nicht öffentlich angegeben** | — | Nicht öffentlich angegeben | Im Dashboard prüfen | **GPT-6 Serie** | [Dienst öffnen / registrieren →](https://sub.omniai.cc/register) | — | Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben |
-| **星驰管家** | 🟢 Erreichbar | [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi) | **$1000** | Über diesen Einladungslink registrieren $1000 | Nicht öffentlich angegeben | Im Telegram-Bot prüfen | **GPT6a** | [Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) | Im Link enthalten | Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus |
-| **贾维斯** | 🟢 Erreichbar | [⭐ 2 (1)](https://ai.6659993.xyz/t/site-jarvis) | **≈$300** | Erster Check-in ≈$300 | ≈$300/Tag · Täglicher Check-in | OpenAI | **gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra** | [Dienst öffnen / registrieren →](https://jarvisai.to/register) | — | Über den vollständigen Empfehlungslink registrieren, aff= beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden |
-| **KEY RUO** | 🟢 Erreichbar | [⭐ 3 (1)](https://ai.6659993.xyz/t/site-keyruo) | **200 Punkte** | Einlösecode aus der Telegram-Gruppe 100 Punkte + Erster Check-in 100 Punkte | 100 Punkte/Tag · Täglicher Check-in | Anthropic + OpenAI | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://t.me/+D78ZY7g6x4MzNDBh) | — | Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen |
-| **OpenMinds** | 🟢 Erreichbar | [Bewertung schreiben](https://ai.6659993.xyz/t/site-openminds) | **200 interne Einheiten (keine USD)** | Tageskontingent (wird zurückgesetzt; kein Übertrag) 200 interne Einheiten (keine USD) | 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag) | Codex CLI | **gpt-6.1-sol / gpt-6-astra** | [Dienst öffnen / registrieren →](https://openminds.one/register) | — | Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one |
-| **AgentRouter** | 🟢 Erreichbar | [⭐ 4.5 (2)](https://ai.6659993.xyz/t/site-agentrouter) | **$175** | Registrierung $100 + Empfehlungsbonus $50 + Erster Check-in $25 | $25/Tag · Täglicher Check-in | Anthropic + OpenAI | 4 öffentlich | [Dienst öffnen / registrieren →](https://agentrouter.org/register?aff=NVN4) | Im Link enthalten | Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich |
-| **AnyRouter** | 🟢 Erreichbar | [⭐ 5 (2)](https://ai.6659993.xyz/t/site-anyrouter) | **$150** | Registrierung $75 + Empfehlungsbonus $50 + Erster Check-in $25 | $25/Tag · Täglicher Check-in | Anthropic + OpenAI | Im Dashboard prüfen | [Dienst öffnen / registrieren →](https://anyrouter.top/register?aff=LEGK) | Im Link enthalten | Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich |
+<table width="100%">
+<thead>
+<tr><th width="20%">Anbieter · Bewertung</th><th width="34%">Guthaben am ersten Tag / Tarif · Tägliches Guthaben</th><th width="27%">Protokoll · Modelle</th><th width="19%" align="center">Registrieren · Einladungscode</th></tr>
+</thead>
+<tbody>
+<tr valign="top">
+<td><b>Pirten 开发者计划</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-pirten">Bewertung schreiben</a></sub></td>
+<td><b>Nicht öffentlich angegeben</b><br><sub>Tägliches Guthaben: Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in).</sub></td>
+<td><code>Anthropic + OpenAI</code><br><b>gpt-6.3-astra</b></td>
+<td align="center"><a href="https://free.pirten.com/"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Nutze <a href="https://free.pirten.com/">https://free.pirten.com/</a> (ref= beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>12ZX</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-12zx">Bewertung schreiben</a></sub></td>
+<td><b>≈100 interne Einheiten (keine USD)</b><br><sub>Guthaben-Aufschlüsselung: Erster Check-in ≈100 interne Einheiten (keine USD)</sub><br><sub>Tägliches Guthaben: ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in</sub></td>
+<td><code>OpenAI</code><br><b>GPT-6.3-Astra / GPT-6.2 / GPT-6.1 / Codex</b></td>
+<td align="center"><a href="https://www.12zx.net/auth?mode=register&amp;via=main"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Über <a href="https://www.12zx.net/auth?mode=register&amp;via=main">https://www.12zx.net/auth?mode=register&amp;via=main</a> (mit ref=) registrieren und auf <a href="https://api.12zx.net/">https://api.12zx.net</a> per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>ChatflowsAI</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-chatflowsai">Bewertung schreiben</a></sub></td>
+<td><b>50 interne Einheiten (keine USD)</b><br><sub>Guthaben-Aufschlüsselung: Erster Check-in 50 interne Einheiten (keine USD)</sub><br><sub>Tägliches Guthaben: 50 interne Einheiten (keine USD)/Tag · Täglicher Check-in</sub></td>
+<td><code>Im Dashboard prüfen</code><br><b>GPT-6.2 Serie</b></td>
+<td align="center"><a href="https://ai.chatflowsai.com/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Einladungscode per Beitritt zur Telegram-Gruppe <a href="https://t.me/+FSgo-MTBEN5hNGY0">https://t.me/+FSgo-MTBEN5hNGY0</a> und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OmniAI</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-omniai">⭐ 4 (1)</a></sub></td>
+<td><b>Nicht öffentlich angegeben</b><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>Im Dashboard prüfen</code><br><b>GPT-6 Serie</b></td>
+<td align="center"><a href="https://sub.omniai.cc/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Einladungscode über @OmniAI_cc_Assistant_Bot (<a href="https://t.me/OmniAI_cc_Assistant_Bot">https://t.me/OmniAI_cc_Assistant_Bot</a>); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>星驰管家</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-xingchi">⭐ 4 (8)</a></sub></td>
+<td><b>$1000</b><br><sub>Guthaben-Aufschlüsselung: Über diesen Einladungslink registrieren $1000</sub><br><sub>Tägliches Guthaben: Nicht öffentlich angegeben</sub></td>
+<td><code>Im Telegram-Bot prüfen</code><br><b>GPT6a</b></td>
+<td align="center"><a href="https://t.me/xingchi66bot?start=inv_8111640723"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>贾维斯</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-jarvis">⭐ 2 (1)</a></sub></td>
+<td><b>≈$300</b><br><sub>Guthaben-Aufschlüsselung: Erster Check-in ≈$300</sub><br><sub>Tägliches Guthaben: ≈$300/Tag · Täglicher Check-in</sub></td>
+<td><code>OpenAI</code><br><b>gpt-6.1-sol / gpt-6.3-astra / gpt-6-astra</b></td>
+<td align="center"><a href="https://jarvisai.to/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Über den vollständigen Empfehlungslink registrieren, aff= beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt <a href="https://jarvisai.to/v1">https://jarvisai.to/v1</a> verwenden</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>KEY RUO</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-keyruo">⭐ 3 (1)</a></sub></td>
+<td><b>200 Punkte</b><br><sub>Guthaben-Aufschlüsselung: Einlösecode aus der Telegram-Gruppe 100 Punkte + Erster Check-in 100 Punkte</sub><br><sub>Tägliches Guthaben: 100 Punkte/Tag · Täglicher Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://t.me/+D78ZY7g6x4MzNDBh"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf <a href="https://www.keyruo.com/">https://www.keyruo.com</a> registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>OpenMinds</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-openminds">Bewertung schreiben</a></sub></td>
+<td><b>200 interne Einheiten (keine USD)</b><br><sub>Guthaben-Aufschlüsselung: Tageskontingent (wird zurückgesetzt; kein Übertrag) 200 interne Einheiten (keine USD)</sub><br><sub>Tägliches Guthaben: 200 interne Einheiten (keine USD)/Tag · Tageskontingent (wird zurückgesetzt; kein Übertrag)</sub></td>
+<td><code>Codex CLI</code><br><b>gpt-6.1-sol / gpt-6-astra</b></td>
+<td align="center"><a href="https://openminds.one/register"><b>Dienst öffnen / registrieren →</b></a><br><sub>Einladungscode: —</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in <a href="https://t.me/openminds_one">https://t.me/openminds_one</a></sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AgentRouter</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-agentrouter">⭐ 4.5 (2)</a></sub></td>
+<td><b>$175</b><br><sub>Guthaben-Aufschlüsselung: Registrierung $100 + Empfehlungsbonus $50 + Erster Check-in $25</sub><br><sub>Tägliches Guthaben: $25/Tag · Täglicher Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br>4 öffentlich</td>
+<td align="center"><a href="https://agentrouter.org/register?aff=NVN4"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich</sub></td></tr>
+</tbody>
+<tbody>
+<tr valign="top">
+<td><b>AnyRouter</b><br>🟢 Erreichbar<br><sub><a href="https://ai.6659993.xyz/t/site-anyrouter">⭐ 5 (2)</a></sub></td>
+<td><b>$150</b><br><sub>Guthaben-Aufschlüsselung: Registrierung $75 + Empfehlungsbonus $50 + Erster Check-in $25</sub><br><sub>Tägliches Guthaben: $25/Tag · Täglicher Check-in</sub></td>
+<td><code>Anthropic + OpenAI</code><br><sub>Im Dashboard prüfen</sub></td>
+<td align="center"><a href="https://anyrouter.top/register?aff=LEGK"><b>Dienst öffnen / registrieren →</b></a><br><sub>Im Link enthalten</sub></td>
+</tr>
+<tr><td colspan="4"><sub><b>Hinweise:</b> Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich</sub></td></tr>
+</tbody>
+</table>
 
-> **Datenstand:** `2026-12-26 05:57 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
+> **Datenstand:** `2026-12-27 05:49 UTC` · Guthaben am ersten Tag = Registrierung + Empfehlung + erster Check-in (oder ein Tageskontingent). Es handelt sich um getrennte Dienstguthaben, nicht um Bargeld. Punkte, interne Einheiten, kostenpflichtige Tarife, archivierte Dienste und geschlossene Registrierungen zählen nicht zur USD-Summe. Bedingungen und tatsächliche Gutschriften können abweichen.
 >
 > „Nutzerbewertung“ stammt aus dem [Tokenhub FREE Forum](https://ai.6659993.xyz/ratings), zählt nur verifizierte Mitglieder und wird mit dieser Seite aktualisiert. Betreiber können ihren eigenen Dienst weder bewerten noch gegen Bezahlung ändern.
 >
@@ -127,9 +308,9 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 Dienste im Detail
 
-> **💼 Kommerzielle Relays — Details (11 Dienste)** — Kostenpflichtig · Besserer Datenschutz, stabiler & schneller
+> **💼 Kommerzielle Relays — Details (12 Dienste)** — Kostenpflichtig · Besserer Datenschutz, stabiler & schneller
 
-### 🔴 无限可能 API
+### 🟢 无限可能 API
 
 > Sub2API-Plattform mit 0,5 internen Einheiten bei Registrierung und 0,5 pro täglichem Check-in, 0,12x Text-Multiplikator, OpenAI Responses API und Bildmodellen.
 
@@ -139,17 +320,16 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 [Dienst öffnen / registrieren →](https://api.wuxiankeneng.top/register) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/wuxiankeneng/) · [⭐ 5 (3) · Bewertungen und Diskussion →](https://ai.6659993.xyz/t/site-wuxiankeneng)
 
-> Zwischengespeicherte Daten: Die letzte Prüfung lieferte keine neuen Daten. Letzter erfolgreicher Datenstand: 2026-12-25 22:57 UTC.
 
 - **Guthaben am ersten Tag / Tarif**: 1 interne Einheiten (keine USD)
 - **Bewertung**: [⭐ 5 (3)](https://ai.6659993.xyz/t/site-wuxiankeneng)
 - **Registrierung**: 0.5 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: 0.5 interne Einheiten (keine USD)/Tag · Täglicher Check-in
-- **Status**: Prüfung fehlgeschlagen
+- **Status**: Erreichbar
 - **Panel-Version**: 0.2.27
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 10496 ms
-- **Datenstand**: 2026-12-25 22:57 UTC
+- **API-Latenz**: 674 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Vollständigen Link mit aff= nutzen; nur @qq.com-Verifizierung, 1:1-RMB-Verhältnis und 0,12x Text-Multiplikator mit Cache-Rabatt
 
 
@@ -234,8 +414,8 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Tägliches Guthaben**: Go-Tarife erneuern sich im 5h/7d-Zyklus; Pay-as-you-go DeepSeek V4.1 Flash mit 80 % Rabatt.
 - **Status**: Erreichbar
-- **API-Latenz**: 250 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 319 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Vom 100K+ Star OpenDesign-Team; Bonus-Reset-Card bei Erstzahlung, CC Switch Ein-Klick-Setup, Alipay & Visa/Mastercard.
 
 
@@ -324,7 +504,7 @@ Nicht öffentlich angegeben
 
 ---
 
-### 🔴 DoCode
+### 🟢 DoCode
 
 > New-API-Gateway für Claude und GPT; Prämien werden in internen Einheiten vergeben, nicht in US-Dollar.
 
@@ -334,17 +514,16 @@ Nicht öffentlich angegeben
 
 [Dienst öffnen / registrieren →](https://docode.cc/register?aff=suPH) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/docode/) · [Bewertung schreiben →](https://ai.6659993.xyz/t/site-docode)
 
-> Zwischengespeicherte Daten: Die letzte Prüfung lieferte keine neuen Daten. Letzter erfolgreicher Datenstand: 2026-12-25 22:57 UTC.
 
 - **Guthaben am ersten Tag / Tarif**: 300 interne Einheiten (keine USD)
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-docode)
 - **Registrierung**: 50 interne Einheiten (keine USD)
 - **Empfehlungsbonus**: 250 interne Einheiten (keine USD)
 - **Tägliches Guthaben**: Kostenlose Verlosung + Rabattgutscheine für Aufladungen
-- **Status**: Prüfung fehlgeschlagen
+- **Status**: Erreichbar
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 10494 ms
-- **Datenstand**: 2026-12-25 22:57 UTC
+- **API-Latenz**: 617 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Tritt der QQ-Gruppe bei, um viele weitere Vorteile freizuschalten
 
 
@@ -453,8 +632,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 7832 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 588 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: QQ-Gruppe 894796942: „/绑定“ mit der Anmelde-E-Mail senden; einmal pro Website- und QQ-Konto
 
 
@@ -542,7 +721,113 @@ Nicht öffentlich angegeben
 
 ---
 
-### 🔴 Mirasim
+### 🟢 LLMlux
+
+> Günstiger Pay-as-you-go-Multimodell-Relay mit 310 Modellen (Claude, GPT, Gemini, DeepSeek, GLM sowie Kling, Seedance, PixVerse, Suno und Seedream für Bild, Video und Musik); ¥0.5 Startbonus + ¥0.1 kumulativer täglicher Check-in (in CNY, nicht USD), native Anthropic- und OpenAI-Endpunkte sowie integrierter Web-Workspace.
+
+<a href="https://llmlux.com/login?c=c_g7niflo2"><img src="https://img.shields.io/badge/Registrieren-LLMlux-brightgreen?style=for-the-badge" alt="Registrieren LLMlux"></a>
+
+**Rangliste**: 💼 Kommerzielle Relays (Kostenpflichtig · Besserer Datenschutz, stabiler & schneller)
+
+[Dienst öffnen / registrieren →](https://llmlux.com/login?c=c_g7niflo2) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/llmlux/) · [Bewertung schreiben →](https://ai.6659993.xyz/t/site-llmlux)
+
+
+- **Guthaben am ersten Tag / Tarif**: ¥0.6
+- **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-llmlux)
+- **Registrierung**: ¥0.5
+- **Tägliches Guthaben**: ¥0.1/Tag · Täglicher Check-in
+- **Status**: Erreichbar
+- **API-Latenz**: 1176 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
+- **Hinweise**: Vollständigen Empfehlungslink nutzen (c=c_g7niflo2 behalten); CNY-Abrechnung nach Verbrauch (kein USD); E-Mail-Code oder Google-Login mit Cloudflare-Check; 310 Modellpreise ohne Login unter https://llmlux.com/pricing
+
+
+#### Voraussetzungen für die Registrierung
+
+Hier ist kein Einladungscode hinterlegt. Registrierungslinks enthalten keinen Code und Einladungsboni zählen nicht zur Summe; die folgenden Einladungsbedingungen dienen nur zur Information. Öffne den vollständigen Empfehlungslink https://llmlux.com/login?c=c_g7niflo2 und behalte c=c_g7niflo2 bei (kein manueller Einladungscode nötig). Registrierung per E-Mail + Bestätigungscode oder Google-Login; Cloudflare-Prüfung und Zustimmung zu den Nutzungsbedingungen erforderlich.
+
+#### Prämien, Einschränkungen und wichtige Hinweise
+
+Guthaben wird in chinesischen Yuan (CNY, 1:1) geführt, nicht in US-Dollar: ¥0.5 entspricht etwa 0,07 USD (genug für rund 2 Bilder oder über 100 leichte Chat-Runden), und der tägliche Check-in fügt ¥0.1 ohne Verfall hinzu. Da LLMlux als günstiges Pay-as-you-go-Gateway und nicht als großer Gratis-Pool positioniert ist, werden die Gutschriften in CNY ausgewiesen und aus der USD-Summe ausgeschlossen. Alle 310 Modelle samt Einzelpreisen sind ohne Login unter https://llmlux.com/pricing einsehbar, die API-Dokumentation unter https://llmlux.com/docs. Direkte Dual-Protokoll-Anbindung: https://llmlux.com für Claude Code (/v1/messages) und https://llmlux.com/v1 für Codex / OpenAI-SDKs (/v1/chat/completions und /v1/responses). Der Web-Arbeitsbereich für Chat, Bild, Video und Musik teilt dasselbe Guthaben wie die API. Da das eigene Panel kein /api/status oder /api/pricing anbietet und robots.txt /api/ sperrt, prüft das automatische Monitoring /v1/models (HTTP 401 ohne Key bestätigt den Betrieb). Am 2026-12-26 wurden HTTP 200 auf /, /login?c=c_g7niflo2, /pricing und /docs sowie HTTP 401 auf /v1/models, /v1/messages, /v1/chat/completions und /v1/responses geprüft; die Boni von ¥0.5 und ¥0.1 stammen aus der Einreichung und wurden nicht eingeloggt getestet.
+
+#### Client-Einrichtung
+
+Erstelle im Dashboard einen API-Schlüssel und verwende nur ein für dein Konto verfügbares Modell. Anthropic-Basis-URLs enthalten kein /v1, OpenAI-kompatible URLs meist schon. Ein Protokoll-Endpunkt garantiert nicht die Unterstützung aller Modelle oder Clients.
+
+<details open><summary><b>Claude Code (Anthropic-kompatibel, Base URL ohne /v1)</b></summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL="https://llmlux.com"
+export ANTHROPIC_AUTH_TOKEN="DEIN_API_KEY"
+export ANTHROPIC_MODEL="<verfügbare Modell-ID im Dashboard prüfen>"
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://llmlux.com"
+$env:ANTHROPIC_AUTH_TOKEN = "DEIN_API_KEY"
+$env:ANTHROPIC_MODEL = "<verfügbare Modell-ID im Dashboard prüfen>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI (OpenAI-kompatibel, in ~/.codex/config.toml eintragen)</b></summary>
+
+```toml
+model = "<verfügbare Modell-ID im Dashboard prüfen>"
+model_provider = "llmlux"
+
+[model_providers.llmlux]
+name = "LLMlux"
+base_url = "https://llmlux.com/v1"
+env_key = "LLMLUX_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor &amp; allgemeine Clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="DEIN_API_KEY", base_url="https://llmlux.com/v1")
+resp = client.chat.completions.create(model="<verfügbare Modell-ID im Dashboard prüfen>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Setze Base URL = `https://llmlux.com/v1` und API Key = den in deinem Dashboard erstellten Schlüssel.
+
+</details>
+
+<details><summary><b>Verbindungs-Selbsttest</b></summary>
+
+```bash
+curl -s "https://llmlux.com/v1/chat/completions" \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<verfügbare Modell-ID im Dashboard prüfen>","messages":[{"role":"user","content":"ping"}]}'
+```
+
+</details>
+
+- Anthropic Base URL: `https://llmlux.com`
+- OpenAI Base URL: `https://llmlux.com/v1`
+- [Anbieterdokumentation (ggf. Chinesisch)](https://llmlux.com/docs)
+
+#### Öffentlicher Modell-Datenstand
+
+Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten bedeuten nicht, dass keine Modelle vorhanden sind. Aktuelle Preise, Kontogruppen und Verfügbarkeit im Dashboard prüfen. Preise pro Anfrage sind keine Tokenpreise.
+
+Nicht öffentlich angegeben
+
+[Vollständige Quellnotizen (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/sites/llmlux/)
+
+---
+
+### 🟢 Mirasim
 
 > Multi-Agent-Arbeitsumgebung fürs Programmieren. Empfehlungsstufen summieren sich auf bis zu 300 Credits (1 Credit = 1 US-Dollar); beim zeitlich begrenzten 10-fachen Token-Kontingent für GPT-6.2 entspricht das rund 3.000 US-Dollar GPT-Nutzung. Neue Nutzer, die sich über diesen Link anmelden, erhalten bis zu 15 Credits.
 
@@ -557,9 +842,9 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-mirasim)
 - **„Get started“ abschließen**: $5
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
-- **Status**: Prüfung fehlgeschlagen
-- **API-Latenz**: 10495 ms
-- **Datenstand**: 2026-12-26 05:57 UTC
+- **Status**: Erreichbar
+- **API-Latenz**: 3076 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Empfehlungsstufen bis zu 300 Credits – beim zeitlich begrenzten 10-fachen GPT-6.2-Kontingent rund 3.000 US-Dollar GPT-Nutzung
 
 
@@ -604,10 +889,10 @@ Nicht öffentlich angegeben
 - **Registrierung**: $100
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Panel-Version**: 0.0.160
+- **Panel-Version**: 0.0.161
 - **Anmeldemethoden**: OIDC (NodeLoc) / E-Mail / Passwort
-- **API-Latenz**: 6806 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 1988 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Der QQ-Gruppe 367746547 beitreten und beim Gruppeninhaber das Testpaket für Neukunden anfordern
 
 
@@ -651,8 +936,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $20
 - **Tägliches Guthaben**: Tägliche Check-ins verfügbar
 - **Status**: Erreichbar
-- **API-Latenz**: 6839 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 2112 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Beitritt zur QQ-Gruppe 239561070 erforderlich
 
 
@@ -735,8 +1020,8 @@ Nicht öffentlich angegeben
 - **Registrierung**: $10
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 6930 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 2865 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -778,8 +1063,8 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-matrix)
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 199 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 211 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 
 
 #### Voraussetzungen für die Registrierung
@@ -825,8 +1110,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 2.32.1
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 6286 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 2867 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Zum Erhalt der QQ-Gruppe 1064350952 beitreten und QQ verknüpfen; 50 Einheiten gelten nur für die vorgesehene GPT-Gruppe für einen Monat, Test-/Check-in-Guthaben ist allgemeines Guthaben
 
 
@@ -914,7 +1199,7 @@ Nicht öffentlich angegeben
 
 ---
 
-### 🔴 Claude Agent
+### 🟢 Claude Agent
 
 > Die befristete Aktion umfasst Flash-Modelle von DeepSeek, GLM und MiniMax. Für Claude gibt es einen separaten Zugang mit Abrechnung nach Verbrauch (claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5).
 
@@ -924,16 +1209,15 @@ Nicht öffentlich angegeben
 
 [Dienst öffnen / registrieren →](https://claudeagent.com.cn/sign-up) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/claudeagent/) · [Bewertung schreiben →](https://ai.6659993.xyz/t/site-claudeagent)
 
-> Zwischengespeicherte Daten: Die letzte Prüfung lieferte keine neuen Daten. Letzter erfolgreicher Datenstand: 2026-12-25 22:58 UTC.
 
 - **Guthaben am ersten Tag / Tarif**: Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-claudeagent)
 - **Tägliches Guthaben**: Kein Check-in
-- **Status**: Prüfung fehlgeschlagen
+- **Status**: Erreichbar
 - **Panel-Version**: v1.0.0-rc.21-rentals-v94-20261224
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 10492 ms
-- **Datenstand**: 2026-12-25 22:58 UTC
+- **API-Latenz**: 3120 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Ein Nutzer berichtet von guten Antworten über den nach Verbrauch abgerechneten Claude-Zugang.
 
 
@@ -1040,8 +1324,8 @@ Nicht öffentlich angegeben
 - **Tägliches Guthaben**: Standardmäßig unbegrenztes Kontingent (Parallelität automatisch 2–32 nach Bestehensquote; kein Check-in).
 - **Status**: Erreichbar
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 7866 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 930 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Nutze https://free.pirten.com/ (ref= beibehalten); nur @qq.com, ab 18 Jahren mit eingetippter Datenlizenz-Zustimmung (OVH FR/US); nur Text, nur unkritische Privatprojekte, 2–32 Parallelität
 
 
@@ -1147,8 +1431,8 @@ Nicht öffentlich angegeben
 - **Bewertung**: [Bewertung schreiben](https://ai.6659993.xyz/t/site-12zx)
 - **Tägliches Guthaben**: ≈100 interne Einheiten (keine USD)/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 7891 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 817 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Über https://www.12zx.net/auth?mode=register&via=main (mit ref=) registrieren und auf https://api.12zx.net per Hauptseiten-OIDC anmelden; nur OpenAI /v1/responses (/v1/messages und /v1/chat/completions aus); nur Coding, Datenerfassung aktiv, 24h-Ablauf nach Tausch
 
 
@@ -1235,8 +1519,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.18
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 7779 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 865 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Einladungscode per Beitritt zur Telegram-Gruppe https://t.me/+FSgo-MTBEN5hNGY0 und Direktnachricht an den Bot; aff verknüpft nur den Werber. Per Bot-DM gibt es außerdem Neukunden-Guthaben und stündlichen Check-in (3 Einheiten/Std., 24-mal/Tag; kein Gruppen-Spam); Konsole bietet täglich ab 12:00 Uhr Pekinger Zeit 50 interne Einheiten
 
 
@@ -1281,10 +1565,10 @@ Nicht öffentlich angegeben
 - **Bewertung**: [⭐ 4 (1)](https://ai.6659993.xyz/t/site-omniai)
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **Panel-Version**: 0.2.18-upstreamhdr-keylimit
+- **Panel-Version**: 0.2.18-openai-models
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 7760 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 914 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Einladungscode über @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot); über den Link dieser Seite registrieren: 800 interne Einheiten nach dem ersten gültigen Aufruf, weitere 1000 ab 500 gültigen Ausgaben
 
 
@@ -1322,16 +1606,16 @@ Nicht öffentlich angegeben
 
 **Rangliste**: 🎁 Kostenlose Community-Relays (Gratis · Schwacher Datenschutz (Daten ggf. für Training), instabil & langsamer)
 
-[Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/xingchi/) · [⭐ 3.7 (6) · Bewertungen und Diskussion →](https://ai.6659993.xyz/t/site-xingchi)
+[Dienst öffnen / registrieren →](https://t.me/xingchi66bot?start=inv_8111640723) · [Details](https://wangpanying.github.io/ai-coding-welfare/de/sites/xingchi/) · [⭐ 4 (8) · Bewertungen und Diskussion →](https://ai.6659993.xyz/t/site-xingchi)
 
 
 - **Guthaben am ersten Tag / Tarif**: $1000
-- **Bewertung**: [⭐ 3.7 (6)](https://ai.6659993.xyz/t/site-xingchi)
+- **Bewertung**: [⭐ 4 (8)](https://ai.6659993.xyz/t/site-xingchi)
 - **Über diesen Einladungslink registrieren**: $1000
 - **Tägliches Guthaben**: Nicht öffentlich angegeben
 - **Status**: Erreichbar
-- **API-Latenz**: 8132 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 1265 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Multiplikator 0.25, GPT6a und großzügiges Guthaben; verwende diesen Einladungslink für den Registrierungsbonus
 
 
@@ -1377,8 +1661,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 7795 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 1004 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Über den vollständigen Empfehlungslink registrieren, aff= beibehalten, zuerst einchecken und den OpenAI-Responses-Endpunkt https://jarvisai.to/v1 verwenden
 
 
@@ -1468,8 +1752,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.30
 - **Anmeldemethoden**: LinuxDO / E-Mail / Passwort
-- **API-Latenz**: 7733 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 1330 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Über den Link dieser Seite der Telegram-Gruppe „keyruo公益“ beitreten und per DM beim Bot einen Einlösecode über 100 Punkte holen, dann auf https://www.keyruo.com registrieren (oder per LINUX DO anmelden) und auf der Seite „兑换“ einlösen
 
 
@@ -1576,8 +1860,8 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: 0.2.29
 - **Anmeldemethoden**: E-Mail / Passwort
-- **API-Latenz**: 7765 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 1003 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Reset um 0:00 Uhr Pekinger Zeit: „每日领取“ füllt das Guthaben auf das Tageskontingent auf (mindestens 200 interne Einheiten, kein Übertrag); Bonuscodes um 16:00 und 20:00 Uhr in https://t.me/openminds_one
 
 
@@ -1626,7 +1910,7 @@ Nicht öffentlich angegeben
 - **Status**: Erreichbar
 - **Panel-Version**: init-20260918-cbda758f
 - **Anmeldemethoden**: GitHub / LinuxDO
-- **API-Latenz**: 254 ms
+- **API-Latenz**: 245 ms
 - **Datenstand**: 2026-09-23 14:55 UTC
 - **Hinweise**: Zur Registrierung ist ein mindestens 1 Jahr altes GitHub-Konto erforderlich
 
@@ -1741,8 +2025,8 @@ Aufgeführt werden nur Modelle aus dem öffentlichen Datenstand; fehlende Daten 
 - **Empfehlungsbonus**: $50
 - **Tägliches Guthaben**: $25/Tag · Täglicher Check-in
 - **Status**: Erreichbar
-- **API-Latenz**: 142 ms
-- **Datenstand**: 2026-12-26 05:56 UTC
+- **API-Latenz**: 164 ms
+- **Datenstand**: 2026-12-27 05:49 UTC
 - **Hinweise**: Zur Registrierung ist ein LinuxDO-Konto der Stufe 2 erforderlich
 
 
@@ -1854,7 +2138,7 @@ Keine Registrierungsempfehlung, keine Einbeziehung in Summen und keine weiteren 
 
 ## 🔔 Benachrichtigungen bei Guthabenänderungen
 
-CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 477 Messpunkte über ≈126.9 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
+CI prüft alle 6 Stunden öffentliche Endpunkte und vergleicht jedes Feld mit dem vorherigen Snapshot (bisher 483 Messpunkte über ≈127.9 Tage). Guthabenänderungen, Ausfälle, Wiederherstellungen und Preisänderungen werden automatisch protokolliert:
 
 - Klicke oben rechts auf GitHub auf Watch → Custom → Releases für E-Mail-Benachrichtigungen bei wichtigen Änderungen
 - Abonniere [Atom-Feed (Chinesisch)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) in einem RSS-Reader, Feedly oder Telegram-Bot
