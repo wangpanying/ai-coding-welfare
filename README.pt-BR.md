@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Relay%20gratuito-10%20sites-10b981" alt="Relay gratuito">
   <img src="https://img.shields.io/badge/Online-22%2F22-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/M%C3%A1x.%20dia%201-At%C3%A9%20%241000-success" alt="Máx. dia 1">
-  <img src="https://img.shields.io/badge/Dados%20atualizados%20em-2027--01--01%2006.58%20UTC-informational" alt="Dados atualizados em">
+  <img src="https://img.shields.io/badge/Dados%20atualizados%20em-2027--01--02%2006.23%20UTC-informational" alt="Dados atualizados em">
 </p>
 
 <p align="center">
@@ -276,7 +276,7 @@ Este diretório está dividido em dois rankings — Relays comerciais e Relays p
 </tbody>
 </table>
 
-> **Dados atualizados em:** `2027-01-01 06:58 UTC` · Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
+> **Dados atualizados em:** `2027-01-02 06:23 UTC` · Crédito no primeiro dia = cadastro + indicação + primeiro check-in (ou uma cota diária). São saldos separados em cada serviço, não dinheiro. Pontos, unidades internas, planos pagos, serviços arquivados e cadastros fechados ficam fora do total em USD. Condições e créditos recebidos podem variar.
 >
 > “Avaliação dos usuários” vem do [Fórum Tokenhub FREE](https://ai.6659993.xyz/ratings), conta apenas membros verificados e atualiza junto com esta página. Operadores não podem avaliar o próprio serviço nem pagar para alterar a nota.
 >
@@ -328,8 +328,8 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - **Status**: Acessível
 - **Versão do painel**: 0.2.27
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 609 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 526 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Use o link completo (mantenha aff=); apenas e-mail @qq.com, recarga 1:1 em RMB e multiplicador de texto 0,12x com cobrança por cache
 
 
@@ -414,8 +414,8 @@ Não divulgado publicamente
 - **Avaliação**: [Escrever avaliação](https://ai.6659993.xyz/t/site-opendesign-router)
 - **Créditos diários**: Planos Go renovam em janelas de 5h/7d; DeepSeek V4.1 Flash pay-as-you-go com 80% de desconto.
 - **Status**: Acessível
-- **Latência da API**: 261 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 194 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Da equipe OpenDesign (100K+ estrelas); Reset Card bônus na 1ª compra, integração via CC Switch, aceita Alipay e Visa/Mastercard.
 
 
@@ -522,8 +522,8 @@ Não divulgado publicamente
 - **Créditos diários**: Sorteio grátis + cupons de desconto para recarga
 - **Status**: Acessível
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 654 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 546 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Entre no grupo do QQ para desbloquear muito mais benefícios
 
 
@@ -632,8 +632,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 2.33.8
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 664 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 483 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Grupo do QQ 894796942: envie “/绑定” com o e-mail cadastrado para resgatar; uma vez por conta do site e do QQ
 
 
@@ -737,8 +737,8 @@ Não divulgado publicamente
 - **Cadastro**: ¥0.5
 - **Créditos diários**: ¥0.1/dia · Check-in diário
 - **Status**: Acessível
-- **Latência da API**: 1080 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 891 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Use o link completo de indicação (mantenha c=c_g7niflo2); cobrança em CNY pay-as-you-go (não USD); cadastro por e-mail + código ou Google com verificação Cloudflare; preços dos 310 modelos sem login em https://llmlux.com/pricing
 
 
@@ -843,8 +843,8 @@ Não divulgado publicamente
 - **Concluir o Get started**: $5
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 2716 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 2259 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Faixas de indicação somam até 300 créditos, cerca de US$ 3.000 em uso de GPT com os 10× tokens por tempo limitado do GPT-6.2
 
 
@@ -889,10 +889,10 @@ Não divulgado publicamente
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Versão do painel**: 0.0.167
+- **Versão do painel**: 0.0.170
 - **Métodos de login**: OIDC (NodeLoc) / E-mail / Senha
-- **Latência da API**: 1942 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 1581 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Entre no grupo QQ 367746547 e peça ao dono do grupo o pacote de teste para novos usuários
 
 
@@ -936,8 +936,8 @@ Não divulgado publicamente
 - **Cadastro**: $20
 - **Créditos diários**: Check-in diário disponível
 - **Status**: Acessível
-- **Latência da API**: 1851 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 1700 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: É necessário entrar no grupo do QQ 239561070
 
 
@@ -1020,8 +1020,8 @@ Não divulgado publicamente
 - **Cadastro**: $10
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 2471 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 2046 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 
 
 #### Requisitos de cadastro
@@ -1063,8 +1063,8 @@ Não divulgado publicamente
 - **Avaliação**: [Escrever avaliação](https://ai.6659993.xyz/t/site-matrix)
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Latência da API**: 2801 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 2440 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 
 
 #### Requisitos de cadastro
@@ -1108,10 +1108,10 @@ Não divulgado publicamente
 - **Receba após entrar no QQ e vincular a conta**: 50 unidades internas (não USD) + ¥2 crédito geral de teste
 - **Créditos diários**: Após recarregar CNY 10: CNY 0,1–1 aleatórios em saldo geral por check-in diário
 - **Status**: Acessível
-- **Versão do painel**: 2.33.7
+- **Versão do painel**: 2.33.8
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 2436 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 2058 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Entre no grupo QQ 1064350952 e vincule o QQ para receber; as 50 unidades cobrem apenas o grupo GPT indicado por um mês, enquanto os créditos de teste/check-in são saldo geral
 
 
@@ -1214,10 +1214,10 @@ Não divulgado publicamente
 - **Avaliação**: [Escrever avaliação](https://ai.6659993.xyz/t/site-claudeagent)
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Versão do painel**: v1.0.0-rc.21-rentals-v95-20261230
+- **Versão do painel**: v1.0.0-rc.21-rentals-v96-hosted-swap-20270102
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 2748 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 2189 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Um usuário relatou que as respostas do Claude são de boa qualidade no serviço com cobrança por uso.
 
 
@@ -1324,8 +1324,8 @@ Não divulgado publicamente
 - **Créditos diários**: Cota ilimitada por padrão (concorrência dinâmica de 2 a 32 conforme taxa de aprovação; sem check-in).
 - **Status**: Acessível
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 1150 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 667 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Use https://free.pirten.com/ (mantenha ref=); apenas @qq.com, 18+ e consentimento digitado de licenciamento de dados (OVH FR/US); somente texto, apenas projetos pessoais não sensíveis, concorrência 2–32
 
 
@@ -1431,8 +1431,8 @@ Não divulgado publicamente
 - **Avaliação**: [Escrever avaliação](https://ai.6659993.xyz/t/site-12zx)
 - **Créditos diários**: ≈100 unidades internas (não USD)/dia · Check-in diário
 - **Status**: Acessível
-- **Latência da API**: 903 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 593 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Cadastre-se via https://www.12zx.net/auth?mode=register&via=main (mantenha ref=) e entre em https://api.12zx.net pelo OIDC principal; somente OpenAI /v1/responses (/v1/messages e /v1/chat/completions desativados); uso apenas em programação, coleta de dados ativa e validade de 24h após troca
 
 
@@ -1519,8 +1519,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.18
 - **Métodos de login**: LinuxDO / E-mail / Senha
-- **Latência da API**: 872 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 634 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Peça o código de convite entrando no grupo do Telegram https://t.me/+FSgo-MTBEN5hNGY0 e falando no privado com o bot; o aff desta página só vincula quem indicou. No privado com o bot também há crédito de boas-vindas e check-in por hora (3 unidades/hora, 24 vezes/dia; sem spam no grupo); console também dá 50 unidades internas por dia a partir das 12:00 no horário de Pequim
 
 
@@ -1567,8 +1567,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.18
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 944 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 668 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Obtenha o código de convite em @OmniAI_cc_Assistant_Bot (https://t.me/OmniAI_cc_Assistant_Bot) e cadastre-se pelo link desta página: 800 unidades internas após a primeira chamada válida e mais 1000 com 500 de consumo válido
 
 
@@ -1617,7 +1617,7 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.33
 - **Métodos de login**: LinuxDO / E-mail / Senha
-- **Latência da API**: 1164 ms
+- **Latência da API**: 1085 ms
 - **Dados atualizados em**: 2026-12-28 13:46 UTC
 - **Observações**: Multiplicador de 0.25, GPT6a e créditos generosos; use este link de indicação para receber o bônus de cadastro
 
@@ -1664,8 +1664,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.29
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 1027 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 781 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Cadastre-se pelo link completo, mantenha aff=, faça o check-in primeiro e use o endpoint OpenAI Responses https://jarvisai.to/v1
 
 
@@ -1755,8 +1755,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.33
 - **Métodos de login**: LinuxDO / E-mail / Senha
-- **Latência da API**: 1157 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 807 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Entre no grupo do Telegram “keyruo公益” pelo link desta página e peça ao bot por DM um código de resgate de 100 pontos; depois cadastre-se em https://www.keyruo.com (ou entre com LINUX DO) e resgate na página “兑换”
 
 
@@ -1863,8 +1863,8 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: 0.2.29
 - **Métodos de login**: E-mail / Senha
-- **Latência da API**: 1064 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 803 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: Zera à 0h no horário de Pequim: “每日领取” completa o saldo até a cota do dia (pelo menos 200 unidades internas, sem acumular); códigos bônus às 16:00 e 20:00 em https://t.me/openminds_one
 
 
@@ -1913,7 +1913,7 @@ Não divulgado publicamente
 - **Status**: Acessível
 - **Versão do painel**: init-20260918-cbda758f
 - **Métodos de login**: GitHub / LinuxDO
-- **Latência da API**: 322 ms
+- **Latência da API**: 256 ms
 - **Dados atualizados em**: 2026-09-23 14:55 UTC
 - **Observações**: O cadastro exige uma conta GitHub com pelo menos 1 ano
 
@@ -2028,8 +2028,8 @@ Somente modelos retornados pelos dados públicos são listados; a ausência de d
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Latência da API**: 180 ms
-- **Dados atualizados em**: 2027-01-01 06:58 UTC
+- **Latência da API**: 156 ms
+- **Dados atualizados em**: 2027-01-02 06:23 UTC
 - **Observações**: O cadastro exige uma conta LinuxDO de nível 2
 
 
@@ -2141,7 +2141,7 @@ Não são mais recomendados para cadastro, incluídos nos totais ou verificados 
 
 ## 🔔 Receba avisos quando os créditos mudarem
 
-O CI consulta os endpoints públicos a cada 6 horas e compara cada campo com a captura anterior (496 amostras em ≈132.9 dias até agora). Mudanças de saldo, quedas, recuperações e preços são registrados automaticamente:
+O CI consulta os endpoints públicos a cada 6 horas e compara cada campo com a captura anterior (498 amostras em ≈133.9 dias até agora). Mudanças de saldo, quedas, recuperações e preços são registrados automaticamente:
 
 - Clique em Watch → Custom → Releases no canto superior direito do GitHub para alertas por e-mail
 - Assine via [Feed Atom (chinês)](https://wangpanying.github.io/ai-coding-welfare/feed.xml) em qualquer leitor RSS, Feedly ou bot do Telegram
